@@ -163,7 +163,7 @@ python executar_tudo.py                                 # ou: python executar_tu
 No fim, o `executar_tudo.py` roda o `relatorio_metricas.py`, que:
 
 * junta **todas** as métricas de `resultados/` (cerca de 2.100 números) em [`resultados/metricas_todas.csv`](resultados/metricas_todas.csv), uma por linha; no GitHub, o diff desse arquivo num commit mostra exatamente quais números mudaram;
-* escreve [`resultados/RELATORIO_METRICAS.md`](resultados/RELATORIO_METRICAS.md), com a seção **"O que mudou"** (valor anterior, novo e diferença em relação ao último commit) e as tabelas principais.
+* escreve `resultados/RELATORIO_METRICAS.md` (só no seu computador, fora do git), com a seção **"O que mudou"** (valor anterior, novo e diferença em relação ao último commit) e as tabelas principais.
 
 Para comparar com outra versão: `python relatorio_metricas.py --contra main` (ou o código de um commit).
 
