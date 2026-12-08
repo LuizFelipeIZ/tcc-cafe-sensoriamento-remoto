@@ -34,7 +34,16 @@ from pathlib import Path
 import pandas as pd
 import requests
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+try:
+    _AQUI = Path(__file__).resolve().parent
+except NameError:   # código colado numa célula do Colab/Jupyter: procura a pasta do repositório
+    _AQUI = next((p for p in [Path.cwd() / "etapa1_coleta" / "sul_de_minas", Path.cwd(),
+                              Path("/content/tcc-cafe-sensoriamento-remoto/etapa1_coleta/sul_de_minas")]
+                  if (p / "regiao.py").exists()), None)
+    if _AQUI is None:
+        raise SystemExit("Não achei etapa1_coleta/sul_de_minas/regiao.py. Clone o repositório e rode "
+                         "%cd tcc-cafe-sensoriamento-remoto antes, ou use: !python etapa1_coleta/sul_de_minas/<script>.py")
+sys.path.insert(0, str(_AQUI))
 from regiao import ARQ_MUNICIPIOS, ARQ_PRODUCAO, PASTA, SAFRA_FIM, SAFRA_INICIO  # noqa: E402
 
 TABELA = "1613"

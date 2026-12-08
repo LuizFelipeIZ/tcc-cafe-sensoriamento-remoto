@@ -38,7 +38,16 @@ Saída (no Drive): <regiao>_clima_diario_<ano>.csv
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+try:
+    _AQUI = Path(__file__).resolve().parent
+except NameError:   # código colado numa célula do Colab/Jupyter: procura a pasta do repositório
+    _AQUI = next((p for p in [Path.cwd() / "etapa1_coleta" / "sul_de_minas", Path.cwd(),
+                              Path("/content/tcc-cafe-sensoriamento-remoto/etapa1_coleta/sul_de_minas")]
+                  if (p / "regiao.py").exists()), None)
+    if _AQUI is None:
+        raise SystemExit("Não achei etapa1_coleta/sul_de_minas/regiao.py. Clone o repositório e rode "
+                         "%cd tcc-cafe-sensoriamento-remoto antes, ou use: !python etapa1_coleta/sul_de_minas/<script>.py")
+sys.path.insert(0, str(_AQUI))
 from regiao import (ANOS_ANCORA_CAFE, CLASSE_CAFE, CLIMA_FIM, CLIMA_INICIO, ESCALA_CLIMA_M, MAPBIOMAS,  # noqa: E402
                     MEU_PROJETO, NOME_CURTO, PASTA_DRIVE, iniciar_ee, municipios_ee)
 
