@@ -5,6 +5,10 @@ Engine; os arquivos que ela gera já estão em dados/brutos/.
 
     python executar_tudo.py              # etapas 2 a 5 (~6 min)
     python executar_tudo.py --com-experimentos   # + experimentos (~6 min a mais)
+
+No final, relatorio_metricas.py junta todas as métricas em
+resultados/metricas_todas.csv e escreve resultados/RELATORIO_METRICAS.md com o
+que mudou em relação ao último commit.
 """
 import subprocess
 import sys
@@ -41,4 +45,8 @@ for script in lista:
     t0 = time.time()
     subprocess.run([sys.executable, str(RAIZ / script)], check=True, cwd=RAIZ)
     print(f"[{time.time() - t0:.0f} s]")
+# Relatório de todas as métricas e do que mudou desde o último commit
+print(f"\n{'=' * 78}\n>>> relatorio_metricas.py\n{'=' * 78}", flush=True)
+subprocess.run([sys.executable, str(RAIZ / "relatorio_metricas.py")], check=True, cwd=RAIZ)
 print("\nPronto. Tabelas e números em resultados/, figuras em resultados/figuras/.")
+print("Para revisar: resultados/RELATORIO_METRICAS.md (o que mudou e as tabelas principais).")

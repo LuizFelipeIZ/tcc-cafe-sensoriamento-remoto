@@ -1,0 +1,2096 @@
+fonte,chave,valor
+2a_auditoria.json,clima.duplicadas,0
+2a_auditoria.json,clima.linhas,360
+2a_auditoria.json,matriz.celulas_vazias,0
+2a_auditoria.json,matriz.colunas[0],Municipio
+2a_auditoria.json,matriz.colunas[10],Precip_Inverno_Risco_Geada
+2a_auditoria.json,matriz.colunas[11],Tmin_Abs_Inverno_Risco_Geada
+2a_auditoria.json,matriz.colunas[12],Precip_Enchimento_Graos
+2a_auditoria.json,matriz.colunas[13],Tmin_Abs_Enchimento_Graos
+2a_auditoria.json,matriz.colunas[1],Ano
+2a_auditoria.json,matriz.colunas[2],Area_Colhida_ha
+2a_auditoria.json,matriz.colunas[3],Producao_t
+2a_auditoria.json,matriz.colunas[4],Rendimento_kg_ha
+2a_auditoria.json,matriz.colunas[5],Tmin_Abs
+2a_auditoria.json,matriz.colunas[6],Precip_Anual
+2a_auditoria.json,matriz.colunas[7],Dias_Abaixo_3C
+2a_auditoria.json,matriz.colunas[8],Precip_Florada
+2a_auditoria.json,matriz.colunas[9],Tmin_Abs_Florada
+2a_auditoria.json,matriz.linhas,360
+2a_auditoria.json,producao.duplicadas,0
+2a_auditoria.json,producao.linhas,360
+2a_auditoria.json,rendimento.diferenca_maxima_vs_producao_area_pct,0.2
+2a_auditoria.json,rendimento.faltantes,0
+2a_auditoria.json,rendimento.max_sacas_ha,51
+2a_auditoria.json,rendimento.min_sacas_ha,5.2
+2a_auditoria.json,rendimento.nao_positivos,0
+2a_auditoria.json,repeticoes.fracao_entre_1991_e_2002_pct,83.3
+2a_auditoria.json,repeticoes.municipios_com_repeticao,9
+2a_auditoria.json,repeticoes.por_municipio.Arceburgo,4
+2a_auditoria.json,repeticoes.por_municipio.Cabo Verde,4
+2a_auditoria.json,repeticoes.por_municipio.Guaranesia,5
+2a_auditoria.json,repeticoes.por_municipio.Guaxupe,5
+2a_auditoria.json,repeticoes.por_municipio.Itamogi,3
+2a_auditoria.json,repeticoes.por_municipio.Jacui,5
+2a_auditoria.json,repeticoes.por_municipio.Juruaia,6
+2a_auditoria.json,repeticoes.por_municipio.Muzambinho,5
+2a_auditoria.json,repeticoes.por_municipio.Nova Resende,5
+2a_auditoria.json,repeticoes.por_safra.1992,2
+2a_auditoria.json,repeticoes.por_safra.1993,6
+2a_auditoria.json,repeticoes.por_safra.1998,5
+2a_auditoria.json,repeticoes.por_safra.1999,1
+2a_auditoria.json,repeticoes.por_safra.2000,9
+2a_auditoria.json,repeticoes.por_safra.2001,9
+2a_auditoria.json,repeticoes.por_safra.2002,3
+2a_auditoria.json,repeticoes.por_safra.2004,1
+2a_auditoria.json,repeticoes.por_safra.2012,1
+2a_auditoria.json,repeticoes.por_safra.2014,1
+2a_auditoria.json,repeticoes.por_safra.2015,1
+2a_auditoria.json,repeticoes.por_safra.2020,1
+2a_auditoria.json,repeticoes.por_safra.2022,1
+2a_auditoria.json,repeticoes.por_safra.2023,1
+2a_auditoria.json,repeticoes.total_de_safras_repetidas,42
+2b_calibracao_ndvi.json,coeficientes_rma.NDVI_Estresse_Maximo | L5->L7.a,-0.02328413443
+2b_calibracao_ndvi.json,coeficientes_rma.NDVI_Estresse_Maximo | L5->L7.b,1.069196278
+2b_calibracao_ndvi.json,coeficientes_rma.NDVI_Estresse_Maximo | L7->L8.a,0.06254597359
+2b_calibracao_ndvi.json,coeficientes_rma.NDVI_Estresse_Maximo | L7->L8.b,1.004325472
+2b_calibracao_ndvi.json,coeficientes_rma.NDVI_Florada | L5->L7.a,0.0944446409
+2b_calibracao_ndvi.json,coeficientes_rma.NDVI_Florada | L5->L7.b,0.8613901013
+2b_calibracao_ndvi.json,coeficientes_rma.NDVI_Florada | L7->L8.a,0.02093068008
+2b_calibracao_ndvi.json,coeficientes_rma.NDVI_Florada | L7->L8.b,1.049561553
+2b_calibracao_ndvi.json,coeficientes_rma.NDVI_Vigor_Maximo | L5->L7.a,0.002982829256
+2b_calibracao_ndvi.json,coeficientes_rma.NDVI_Vigor_Maximo | L5->L7.b,1.034572306
+2b_calibracao_ndvi.json,coeficientes_rma.NDVI_Vigor_Maximo | L7->L8.a,0.3350133403
+2b_calibracao_ndvi.json,coeficientes_rma.NDVI_Vigor_Maximo | L7->L8.b,0.614265013
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L5->L7.N,110
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L5->L7.OLS.MAE_safra_fora,0.0265
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L5->L7.OLS.a,0.065
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L5->L7.OLS.b,0.906
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L5->L7.OLS.razao_desvio_padrao,0.812
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L5->L7.OLS.vies,-0.0013
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L5->L7.R2,0.718
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L5->L7.RMA.MAE_safra_fora,0.0265
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L5->L7.RMA.a,-0.023
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L5->L7.RMA.b,1.069
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L5->L7.RMA.razao_desvio_padrao,1.004
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L5->L7.RMA.vies,-0.0003
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L7->L8.N,90
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L7->L8.OLS.MAE_safra_fora,0.0216
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L7->L8.OLS.a,0.141
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L7->L8.OLS.b,0.862
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L7->L8.OLS.razao_desvio_padrao,0.85
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L7->L8.OLS.vies,-0.0001
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L7->L8.R2,0.736
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L7->L8.RMA.MAE_safra_fora,0.0222
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L7->L8.RMA.a,0.063
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L7->L8.RMA.b,1.004
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L7->L8.RMA.razao_desvio_padrao,1.023
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Estresse_Maximo | L7->L8.RMA.vies,-0.0007
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L5->L7.N,110
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L5->L7.OLS.MAE_safra_fora,0.0235
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L5->L7.OLS.a,0.163
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L5->L7.OLS.b,0.749
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L5->L7.OLS.razao_desvio_padrao,0.869
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L5->L7.OLS.vies,-0.0004
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L5->L7.R2,0.755
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L5->L7.RMA.MAE_safra_fora,0.0256
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L5->L7.RMA.a,0.094
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L5->L7.RMA.b,0.861
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L5->L7.RMA.razao_desvio_padrao,1.055
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L5->L7.RMA.vies,0.0008
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L7->L8.N,90
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L7->L8.OLS.MAE_safra_fora,0.0259
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L7->L8.OLS.a,0.113
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L7->L8.OLS.b,0.894
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L7->L8.OLS.razao_desvio_padrao,0.861
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L7->L8.OLS.vies,-0.0008
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L7->L8.R2,0.726
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L7->L8.RMA.MAE_safra_fora,0.0277
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L7->L8.RMA.a,0.021
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L7->L8.RMA.b,1.05
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L7->L8.RMA.razao_desvio_padrao,1.048
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Florada | L7->L8.RMA.vies,-0.0017
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L5->L7.N,110
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L5->L7.OLS.MAE_safra_fora,0.015
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L5->L7.OLS.a,0.197
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L5->L7.OLS.b,0.79
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L5->L7.OLS.razao_desvio_padrao,0.782
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L5->L7.OLS.vies,-0.0002
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L5->L7.R2,0.583
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L5->L7.RMA.MAE_safra_fora,0.0162
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L5->L7.RMA.a,0.003
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L5->L7.RMA.b,1.035
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L5->L7.RMA.razao_desvio_padrao,1.048
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L5->L7.RMA.vies,-0.0003
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L7->L8.N,90
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L7->L8.OLS.MAE_safra_fora,0.0073
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L7->L8.OLS.a,0.47
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L7->L8.OLS.b,0.449
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L7->L8.OLS.razao_desvio_padrao,0.771
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L7->L8.OLS.vies,-0.0001
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L7->L8.R2,0.534
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L7->L8.RMA.MAE_safra_fora,0.0078
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L7->L8.RMA.a,0.335
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L7->L8.RMA.b,0.614
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L7->L8.RMA.razao_desvio_padrao,1.066
+2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L7->L8.RMA.vies,-0.0001
+3_base.json,N,350
+3_base.json,municipios,10
+3_base.json,rendimento_sacas_ha.max,51
+3_base.json,rendimento_sacas_ha.media,22.51
+3_base.json,rendimento_sacas_ha.min,5.2
+3_base.json,safras[0],1989
+3_base.json,safras[1],2023
+4a_desempenho.csv,sem_1991_2002 | Persistência histórica M(t) | nan :: MAE,6.2
+4a_desempenho.csv,sem_1991_2002 | Persistência histórica M(t) | nan :: R2,0.104
+4a_desempenho.csv,sem_1991_2002 | Persistência histórica M(t) | nan :: RMSE,7.79
+4a_desempenho.csv,sem_1991_2002 | Persistência histórica M(t) | nan :: dp_MAE,
+4a_desempenho.csv,"sem_1991_2002 | Random Forest (clima + NDVI) | p obs=0.0, p safra=0.0301 :: MAE",4.19
+4a_desempenho.csv,"sem_1991_2002 | Random Forest (clima + NDVI) | p obs=0.0, p safra=0.0301 :: R2",0.569
+4a_desempenho.csv,"sem_1991_2002 | Random Forest (clima + NDVI) | p obs=0.0, p safra=0.0301 :: RMSE",5.4
+4a_desempenho.csv,"sem_1991_2002 | Random Forest (clima + NDVI) | p obs=0.0, p safra=0.0301 :: dp_MAE",0.4
+4a_desempenho.csv,"sem_1991_2002 | Random Forest, safra inteira fora | p obs=0.9807, p safra=0.709 :: MAE",6.08
+4a_desempenho.csv,"sem_1991_2002 | Random Forest, safra inteira fora | p obs=0.9807, p safra=0.709 :: R2",0.175
+4a_desempenho.csv,"sem_1991_2002 | Random Forest, safra inteira fora | p obs=0.9807, p safra=0.709 :: RMSE",7.47
+4a_desempenho.csv,"sem_1991_2002 | Random Forest, safra inteira fora | p obs=0.9807, p safra=0.709 :: dp_MAE",
+4a_desempenho.csv,sem_1991_2002 | Rendimento de dois anos antes Y(t-2) | nan :: MAE,5.73
+4a_desempenho.csv,sem_1991_2002 | Rendimento de dois anos antes Y(t-2) | nan :: R2,0.189
+4a_desempenho.csv,sem_1991_2002 | Rendimento de dois anos antes Y(t-2) | nan :: RMSE,7.52
+4a_desempenho.csv,sem_1991_2002 | Rendimento de dois anos antes Y(t-2) | nan :: dp_MAE,
+4a_desempenho.csv,serie_completa | Persistência histórica M(t) | nan :: MAE,6.26
+4a_desempenho.csv,serie_completa | Persistência histórica M(t) | nan :: R2,0.054
+4a_desempenho.csv,serie_completa | Persistência histórica M(t) | nan :: RMSE,8.11
+4a_desempenho.csv,serie_completa | Persistência histórica M(t) | nan :: dp_MAE,
+4a_desempenho.csv,"serie_completa | Random Forest (clima + NDVI) | p obs=0.0, p safra=0.0144 :: MAE",4.69
+4a_desempenho.csv,"serie_completa | Random Forest (clima + NDVI) | p obs=0.0, p safra=0.0144 :: R2",0.415
+4a_desempenho.csv,"serie_completa | Random Forest (clima + NDVI) | p obs=0.0, p safra=0.0144 :: RMSE",6.38
+4a_desempenho.csv,"serie_completa | Random Forest (clima + NDVI) | p obs=0.0, p safra=0.0144 :: dp_MAE",0.45
+4a_desempenho.csv,"serie_completa | Random Forest, safra inteira fora | p obs=0.3059, p safra=0.728 :: MAE",6.05
+4a_desempenho.csv,"serie_completa | Random Forest, safra inteira fora | p obs=0.3059, p safra=0.728 :: R2",0.113
+4a_desempenho.csv,"serie_completa | Random Forest, safra inteira fora | p obs=0.3059, p safra=0.728 :: RMSE",7.86
+4a_desempenho.csv,"serie_completa | Random Forest, safra inteira fora | p obs=0.3059, p safra=0.728 :: dp_MAE",
+4a_desempenho.csv,serie_completa | Rendimento de dois anos antes Y(t-2) | nan :: MAE,6.24
+4a_desempenho.csv,serie_completa | Rendimento de dois anos antes Y(t-2) | nan :: R2,-0.055
+4a_desempenho.csv,serie_completa | Rendimento de dois anos antes Y(t-2) | nan :: RMSE,8.66
+4a_desempenho.csv,serie_completa | Rendimento de dois anos antes Y(t-2) | nan :: dp_MAE,
+4a_kfold_aninhado.json,sem_1991_2002.N,230
+4a_kfold_aninhado.json,sem_1991_2002.baseline_M.MAE,6.2
+4a_kfold_aninhado.json,sem_1991_2002.baseline_M.R2,0.104
+4a_kfold_aninhado.json,sem_1991_2002.baseline_M.RMSE,7.79
+4a_kfold_aninhado.json,sem_1991_2002.baseline_Y_t2.M.MAE,6.38
+4a_kfold_aninhado.json,sem_1991_2002.baseline_Y_t2.M.R2,0.093
+4a_kfold_aninhado.json,sem_1991_2002.baseline_Y_t2.M.RMSE,7.95
+4a_kfold_aninhado.json,sem_1991_2002.baseline_Y_t2.N,220
+4a_kfold_aninhado.json,sem_1991_2002.baseline_Y_t2.RF.MAE,4.25
+4a_kfold_aninhado.json,sem_1991_2002.baseline_Y_t2.RF.R2,0.57
+4a_kfold_aninhado.json,sem_1991_2002.baseline_Y_t2.RF.RMSE,5.47
+4a_kfold_aninhado.json,sem_1991_2002.baseline_Y_t2.Y_t2.MAE,5.73
+4a_kfold_aninhado.json,sem_1991_2002.baseline_Y_t2.Y_t2.R2,0.189
+4a_kfold_aninhado.json,sem_1991_2002.baseline_Y_t2.Y_t2.RMSE,7.52
+4a_kfold_aninhado.json,sem_1991_2002.baseline_Y_t2.wilcoxon_RF_vs_Y_t2[0],0.0003
+4a_kfold_aninhado.json,sem_1991_2002.baseline_Y_t2.wilcoxon_RF_vs_Y_t2[1],0.0359
+4a_kfold_aninhado.json,sem_1991_2002.baseline_Y_t2.wilcoxon_RF_vs_Y_t2[2],15
+4a_kfold_aninhado.json,sem_1991_2002.baseline_Y_t2.wilcoxon_RF_vs_Y_t2[3],22
+4a_kfold_aninhado.json,sem_1991_2002.completo.MAE,4.19
+4a_kfold_aninhado.json,sem_1991_2002.completo.R2,0.569
+4a_kfold_aninhado.json,sem_1991_2002.completo.RMSE,5.4
+4a_kfold_aninhado.json,sem_1991_2002.completo.dp_MAE_entre_partes,0.4
+4a_kfold_aninhado.json,sem_1991_2002.completo_safra_fora.MAE,6.08
+4a_kfold_aninhado.json,sem_1991_2002.completo_safra_fora.R2,0.175
+4a_kfold_aninhado.json,sem_1991_2002.completo_safra_fora.RMSE,7.47
+4a_kfold_aninhado.json,sem_1991_2002.controles.MAE,4.18
+4a_kfold_aninhado.json,sem_1991_2002.controles.R2,0.57
+4a_kfold_aninhado.json,sem_1991_2002.controles.RMSE,5.4
+4a_kfold_aninhado.json,sem_1991_2002.controles.dp_MAE_entre_partes,0.28
+4a_kfold_aninhado.json,sem_1991_2002.holm_obs_safra[0],0.5202
+4a_kfold_aninhado.json,sem_1991_2002.holm_obs_safra[1],0.9868
+4a_kfold_aninhado.json,sem_1991_2002.holm_obs_safra[2],1
+4a_kfold_aninhado.json,sem_1991_2002.holm_obs_safra[3],0.8005
+4a_kfold_aninhado.json,sem_1991_2002.holm_obs_safra[4],1
+4a_kfold_aninhado.json,sem_1991_2002.holm_obs_safra[5],1
+4a_kfold_aninhado.json,sem_1991_2002.sem_clima.MAE,4.34
+4a_kfold_aninhado.json,sem_1991_2002.sem_clima.R2,0.545
+4a_kfold_aninhado.json,sem_1991_2002.sem_clima.RMSE,5.55
+4a_kfold_aninhado.json,sem_1991_2002.sem_clima.dp_MAE_entre_partes,0.49
+4a_kfold_aninhado.json,sem_1991_2002.sem_ndvi.MAE,4.24
+4a_kfold_aninhado.json,sem_1991_2002.sem_ndvi.R2,0.556
+4a_kfold_aninhado.json,sem_1991_2002.sem_ndvi.RMSE,5.48
+4a_kfold_aninhado.json,sem_1991_2002.sem_ndvi.dp_MAE_entre_partes,0.34
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_RF_vs_M[0],0
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_RF_vs_M[1],0.0301
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_RF_vs_M[2],15
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_RF_vs_M[3],23
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_controles_vs_completo[0],0.8095
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_controles_vs_completo[1],0.709
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_controles_vs_completo[2],12
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_controles_vs_completo[3],23
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_safra_fora_vs_M[0],0.9807
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_safra_fora_vs_M[1],0.709
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_safra_fora_vs_M[2],14
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_safra_fora_vs_M[3],23
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_sem_clima_vs_completo[0],0.594
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_sem_clima_vs_completo[1],0.1601
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_sem_clima_vs_completo[2],15
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_sem_clima_vs_completo[3],23
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_sem_ndvi_vs_completo[0],0.0867
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_sem_ndvi_vs_completo[1],0.2467
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_sem_ndvi_vs_completo[2],14
+4a_kfold_aninhado.json,sem_1991_2002.wilcoxon_sem_ndvi_vs_completo[3],23
+4a_kfold_aninhado.json,serie_completa.N,350
+4a_kfold_aninhado.json,serie_completa.baseline_M.MAE,6.26
+4a_kfold_aninhado.json,serie_completa.baseline_M.R2,0.054
+4a_kfold_aninhado.json,serie_completa.baseline_M.RMSE,8.11
+4a_kfold_aninhado.json,serie_completa.baseline_Y_t2.M.MAE,6.38
+4a_kfold_aninhado.json,serie_completa.baseline_Y_t2.M.R2,0.049
+4a_kfold_aninhado.json,serie_completa.baseline_Y_t2.M.RMSE,8.22
+4a_kfold_aninhado.json,serie_completa.baseline_Y_t2.N,340
+4a_kfold_aninhado.json,serie_completa.baseline_Y_t2.RF.MAE,4.77
+4a_kfold_aninhado.json,serie_completa.baseline_Y_t2.RF.R2,0.412
+4a_kfold_aninhado.json,serie_completa.baseline_Y_t2.RF.RMSE,6.46
+4a_kfold_aninhado.json,serie_completa.baseline_Y_t2.Y_t2.MAE,6.24
+4a_kfold_aninhado.json,serie_completa.baseline_Y_t2.Y_t2.R2,-0.055
+4a_kfold_aninhado.json,serie_completa.baseline_Y_t2.Y_t2.RMSE,8.66
+4a_kfold_aninhado.json,serie_completa.baseline_Y_t2.wilcoxon_RF_vs_Y_t2[0],0
+4a_kfold_aninhado.json,serie_completa.baseline_Y_t2.wilcoxon_RF_vs_Y_t2[1],0.0206
+4a_kfold_aninhado.json,serie_completa.baseline_Y_t2.wilcoxon_RF_vs_Y_t2[2],24
+4a_kfold_aninhado.json,serie_completa.baseline_Y_t2.wilcoxon_RF_vs_Y_t2[3],34
+4a_kfold_aninhado.json,serie_completa.completo.MAE,4.69
+4a_kfold_aninhado.json,serie_completa.completo.R2,0.415
+4a_kfold_aninhado.json,serie_completa.completo.RMSE,6.38
+4a_kfold_aninhado.json,serie_completa.completo.dp_MAE_entre_partes,0.45
+4a_kfold_aninhado.json,serie_completa.completo_safra_fora.MAE,6.05
+4a_kfold_aninhado.json,serie_completa.completo_safra_fora.R2,0.113
+4a_kfold_aninhado.json,serie_completa.completo_safra_fora.RMSE,7.86
+4a_kfold_aninhado.json,serie_completa.controles.MAE,4.54
+4a_kfold_aninhado.json,serie_completa.controles.R2,0.438
+4a_kfold_aninhado.json,serie_completa.controles.RMSE,6.26
+4a_kfold_aninhado.json,serie_completa.controles.dp_MAE_entre_partes,0.42
+4a_kfold_aninhado.json,serie_completa.holm_obs_safra[0],1
+4a_kfold_aninhado.json,serie_completa.holm_obs_safra[1],1
+4a_kfold_aninhado.json,serie_completa.holm_obs_safra[2],1
+4a_kfold_aninhado.json,serie_completa.holm_obs_safra[3],1
+4a_kfold_aninhado.json,serie_completa.holm_obs_safra[4],1
+4a_kfold_aninhado.json,serie_completa.holm_obs_safra[5],1
+4a_kfold_aninhado.json,serie_completa.sem_clima.MAE,4.76
+4a_kfold_aninhado.json,serie_completa.sem_clima.R2,0.415
+4a_kfold_aninhado.json,serie_completa.sem_clima.RMSE,6.38
+4a_kfold_aninhado.json,serie_completa.sem_clima.dp_MAE_entre_partes,0.28
+4a_kfold_aninhado.json,serie_completa.sem_ndvi.MAE,4.71
+4a_kfold_aninhado.json,serie_completa.sem_ndvi.R2,0.405
+4a_kfold_aninhado.json,serie_completa.sem_ndvi.RMSE,6.44
+4a_kfold_aninhado.json,serie_completa.sem_ndvi.dp_MAE_entre_partes,0.51
+4a_kfold_aninhado.json,serie_completa.wilcoxon_RF_vs_M[0],0
+4a_kfold_aninhado.json,serie_completa.wilcoxon_RF_vs_M[1],0.0144
+4a_kfold_aninhado.json,serie_completa.wilcoxon_RF_vs_M[2],23
+4a_kfold_aninhado.json,serie_completa.wilcoxon_RF_vs_M[3],35
+4a_kfold_aninhado.json,serie_completa.wilcoxon_controles_vs_completo[0],0.4413
+4a_kfold_aninhado.json,serie_completa.wilcoxon_controles_vs_completo[1],0.2947
+4a_kfold_aninhado.json,serie_completa.wilcoxon_controles_vs_completo[2],15
+4a_kfold_aninhado.json,serie_completa.wilcoxon_controles_vs_completo[3],35
+4a_kfold_aninhado.json,serie_completa.wilcoxon_safra_fora_vs_M[0],0.3059
+4a_kfold_aninhado.json,serie_completa.wilcoxon_safra_fora_vs_M[1],0.728
+4a_kfold_aninhado.json,serie_completa.wilcoxon_safra_fora_vs_M[2],17
+4a_kfold_aninhado.json,serie_completa.wilcoxon_safra_fora_vs_M[3],35
+4a_kfold_aninhado.json,serie_completa.wilcoxon_sem_clima_vs_completo[0],0.706
+4a_kfold_aninhado.json,serie_completa.wilcoxon_sem_clima_vs_completo[1],0.8146
+4a_kfold_aninhado.json,serie_completa.wilcoxon_sem_clima_vs_completo[2],18
+4a_kfold_aninhado.json,serie_completa.wilcoxon_sem_clima_vs_completo[3],35
+4a_kfold_aninhado.json,serie_completa.wilcoxon_sem_ndvi_vs_completo[0],0.3142
+4a_kfold_aninhado.json,serie_completa.wilcoxon_sem_ndvi_vs_completo[1],1
+4a_kfold_aninhado.json,serie_completa.wilcoxon_sem_ndvi_vs_completo[2],17
+4a_kfold_aninhado.json,serie_completa.wilcoxon_sem_ndvi_vs_completo[3],35
+4a_kfold_aninhado.json,spearman_max_abs_ndvi_clima,0.34
+4a_modelos_reduzidos.csv,sem_1991_2002 | completo | nan | nan :: MAE,4.19
+4a_modelos_reduzidos.csv,sem_1991_2002 | controles | 0.8095 [1.0] | 0.709 [1.0] :: MAE,4.18
+4a_modelos_reduzidos.csv,sem_1991_2002 | sem_clima | 0.594 [1.0] | 0.1601 [0.8005] :: MAE,4.34
+4a_modelos_reduzidos.csv,sem_1991_2002 | sem_ndvi | 0.0867 [0.5202] | 0.2467 [0.9868] :: MAE,4.24
+4a_modelos_reduzidos.csv,serie_completa | completo | nan | nan :: MAE,4.69
+4a_modelos_reduzidos.csv,serie_completa | controles | 0.4413 [1.0] | 0.2947 [1.0] :: MAE,4.54
+4a_modelos_reduzidos.csv,serie_completa | sem_clima | 0.706 [1.0] | 0.8146 [1.0] :: MAE,4.76
+4a_modelos_reduzidos.csv,serie_completa | sem_ndvi | 0.3142 [1.0] | 1.0 [1.0] :: MAE,4.71
+4b_previsores.json,geada.MAE_baseline_M,5.91
+4b_previsores.json,geada.MAE_por_safra.1994.erro_baseline_M,2.88
+4b_previsores.json,geada.MAE_por_safra.1994.erro_rf,2.8
+4b_previsores.json,geada.MAE_por_safra.1994.erro_so_controles,2.27
+4b_previsores.json,geada.MAE_por_safra.1995.erro_baseline_M,7.22
+4b_previsores.json,geada.MAE_por_safra.1995.erro_rf,5.39
+4b_previsores.json,geada.MAE_por_safra.1995.erro_so_controles,7.45
+4b_previsores.json,geada.MAE_por_safra.2000.erro_baseline_M,6.77
+4b_previsores.json,geada.MAE_por_safra.2000.erro_rf,11.57
+4b_previsores.json,geada.MAE_por_safra.2000.erro_so_controles,11.87
+4b_previsores.json,geada.MAE_por_safra.2001.erro_baseline_M,6.06
+4b_previsores.json,geada.MAE_por_safra.2001.erro_rf,13.7
+4b_previsores.json,geada.MAE_por_safra.2001.erro_so_controles,9.76
+4b_previsores.json,geada.MAE_por_safra.2021.erro_baseline_M,8.88
+4b_previsores.json,geada.MAE_por_safra.2021.erro_rf,4.96
+4b_previsores.json,geada.MAE_por_safra.2021.erro_so_controles,10.55
+4b_previsores.json,geada.MAE_por_safra.2022.erro_baseline_M,6.77
+4b_previsores.json,geada.MAE_por_safra.2022.erro_rf,5.7
+4b_previsores.json,geada.MAE_por_safra.2022.erro_so_controles,3.51
+4b_previsores.json,geada.MAE_por_safra.2023.erro_baseline_M,2.8
+4b_previsores.json,geada.MAE_por_safra.2023.erro_rf,4.18
+4b_previsores.json,geada.MAE_por_safra.2023.erro_so_controles,5.57
+4b_previsores.json,geada.MAE_rf,6.9
+4b_previsores.json,geada.MAE_so_controles,7.28
+4b_previsores.json,geada.N,70
+4b_previsores.json,geada.cobertura_p10_p90_pct,70
+4b_previsores.json,geada.erro_percentual_rf,41.5
+4b_previsores.json,geada.p_wilcoxon_rf_vs_baseline,0.984
+4b_previsores.json,geada_sem_2000_2001.MAE_baseline_M,5.71
+4b_previsores.json,geada_sem_2000_2001.MAE_por_safra.1994.erro_baseline_M,2.88
+4b_previsores.json,geada_sem_2000_2001.MAE_por_safra.1994.erro_rf,2.8
+4b_previsores.json,geada_sem_2000_2001.MAE_por_safra.1994.erro_so_controles,2.27
+4b_previsores.json,geada_sem_2000_2001.MAE_por_safra.1995.erro_baseline_M,7.22
+4b_previsores.json,geada_sem_2000_2001.MAE_por_safra.1995.erro_rf,5.39
+4b_previsores.json,geada_sem_2000_2001.MAE_por_safra.1995.erro_so_controles,7.45
+4b_previsores.json,geada_sem_2000_2001.MAE_por_safra.2021.erro_baseline_M,8.88
+4b_previsores.json,geada_sem_2000_2001.MAE_por_safra.2021.erro_rf,4.96
+4b_previsores.json,geada_sem_2000_2001.MAE_por_safra.2021.erro_so_controles,10.55
+4b_previsores.json,geada_sem_2000_2001.MAE_por_safra.2022.erro_baseline_M,6.77
+4b_previsores.json,geada_sem_2000_2001.MAE_por_safra.2022.erro_rf,5.7
+4b_previsores.json,geada_sem_2000_2001.MAE_por_safra.2022.erro_so_controles,3.51
+4b_previsores.json,geada_sem_2000_2001.MAE_por_safra.2023.erro_baseline_M,2.8
+4b_previsores.json,geada_sem_2000_2001.MAE_por_safra.2023.erro_rf,4.18
+4b_previsores.json,geada_sem_2000_2001.MAE_por_safra.2023.erro_so_controles,5.57
+4b_previsores.json,geada_sem_2000_2001.MAE_rf,4.61
+4b_previsores.json,geada_sem_2000_2001.MAE_so_controles,5.87
+4b_previsores.json,geada_sem_2000_2001.N,50
+4b_previsores.json,geada_sem_2000_2001.cobertura_p10_p90_pct,74
+4b_previsores.json,geada_sem_2000_2001.erro_percentual_rf,26.9
+4b_previsores.json,geada_sem_2000_2001.p_wilcoxon_rf_vs_baseline,0.015
+4b_previsores.json,seca.MAE_baseline_M,4.21
+4b_previsores.json,seca.MAE_por_safra.2014.erro_baseline_M,3.91
+4b_previsores.json,seca.MAE_por_safra.2014.erro_rf,3.27
+4b_previsores.json,seca.MAE_por_safra.2014.erro_so_controles,3.5
+4b_previsores.json,seca.MAE_por_safra.2015.erro_baseline_M,1.25
+4b_previsores.json,seca.MAE_por_safra.2015.erro_rf,3.25
+4b_previsores.json,seca.MAE_por_safra.2015.erro_so_controles,3.11
+4b_previsores.json,seca.MAE_por_safra.2016.erro_baseline_M,6.45
+4b_previsores.json,seca.MAE_por_safra.2016.erro_rf,6.06
+4b_previsores.json,seca.MAE_por_safra.2016.erro_so_controles,6.21
+4b_previsores.json,seca.MAE_por_safra.2017.erro_baseline_M,5.22
+4b_previsores.json,seca.MAE_por_safra.2017.erro_rf,4.04
+4b_previsores.json,seca.MAE_por_safra.2017.erro_so_controles,4.27
+4b_previsores.json,seca.MAE_rf,4.16
+4b_previsores.json,seca.MAE_so_controles,4.27
+4b_previsores.json,seca.N,40
+4b_previsores.json,seca.cobertura_p10_p90_pct,75
+4b_previsores.json,seca.erro_percentual_rf,14.4
+4b_previsores.json,seca.p_wilcoxon_rf_vs_baseline,0.995
+4b_previsores.json,seca_safra_2021.MAE_baseline_M,8.88
+4b_previsores.json,seca_safra_2021.MAE_por_safra.2021.erro_baseline_M,8.88
+4b_previsores.json,seca_safra_2021.MAE_por_safra.2021.erro_rf,7.59
+4b_previsores.json,seca_safra_2021.MAE_por_safra.2021.erro_so_controles,10.55
+4b_previsores.json,seca_safra_2021.MAE_rf,7.59
+4b_previsores.json,seca_safra_2021.MAE_so_controles,10.55
+4b_previsores.json,seca_safra_2021.N,10
+4b_previsores.json,seca_safra_2021.cobertura_p10_p90_pct,30
+4b_previsores.json,seca_safra_2021.erro_percentual_rf,39.8
+4b_previsores.json,seca_safra_2021.media_baseline_M,29.9
+4b_previsores.json,seca_safra_2021.media_real,21
+4b_previsores.json,seca_safra_2021.media_rf,28.6
+4b_previsores.json,seca_safra_2021.media_so_controles,31.5
+4b_previsores.json,seca_safra_2021.p_wilcoxon_rf_vs_baseline,0.232
+5a_importancia.json,MDI_pct.NDVI_Amplitude,3.7
+5a_importancia.json,MDI_pct.NDVI_Estresse_Maximo,2.9
+5a_importancia.json,MDI_pct.NDVI_Florada,5.1
+5a_importancia.json,MDI_pct.NDVI_Vigor_Maximo,3.8
+5a_importancia.json,MDI_pct.Precip_Enchimento_Graos,2.5
+5a_importancia.json,MDI_pct.Precip_Florada_t1,8.7
+5a_importancia.json,MDI_pct.Precip_Inverno_Risco_Geada_t1,8.7
+5a_importancia.json,MDI_pct.Tmin_Abs_Enchimento_Graos,6.3
+5a_importancia.json,MDI_pct.Tmin_Abs_Florada_t1,8.2
+5a_importancia.json,MDI_pct.Tmin_Abs_Inverno_Risco_Geada_t1,3.9
+5a_importancia.json,MDI_pct.anomalia_bienal_t_1,16.2
+5a_importancia.json,MDI_pct.tendencia_temporal,30
+5a_importancia.json,estabilidade_fases_5_partes[0].Enchimento,26
+5a_importancia.json,estabilidade_fases_5_partes[0].Florada (t-1),41
+5a_importancia.json,estabilidade_fases_5_partes[0].Inverno (t-1),33
+5a_importancia.json,estabilidade_fases_5_partes[1].Enchimento,19
+5a_importancia.json,estabilidade_fases_5_partes[1].Florada (t-1),49
+5a_importancia.json,estabilidade_fases_5_partes[1].Inverno (t-1),32
+5a_importancia.json,estabilidade_fases_5_partes[2].Enchimento,21
+5a_importancia.json,estabilidade_fases_5_partes[2].Florada (t-1),48
+5a_importancia.json,estabilidade_fases_5_partes[2].Inverno (t-1),30
+5a_importancia.json,estabilidade_fases_5_partes[3].Enchimento,25
+5a_importancia.json,estabilidade_fases_5_partes[3].Florada (t-1),46
+5a_importancia.json,estabilidade_fases_5_partes[3].Inverno (t-1),29
+5a_importancia.json,estabilidade_fases_5_partes[4].Enchimento,24
+5a_importancia.json,estabilidade_fases_5_partes[4].Florada (t-1),51
+5a_importancia.json,estabilidade_fases_5_partes[4].Inverno (t-1),24
+5a_importancia.json,fases_dentro_do_clima_pct.Enchimento,23
+5a_importancia.json,fases_dentro_do_clima_pct.Florada (t-1),44.1
+5a_importancia.json,fases_dentro_do_clima_pct.Inverno (t-1),32.9
+5a_importancia.json,hiperparametros.max_depth,5
+5a_importancia.json,hiperparametros.min_samples_split,5
+5a_importancia.json,hiperparametros.n_estimators,150
+5a_importancia.json,por_grupo.Controles.MDI,46.2
+5a_importancia.json,por_grupo.Enchimento.MDI,8.8
+5a_importancia.json,por_grupo.Florada (t-1).MDI,16.9
+5a_importancia.json,por_grupo.Inverno (t-1).MDI,12.6
+5a_importancia.json,por_grupo.NDVI.MDI,15.5
+5c_diagnosticos.json,coeficiente_linear_da_anomalia_bienal.sem_1991_2002,-0.21
+5c_diagnosticos.json,coeficiente_linear_da_anomalia_bienal.serie_completa,0.13
+5c_diagnosticos.json,erro_por_municipio.Arceburgo.erro_baseline,5.52
+5c_diagnosticos.json,erro_por_municipio.Arceburgo.erro_rf,4.65
+5c_diagnosticos.json,erro_por_municipio.Arceburgo.reducao_pct,15.77
+5c_diagnosticos.json,erro_por_municipio.Cabo Verde.erro_baseline,6.35
+5c_diagnosticos.json,erro_por_municipio.Cabo Verde.erro_rf,3.29
+5c_diagnosticos.json,erro_por_municipio.Cabo Verde.reducao_pct,48.17
+5c_diagnosticos.json,erro_por_municipio.Guaranesia.erro_baseline,6.09
+5c_diagnosticos.json,erro_por_municipio.Guaranesia.erro_rf,4.5
+5c_diagnosticos.json,erro_por_municipio.Guaranesia.reducao_pct,26.14
+5c_diagnosticos.json,erro_por_municipio.Guaxupe.erro_baseline,5.9
+5c_diagnosticos.json,erro_por_municipio.Guaxupe.erro_rf,2.9
+5c_diagnosticos.json,erro_por_municipio.Guaxupe.reducao_pct,50.76
+5c_diagnosticos.json,erro_por_municipio.Itamogi.erro_baseline,8.66
+5c_diagnosticos.json,erro_por_municipio.Itamogi.erro_rf,6.85
+5c_diagnosticos.json,erro_por_municipio.Itamogi.reducao_pct,20.87
+5c_diagnosticos.json,erro_por_municipio.Jacui.erro_baseline,6.03
+5c_diagnosticos.json,erro_por_municipio.Jacui.erro_rf,4.2
+5c_diagnosticos.json,erro_por_municipio.Jacui.reducao_pct,30.44
+5c_diagnosticos.json,erro_por_municipio.Juruaia.erro_baseline,4.81
+5c_diagnosticos.json,erro_por_municipio.Juruaia.erro_rf,4.15
+5c_diagnosticos.json,erro_por_municipio.Juruaia.reducao_pct,13.61
+5c_diagnosticos.json,erro_por_municipio.Monte Belo.erro_baseline,6.23
+5c_diagnosticos.json,erro_por_municipio.Monte Belo.erro_rf,6.61
+5c_diagnosticos.json,erro_por_municipio.Monte Belo.reducao_pct,-6.18
+5c_diagnosticos.json,erro_por_municipio.Muzambinho.erro_baseline,5.73
+5c_diagnosticos.json,erro_por_municipio.Muzambinho.erro_rf,4.02
+5c_diagnosticos.json,erro_por_municipio.Muzambinho.reducao_pct,29.93
+5c_diagnosticos.json,erro_por_municipio.Nova Resende.erro_baseline,7.27
+5c_diagnosticos.json,erro_por_municipio.Nova Resende.erro_rf,5.74
+5c_diagnosticos.json,erro_por_municipio.Nova Resende.reducao_pct,21.01
+5c_diagnosticos.json,municipios_em_que_o_RF_errou_menos,9
+5c_diagnosticos.json,produtividade_media_por_municipio.Arceburgo,21
+5c_diagnosticos.json,produtividade_media_por_municipio.Cabo Verde,24.3
+5c_diagnosticos.json,produtividade_media_por_municipio.Guaranesia,20.8
+5c_diagnosticos.json,produtividade_media_por_municipio.Guaxupe,22
+5c_diagnosticos.json,produtividade_media_por_municipio.Itamogi,24.6
+5c_diagnosticos.json,produtividade_media_por_municipio.Jacui,22.3
+5c_diagnosticos.json,produtividade_media_por_municipio.Juruaia,21.8
+5c_diagnosticos.json,produtividade_media_por_municipio.Monte Belo,23.5
+5c_diagnosticos.json,produtividade_media_por_municipio.Muzambinho,20.1
+5c_diagnosticos.json,produtividade_media_por_municipio.Nova Resende,24.7
+5c_diagnosticos.json,vies_por_faixa.0-12 sacas/ha.n,35
+5c_diagnosticos.json,vies_por_faixa.0-12 sacas/ha.vies_medio,7.57
+5c_diagnosticos.json,vies_por_faixa.12-20 sacas/ha.n,105
+5c_diagnosticos.json,vies_por_faixa.12-20 sacas/ha.vies_medio,2.95
+5c_diagnosticos.json,vies_por_faixa.20-30 sacas/ha.n,140
+5c_diagnosticos.json,vies_por_faixa.20-30 sacas/ha.vies_medio,0.18
+5c_diagnosticos.json,vies_por_faixa.30-35 sacas/ha.n,41
+5c_diagnosticos.json,vies_por_faixa.30-35 sacas/ha.vies_medio,-4.03
+5c_diagnosticos.json,vies_por_faixa.35-60 sacas/ha.n,29
+5c_diagnosticos.json,vies_por_faixa.35-60 sacas/ha.vies_medio,-13.13
+5e_numeros_do_texto.json,clima_resumo.chuva_florada_2020_mm,234
+5e_numeros_do_texto.json,clima_resumo.chuva_florada_media_mm,441
+5e_numeros_do_texto.json,clima_resumo.def_expansao_2014_mm,30
+5e_numeros_do_texto.json,clima_resumo.def_expansao_media_mm,1
+5e_numeros_do_texto.json,clima_resumo.def_florada_2014_mm,100
+5e_numeros_do_texto.json,clima_resumo.def_florada_2020_mm,119
+5e_numeros_do_texto.json,clima_resumo.def_florada_media_mm,28
+5e_numeros_do_texto.json,clima_resumo.tmin_inverno_1994_C,1.9
+5e_numeros_do_texto.json,clima_resumo.tmin_inverno_2021_C,3.6
+5e_numeros_do_texto.json,clima_resumo.tmin_inverno_media_C,6.9
+5e_numeros_do_texto.json,hiperparametros_modelo_final.max_depth,5
+5e_numeros_do_texto.json,hiperparametros_modelo_final.min_samples_split,5
+5e_numeros_do_texto.json,hiperparametros_modelo_final.n_estimators,150
+5f_cenarios.json,C5.MAE,4.16
+5f_cenarios.json,C5.MAE_persistencia,4.21
+5f_cenarios.json,C5.N,40
+5f_cenarios.json,C5.RMSE,5.49
+5f_cenarios.json,C5.rotulo,Previsor de seca
+5f_cenarios.json,C5.safras[0],2014
+5f_cenarios.json,C5.safras[1],2015
+5f_cenarios.json,C5.safras[2],2016
+5f_cenarios.json,C5.safras[3],2017
+5f_cenarios.json,C6.MAE,6.9
+5f_cenarios.json,C6.MAE_persistencia,5.91
+5f_cenarios.json,C6.N,70
+5f_cenarios.json,C6.RMSE,8.95
+5f_cenarios.json,C6.rotulo,Previsor de geada
+5f_cenarios.json,C6.safras[0],1994
+5f_cenarios.json,C6.safras[1],1995
+5f_cenarios.json,C6.safras[2],2000
+5f_cenarios.json,C6.safras[3],2001
+5f_cenarios.json,C6.safras[4],2021
+5f_cenarios.json,C6.safras[5],2022
+5f_cenarios.json,C6.safras[6],2023
+5f_cenarios.json,R2_por_cenario.C1,0.438
+5f_cenarios.json,R2_por_cenario.C2,0.405
+5f_cenarios.json,R2_por_cenario.C3,0.415
+5f_cenarios.json,R2_por_cenario.C4,0.415
+5f_cenarios.json,R2_por_cenario.C5,-0.206
+5f_cenarios.json,R2_por_cenario.C6,-0.597
+5f_cenarios.json,clima_variacao_entre_safras_pct.Precip_Enchimento_Graos,78.7
+5f_cenarios.json,clima_variacao_entre_safras_pct.Precip_Florada_t1,86.7
+5f_cenarios.json,clima_variacao_entre_safras_pct.Precip_Inverno_Risco_Geada_t1,96.6
+5f_cenarios.json,clima_variacao_entre_safras_pct.Tmin_Abs_Enchimento_Graos,85.2
+5f_cenarios.json,clima_variacao_entre_safras_pct.Tmin_Abs_Florada_t1,92.1
+5f_cenarios.json,clima_variacao_entre_safras_pct.Tmin_Abs_Inverno_Risco_Geada_t1,90.5
+5f_cenarios.json,safras_de_evento[0].C1,16.92
+5f_cenarios.json,safras_de_evento[0].C2,17.97
+5f_cenarios.json,safras_de_evento[0].C3,15.63
+5f_cenarios.json,safras_de_evento[0].C4,17.35
+5f_cenarios.json,safras_de_evento[0].C5,
+5f_cenarios.json,safras_de_evento[0].C6,16.95
+5f_cenarios.json,safras_de_evento[0].Evento,"Geada 1994, 1ª safra"
+5f_cenarios.json,safras_de_evento[0].MAE_por_cenario.C1,5.16
+5f_cenarios.json,safras_de_evento[0].MAE_por_cenario.C2,6.59
+5f_cenarios.json,safras_de_evento[0].MAE_por_cenario.C3,3.81
+5f_cenarios.json,safras_de_evento[0].MAE_por_cenario.C4,5.73
+5f_cenarios.json,safras_de_evento[0].Persistência,20.32
+5f_cenarios.json,safras_de_evento[0].Queda,-7.22
+5f_cenarios.json,safras_de_evento[0].Real,13.1
+5f_cenarios.json,safras_de_evento[0].Safra,1995
+5f_cenarios.json,safras_de_evento[1].C1,18.89
+5f_cenarios.json,safras_de_evento[1].C2,20.83
+5f_cenarios.json,safras_de_evento[1].C3,19.61
+5f_cenarios.json,safras_de_evento[1].C4,20.88
+5f_cenarios.json,safras_de_evento[1].C5,
+5f_cenarios.json,safras_de_evento[1].C6,
+5f_cenarios.json,safras_de_evento[1].Evento,"Geada 1994, 2ª safra"
+5f_cenarios.json,safras_de_evento[1].MAE_por_cenario.C1,3.21
+5f_cenarios.json,safras_de_evento[1].MAE_por_cenario.C2,4.11
+5f_cenarios.json,safras_de_evento[1].MAE_por_cenario.C3,3.81
+5f_cenarios.json,safras_de_evento[1].MAE_por_cenario.C4,4.19
+5f_cenarios.json,safras_de_evento[1].Persistência,18.1
+5f_cenarios.json,safras_de_evento[1].Queda,-0.39
+5f_cenarios.json,safras_de_evento[1].Real,19.93
+5f_cenarios.json,safras_de_evento[1].Safra,1996
+5f_cenarios.json,safras_de_evento[2].C1,28.4
+5f_cenarios.json,safras_de_evento[2].C2,28.05
+5f_cenarios.json,safras_de_evento[2].C3,28.92
+5f_cenarios.json,safras_de_evento[2].C4,28.29
+5f_cenarios.json,safras_de_evento[2].C5,24.12
+5f_cenarios.json,safras_de_evento[2].C6,
+5f_cenarios.json,safras_de_evento[2].Evento,"Seca 2014, enchimento"
+5f_cenarios.json,safras_de_evento[2].MAE_por_cenario.C1,2.88
+5f_cenarios.json,safras_de_evento[2].MAE_por_cenario.C2,2.31
+5f_cenarios.json,safras_de_evento[2].MAE_por_cenario.C3,2.79
+5f_cenarios.json,safras_de_evento[2].MAE_por_cenario.C4,2.23
+5f_cenarios.json,safras_de_evento[2].Persistência,25.56
+5f_cenarios.json,safras_de_evento[2].Queda,1.35
+5f_cenarios.json,safras_de_evento[2].Real,26.92
+5f_cenarios.json,safras_de_evento[2].Safra,2014
+5f_cenarios.json,safras_de_evento[3].C1,28.03
+5f_cenarios.json,safras_de_evento[3].C2,27.76
+5f_cenarios.json,safras_de_evento[3].C3,27.98
+5f_cenarios.json,safras_de_evento[3].C4,28.03
+5f_cenarios.json,safras_de_evento[3].C5,27.62
+5f_cenarios.json,safras_de_evento[3].C6,
+5f_cenarios.json,safras_de_evento[3].Evento,"Seca 2014, florada"
+5f_cenarios.json,safras_de_evento[3].MAE_por_cenario.C1,3.99
+5f_cenarios.json,safras_de_evento[3].MAE_por_cenario.C2,4.13
+5f_cenarios.json,safras_de_evento[3].MAE_por_cenario.C3,3.74
+5f_cenarios.json,safras_de_evento[3].MAE_por_cenario.C4,4.71
+5f_cenarios.json,safras_de_evento[3].Persistência,27.52
+5f_cenarios.json,safras_de_evento[3].Queda,1.05
+5f_cenarios.json,safras_de_evento[3].Real,26.62
+5f_cenarios.json,safras_de_evento[3].Safra,2015
+5f_cenarios.json,safras_de_evento[4].C1,21.48
+5f_cenarios.json,safras_de_evento[4].C2,21.19
+5f_cenarios.json,safras_de_evento[4].C3,21.58
+5f_cenarios.json,safras_de_evento[4].C4,21.4
+5f_cenarios.json,safras_de_evento[4].C5,
+5f_cenarios.json,safras_de_evento[4].C6,26.06
+5f_cenarios.json,safras_de_evento[4].Evento,"Geada 2021, 1ª safra"
+5f_cenarios.json,safras_de_evento[4].MAE_por_cenario.C1,4.01
+5f_cenarios.json,safras_de_evento[4].MAE_por_cenario.C2,4.18
+5f_cenarios.json,safras_de_evento[4].MAE_por_cenario.C3,3.48
+5f_cenarios.json,safras_de_evento[4].MAE_por_cenario.C4,4.04
+5f_cenarios.json,safras_de_evento[4].Persistência,27.27
+5f_cenarios.json,safras_de_evento[4].Queda,-6.77
+5f_cenarios.json,safras_de_evento[4].Real,20.5
+5f_cenarios.json,safras_de_evento[4].Safra,2022
+5f_cenarios.json,safras_de_evento[5].C1,23.42
+5f_cenarios.json,safras_de_evento[5].C2,25.73
+5f_cenarios.json,safras_de_evento[5].C3,24.65
+5f_cenarios.json,safras_de_evento[5].C4,25.02
+5f_cenarios.json,safras_de_evento[5].C5,
+5f_cenarios.json,safras_de_evento[5].C6,27.91
+5f_cenarios.json,safras_de_evento[5].Evento,"Geada 2021, 2ª safra"
+5f_cenarios.json,safras_de_evento[5].MAE_por_cenario.C1,4.43
+5f_cenarios.json,safras_de_evento[5].MAE_por_cenario.C2,4.03
+5f_cenarios.json,safras_de_evento[5].MAE_por_cenario.C3,3.7
+5f_cenarios.json,safras_de_evento[5].MAE_por_cenario.C4,3.39
+5f_cenarios.json,safras_de_evento[5].Persistência,24.55
+5f_cenarios.json,safras_de_evento[5].Queda,-2.69
+5f_cenarios.json,safras_de_evento[5].Real,24.57
+5f_cenarios.json,safras_de_evento[5].Safra,2023
+5f_cenarios.json,sem_1991_2002.C1.MAE,4.18
+5f_cenarios.json,sem_1991_2002.C1.R2,0.57
+5f_cenarios.json,sem_1991_2002.C1.RMSE,5.4
+5f_cenarios.json,sem_1991_2002.C1.dp_MAE_entre_partes,0.2776042894
+5f_cenarios.json,sem_1991_2002.C1.n_variaveis,2
+5f_cenarios.json,sem_1991_2002.C1.rotulo,Base
+5f_cenarios.json,sem_1991_2002.C1.wilcoxon_vs_M[0],0
+5f_cenarios.json,sem_1991_2002.C1.wilcoxon_vs_M[1],0.0091
+5f_cenarios.json,sem_1991_2002.C1.wilcoxon_vs_M[2],15
+5f_cenarios.json,sem_1991_2002.C1.wilcoxon_vs_M[3],23
+5f_cenarios.json,sem_1991_2002.C2.MAE,4.24
+5f_cenarios.json,sem_1991_2002.C2.R2,0.556
+5f_cenarios.json,sem_1991_2002.C2.RMSE,5.48
+5f_cenarios.json,sem_1991_2002.C2.dp_MAE_entre_partes,0.3396295862
+5f_cenarios.json,sem_1991_2002.C2.holm_vs_C1[0],1
+5f_cenarios.json,sem_1991_2002.C2.holm_vs_C1[1],1
+5f_cenarios.json,sem_1991_2002.C2.n_variaveis,8
+5f_cenarios.json,sem_1991_2002.C2.rotulo,Base + clima
+5f_cenarios.json,sem_1991_2002.C2.wilcoxon_vs_C1[0],0.9043
+5f_cenarios.json,sem_1991_2002.C2.wilcoxon_vs_C1[1],0.9168
+5f_cenarios.json,sem_1991_2002.C2.wilcoxon_vs_C1[2],12
+5f_cenarios.json,sem_1991_2002.C2.wilcoxon_vs_C1[3],23
+5f_cenarios.json,sem_1991_2002.C2.wilcoxon_vs_M[0],0
+5f_cenarios.json,sem_1991_2002.C2.wilcoxon_vs_M[1],0.0301
+5f_cenarios.json,sem_1991_2002.C2.wilcoxon_vs_M[2],15
+5f_cenarios.json,sem_1991_2002.C2.wilcoxon_vs_M[3],23
+5f_cenarios.json,sem_1991_2002.C3.MAE,4.34
+5f_cenarios.json,sem_1991_2002.C3.R2,0.545
+5f_cenarios.json,sem_1991_2002.C3.RMSE,5.55
+5f_cenarios.json,sem_1991_2002.C3.dp_MAE_entre_partes,0.494353565
+5f_cenarios.json,sem_1991_2002.C3.holm_vs_C1[0],1
+5f_cenarios.json,sem_1991_2002.C3.holm_vs_C1[1],1
+5f_cenarios.json,sem_1991_2002.C3.n_variaveis,6
+5f_cenarios.json,sem_1991_2002.C3.rotulo,Base + NDVI
+5f_cenarios.json,sem_1991_2002.C3.wilcoxon_vs_C1[0],0.5139
+5f_cenarios.json,sem_1991_2002.C3.wilcoxon_vs_C1[1],0.2467
+5f_cenarios.json,sem_1991_2002.C3.wilcoxon_vs_C1[2],9
+5f_cenarios.json,sem_1991_2002.C3.wilcoxon_vs_C1[3],23
+5f_cenarios.json,sem_1991_2002.C3.wilcoxon_vs_M[0],0
+5f_cenarios.json,sem_1991_2002.C3.wilcoxon_vs_M[1],0.0749
+5f_cenarios.json,sem_1991_2002.C3.wilcoxon_vs_M[2],13
+5f_cenarios.json,sem_1991_2002.C3.wilcoxon_vs_M[3],23
+5f_cenarios.json,sem_1991_2002.C4.MAE,4.19
+5f_cenarios.json,sem_1991_2002.C4.R2,0.569
+5f_cenarios.json,sem_1991_2002.C4.RMSE,5.4
+5f_cenarios.json,sem_1991_2002.C4.dp_MAE_entre_partes,0.4015408282
+5f_cenarios.json,sem_1991_2002.C4.holm_vs_C1[0],1
+5f_cenarios.json,sem_1991_2002.C4.holm_vs_C1[1],1
+5f_cenarios.json,sem_1991_2002.C4.n_variaveis,12
+5f_cenarios.json,sem_1991_2002.C4.rotulo,Completo
+5f_cenarios.json,sem_1991_2002.C4.wilcoxon_vs_C1[0],0.8095
+5f_cenarios.json,sem_1991_2002.C4.wilcoxon_vs_C1[1],0.709
+5f_cenarios.json,sem_1991_2002.C4.wilcoxon_vs_C1[2],12
+5f_cenarios.json,sem_1991_2002.C4.wilcoxon_vs_C1[3],23
+5f_cenarios.json,sem_1991_2002.C4.wilcoxon_vs_M[0],0
+5f_cenarios.json,sem_1991_2002.C4.wilcoxon_vs_M[1],0.0301
+5f_cenarios.json,sem_1991_2002.C4.wilcoxon_vs_M[2],15
+5f_cenarios.json,sem_1991_2002.C4.wilcoxon_vs_M[3],23
+5f_cenarios.json,sem_1991_2002.C4_safra_inteira_fora.MAE,6.08
+5f_cenarios.json,sem_1991_2002.C4_safra_inteira_fora.R2,0.175
+5f_cenarios.json,sem_1991_2002.C4_safra_inteira_fora.RMSE,7.47
+5f_cenarios.json,sem_1991_2002.C4_safra_inteira_fora.wilcoxon_vs_M[0],0.9807
+5f_cenarios.json,sem_1991_2002.C4_safra_inteira_fora.wilcoxon_vs_M[1],0.709
+5f_cenarios.json,sem_1991_2002.C4_safra_inteira_fora.wilcoxon_vs_M[2],14
+5f_cenarios.json,sem_1991_2002.C4_safra_inteira_fora.wilcoxon_vs_M[3],23
+5f_cenarios.json,sem_1991_2002.N,230
+5f_cenarios.json,sem_1991_2002.persistencia_M.MAE,6.2
+5f_cenarios.json,sem_1991_2002.persistencia_M.R2,0.104
+5f_cenarios.json,sem_1991_2002.persistencia_M.RMSE,7.79
+5f_cenarios.json,serie_completa.C1.MAE,4.54
+5f_cenarios.json,serie_completa.C1.R2,0.438
+5f_cenarios.json,serie_completa.C1.RMSE,6.26
+5f_cenarios.json,serie_completa.C1.dp_MAE_entre_partes,0.4232249894
+5f_cenarios.json,serie_completa.C1.n_variaveis,2
+5f_cenarios.json,serie_completa.C1.rotulo,Base
+5f_cenarios.json,serie_completa.C1.wilcoxon_vs_M[0],0
+5f_cenarios.json,serie_completa.C1.wilcoxon_vs_M[1],0.0032
+5f_cenarios.json,serie_completa.C1.wilcoxon_vs_M[2],24
+5f_cenarios.json,serie_completa.C1.wilcoxon_vs_M[3],35
+5f_cenarios.json,serie_completa.C2.MAE,4.71
+5f_cenarios.json,serie_completa.C2.R2,0.405
+5f_cenarios.json,serie_completa.C2.RMSE,6.44
+5f_cenarios.json,serie_completa.C2.dp_MAE_entre_partes,0.5071804646
+5f_cenarios.json,serie_completa.C2.holm_vs_C1[0],1
+5f_cenarios.json,serie_completa.C2.holm_vs_C1[1],1
+5f_cenarios.json,serie_completa.C2.n_variaveis,8
+5f_cenarios.json,serie_completa.C2.rotulo,Base + clima
+5f_cenarios.json,serie_completa.C2.wilcoxon_vs_C1[0],0.2641
+5f_cenarios.json,serie_completa.C2.wilcoxon_vs_C1[1],0.3507
+5f_cenarios.json,serie_completa.C2.wilcoxon_vs_C1[2],16
+5f_cenarios.json,serie_completa.C2.wilcoxon_vs_C1[3],35
+5f_cenarios.json,serie_completa.C2.wilcoxon_vs_M[0],0
+5f_cenarios.json,serie_completa.C2.wilcoxon_vs_M[1],0.0191
+5f_cenarios.json,serie_completa.C2.wilcoxon_vs_M[2],23
+5f_cenarios.json,serie_completa.C2.wilcoxon_vs_M[3],35
+5f_cenarios.json,serie_completa.C3.MAE,4.76
+5f_cenarios.json,serie_completa.C3.R2,0.415
+5f_cenarios.json,serie_completa.C3.RMSE,6.38
+5f_cenarios.json,serie_completa.C3.dp_MAE_entre_partes,0.2806730674
+5f_cenarios.json,serie_completa.C3.holm_vs_C1[0],1
+5f_cenarios.json,serie_completa.C3.holm_vs_C1[1],1
+5f_cenarios.json,serie_completa.C3.n_variaveis,6
+5f_cenarios.json,serie_completa.C3.rotulo,Base + NDVI
+5f_cenarios.json,serie_completa.C3.wilcoxon_vs_C1[0],0.1816
+5f_cenarios.json,serie_completa.C3.wilcoxon_vs_C1[1],0.3341
+5f_cenarios.json,serie_completa.C3.wilcoxon_vs_C1[2],18
+5f_cenarios.json,serie_completa.C3.wilcoxon_vs_C1[3],35
+5f_cenarios.json,serie_completa.C3.wilcoxon_vs_M[0],0
+5f_cenarios.json,serie_completa.C3.wilcoxon_vs_M[1],0.0287
+5f_cenarios.json,serie_completa.C3.wilcoxon_vs_M[2],21
+5f_cenarios.json,serie_completa.C3.wilcoxon_vs_M[3],35
+5f_cenarios.json,serie_completa.C4.MAE,4.69
+5f_cenarios.json,serie_completa.C4.R2,0.415
+5f_cenarios.json,serie_completa.C4.RMSE,6.38
+5f_cenarios.json,serie_completa.C4.dp_MAE_entre_partes,0.4529864965
+5f_cenarios.json,serie_completa.C4.holm_vs_C1[0],1
+5f_cenarios.json,serie_completa.C4.holm_vs_C1[1],1
+5f_cenarios.json,serie_completa.C4.n_variaveis,12
+5f_cenarios.json,serie_completa.C4.rotulo,Completo
+5f_cenarios.json,serie_completa.C4.wilcoxon_vs_C1[0],0.4413
+5f_cenarios.json,serie_completa.C4.wilcoxon_vs_C1[1],0.2947
+5f_cenarios.json,serie_completa.C4.wilcoxon_vs_C1[2],15
+5f_cenarios.json,serie_completa.C4.wilcoxon_vs_C1[3],35
+5f_cenarios.json,serie_completa.C4.wilcoxon_vs_M[0],0
+5f_cenarios.json,serie_completa.C4.wilcoxon_vs_M[1],0.0144
+5f_cenarios.json,serie_completa.C4.wilcoxon_vs_M[2],23
+5f_cenarios.json,serie_completa.C4.wilcoxon_vs_M[3],35
+5f_cenarios.json,serie_completa.C4_safra_inteira_fora.MAE,6.05
+5f_cenarios.json,serie_completa.C4_safra_inteira_fora.R2,0.113
+5f_cenarios.json,serie_completa.C4_safra_inteira_fora.RMSE,7.86
+5f_cenarios.json,serie_completa.C4_safra_inteira_fora.wilcoxon_vs_M[0],0.3059
+5f_cenarios.json,serie_completa.C4_safra_inteira_fora.wilcoxon_vs_M[1],0.728
+5f_cenarios.json,serie_completa.C4_safra_inteira_fora.wilcoxon_vs_M[2],17
+5f_cenarios.json,serie_completa.C4_safra_inteira_fora.wilcoxon_vs_M[3],35
+5f_cenarios.json,serie_completa.N,350
+5f_cenarios.json,serie_completa.persistencia_M.MAE,6.26
+5f_cenarios.json,serie_completa.persistencia_M.R2,0.054
+5f_cenarios.json,serie_completa.persistencia_M.RMSE,8.11
+5g_mae_municipios.json,C1.Cabo Verde.MAE,3.2
+5g_mae_municipios.json,C1.Cabo Verde.MAE_eventos,2.05
+5g_mae_municipios.json,C1.Cabo Verde.MAE_persistencia,6.35
+5g_mae_municipios.json,C1.Guaxupé.MAE,2.73
+5g_mae_municipios.json,C1.Guaxupé.MAE_eventos,2.33
+5g_mae_municipios.json,C1.Guaxupé.MAE_persistencia,5.9
+5g_mae_municipios.json,C1.Muzambinho.MAE,4.11
+5g_mae_municipios.json,C1.Muzambinho.MAE_eventos,3.63
+5g_mae_municipios.json,C1.Muzambinho.MAE_persistencia,5.73
+5g_mae_municipios.json,C1.Nova Resende.MAE,5.64
+5g_mae_municipios.json,C1.Nova Resende.MAE_eventos,4.39
+5g_mae_municipios.json,C1.Nova Resende.MAE_persistencia,7.27
+5g_mae_municipios.json,C2.Cabo Verde.MAE,3.5
+5g_mae_municipios.json,C2.Cabo Verde.MAE_eventos,2.82
+5g_mae_municipios.json,C2.Cabo Verde.MAE_persistencia,6.35
+5g_mae_municipios.json,C2.Guaxupé.MAE,2.87
+5g_mae_municipios.json,C2.Guaxupé.MAE_eventos,3.38
+5g_mae_municipios.json,C2.Guaxupé.MAE_persistencia,5.9
+5g_mae_municipios.json,C2.Muzambinho.MAE,4.3
+5g_mae_municipios.json,C2.Muzambinho.MAE_eventos,3.07
+5g_mae_municipios.json,C2.Muzambinho.MAE_persistencia,5.73
+5g_mae_municipios.json,C2.Nova Resende.MAE,5.88
+5g_mae_municipios.json,C2.Nova Resende.MAE_eventos,6.32
+5g_mae_municipios.json,C2.Nova Resende.MAE_persistencia,7.27
+5g_mae_municipios.json,C3.Cabo Verde.MAE,3.8
+5g_mae_municipios.json,C3.Cabo Verde.MAE_eventos,2.18
+5g_mae_municipios.json,C3.Cabo Verde.MAE_persistencia,6.35
+5g_mae_municipios.json,C3.Guaxupé.MAE,3.34
+5g_mae_municipios.json,C3.Guaxupé.MAE_eventos,3.02
+5g_mae_municipios.json,C3.Guaxupé.MAE_persistencia,5.9
+5g_mae_municipios.json,C3.Muzambinho.MAE,4.03
+5g_mae_municipios.json,C3.Muzambinho.MAE_eventos,3.14
+5g_mae_municipios.json,C3.Muzambinho.MAE_persistencia,5.73
+5g_mae_municipios.json,C3.Nova Resende.MAE,5.41
+5g_mae_municipios.json,C3.Nova Resende.MAE_eventos,2.8
+5g_mae_municipios.json,C3.Nova Resende.MAE_persistencia,7.27
+5g_mae_municipios.json,C4.Cabo Verde.MAE,3.29
+5g_mae_municipios.json,C4.Cabo Verde.MAE_eventos,2.5
+5g_mae_municipios.json,C4.Cabo Verde.MAE_persistencia,6.35
+5g_mae_municipios.json,C4.Guaxupé.MAE,2.9
+5g_mae_municipios.json,C4.Guaxupé.MAE_eventos,3.33
+5g_mae_municipios.json,C4.Guaxupé.MAE_persistencia,5.9
+5g_mae_municipios.json,C4.Muzambinho.MAE,4.02
+5g_mae_municipios.json,C4.Muzambinho.MAE_eventos,3.91
+5g_mae_municipios.json,C4.Muzambinho.MAE_persistencia,5.73
+5g_mae_municipios.json,C4.Nova Resende.MAE,5.74
+5g_mae_municipios.json,C4.Nova Resende.MAE_eventos,5.96
+5g_mae_municipios.json,C4.Nova Resende.MAE_persistencia,7.27
+5g_mae_municipios.json,C5.Cabo Verde.MAE,2.92
+5g_mae_municipios.json,C5.Cabo Verde.MAE_persistencia,2.64
+5g_mae_municipios.json,C5.Cabo Verde.N,4
+5g_mae_municipios.json,C5.Guaxupé.MAE,3.47
+5g_mae_municipios.json,C5.Guaxupé.MAE_persistencia,3.54
+5g_mae_municipios.json,C5.Guaxupé.N,4
+5g_mae_municipios.json,C5.Muzambinho.MAE,3.6
+5g_mae_municipios.json,C5.Muzambinho.MAE_persistencia,2.86
+5g_mae_municipios.json,C5.Muzambinho.N,4
+5g_mae_municipios.json,C5.Nova Resende.MAE,5.65
+5g_mae_municipios.json,C5.Nova Resende.MAE_persistencia,3.42
+5g_mae_municipios.json,C5.Nova Resende.N,4
+5g_mae_municipios.json,C6.Cabo Verde.MAE,4.62
+5g_mae_municipios.json,C6.Cabo Verde.MAE_persistencia,7.33
+5g_mae_municipios.json,C6.Cabo Verde.N,7
+5g_mae_municipios.json,C6.Guaxupé.MAE,6.58
+5g_mae_municipios.json,C6.Guaxupé.MAE_persistencia,5.65
+5g_mae_municipios.json,C6.Guaxupé.N,7
+5g_mae_municipios.json,C6.Muzambinho.MAE,7.27
+5g_mae_municipios.json,C6.Muzambinho.MAE_persistencia,4.89
+5g_mae_municipios.json,C6.Muzambinho.N,7
+5g_mae_municipios.json,C6.Nova Resende.MAE,5.75
+5g_mae_municipios.json,C6.Nova Resende.MAE_persistencia,6.89
+5g_mae_municipios.json,C6.Nova Resende.N,7
+5i_robustez.json,sem_1991_2002.C1_kfold_MAE_conferencia,4.36
+5i_robustez.json,sem_1991_2002.C1_kfold_sqrt.MAE,4.18
+5i_robustez.json,sem_1991_2002.C1_kfold_sqrt.R2,0.573
+5i_robustez.json,sem_1991_2002.C1_kfold_sqrt.RMSE,5.38
+5i_robustez.json,sem_1991_2002.C1_safra_fora.MAE,6.13
+5i_robustez.json,sem_1991_2002.C1_safra_fora.R2,0.111
+5i_robustez.json,sem_1991_2002.C1_safra_fora.RMSE,7.76
+5i_robustez.json,sem_1991_2002.C1_safra_fora_vs_persistencia[0],0.7699
+5i_robustez.json,sem_1991_2002.C1_safra_fora_vs_persistencia[1],0.8462
+5i_robustez.json,sem_1991_2002.C1_safra_fora_vs_persistencia[2],10
+5i_robustez.json,sem_1991_2002.C1_safra_fora_vs_persistencia[3],23
+5i_robustez.json,sem_1991_2002.C2_kfold_MAE_conferencia,4.44
+5i_robustez.json,sem_1991_2002.C2_kfold_sqrt.MAE,4.14
+5i_robustez.json,sem_1991_2002.C2_kfold_sqrt.R2,0.57
+5i_robustez.json,sem_1991_2002.C2_kfold_sqrt.RMSE,5.39
+5i_robustez.json,sem_1991_2002.C2_menos_C1_kfold.IC95[0],-0.19
+5i_robustez.json,sem_1991_2002.C2_menos_C1_kfold.IC95[1],0.37
+5i_robustez.json,sem_1991_2002.C2_menos_C1_kfold.diferenca,0.08
+5i_robustez.json,sem_1991_2002.C2_menos_C1_safra_fora.IC95[0],-1.16
+5i_robustez.json,sem_1991_2002.C2_menos_C1_safra_fora.IC95[1],0.75
+5i_robustez.json,sem_1991_2002.C2_menos_C1_safra_fora.diferenca,-0.21
+5i_robustez.json,sem_1991_2002.C2_safra_fora.MAE,5.93
+5i_robustez.json,sem_1991_2002.C2_safra_fora.R2,0.195
+5i_robustez.json,sem_1991_2002.C2_safra_fora.RMSE,7.38
+5i_robustez.json,sem_1991_2002.C2_safra_fora_vs_persistencia[0],0.5682
+5i_robustez.json,sem_1991_2002.C2_safra_fora_vs_persistencia[1],0.5202
+5i_robustez.json,sem_1991_2002.C2_safra_fora_vs_persistencia[2],14
+5i_robustez.json,sem_1991_2002.C2_safra_fora_vs_persistencia[3],23
+5i_robustez.json,sem_1991_2002.C2_vs_C1_kfold_sqrt[0],0.6379
+5i_robustez.json,sem_1991_2002.C2_vs_C1_kfold_sqrt[1],0.5009
+5i_robustez.json,sem_1991_2002.C2_vs_C1_kfold_sqrt[2],14
+5i_robustez.json,sem_1991_2002.C2_vs_C1_kfold_sqrt[3],23
+5i_robustez.json,sem_1991_2002.C2_vs_C1_safra_fora[0],0.3688
+5i_robustez.json,sem_1991_2002.C2_vs_C1_safra_fora[1],0.2345
+5i_robustez.json,sem_1991_2002.C2_vs_C1_safra_fora[2],16
+5i_robustez.json,sem_1991_2002.C2_vs_C1_safra_fora[3],23
+5i_robustez.json,sem_1991_2002.C3_kfold_MAE_conferencia,4.71
+5i_robustez.json,sem_1991_2002.C3_kfold_sqrt.MAE,4.4
+5i_robustez.json,sem_1991_2002.C3_kfold_sqrt.R2,0.533
+5i_robustez.json,sem_1991_2002.C3_kfold_sqrt.RMSE,5.62
+5i_robustez.json,sem_1991_2002.C3_menos_C1_kfold.IC95[0],-0.01
+5i_robustez.json,sem_1991_2002.C3_menos_C1_kfold.IC95[1],0.73
+5i_robustez.json,sem_1991_2002.C3_menos_C1_kfold.diferenca,0.35
+5i_robustez.json,sem_1991_2002.C3_menos_C1_safra_fora.IC95[0],-0.49
+5i_robustez.json,sem_1991_2002.C3_menos_C1_safra_fora.IC95[1],0.85
+5i_robustez.json,sem_1991_2002.C3_menos_C1_safra_fora.diferenca,0.2
+5i_robustez.json,sem_1991_2002.C3_safra_fora.MAE,6.33
+5i_robustez.json,sem_1991_2002.C3_safra_fora.R2,0.059
+5i_robustez.json,sem_1991_2002.C3_safra_fora.RMSE,7.98
+5i_robustez.json,sem_1991_2002.C3_safra_fora_vs_persistencia[0],0.3377
+5i_robustez.json,sem_1991_2002.C3_safra_fora_vs_persistencia[1],0.6869
+5i_robustez.json,sem_1991_2002.C3_safra_fora_vs_persistencia[2],10
+5i_robustez.json,sem_1991_2002.C3_safra_fora_vs_persistencia[3],23
+5i_robustez.json,sem_1991_2002.C3_vs_C1_kfold_sqrt[0],0.2984
+5i_robustez.json,sem_1991_2002.C3_vs_C1_kfold_sqrt[1],0.3765
+5i_robustez.json,sem_1991_2002.C3_vs_C1_kfold_sqrt[2],10
+5i_robustez.json,sem_1991_2002.C3_vs_C1_kfold_sqrt[3],23
+5i_robustez.json,sem_1991_2002.C3_vs_C1_safra_fora[0],0.0744
+5i_robustez.json,sem_1991_2002.C3_vs_C1_safra_fora[1],0.5202
+5i_robustez.json,sem_1991_2002.C3_vs_C1_safra_fora[2],11
+5i_robustez.json,sem_1991_2002.C3_vs_C1_safra_fora[3],23
+5i_robustez.json,sem_1991_2002.C4_kfold_MAE_conferencia,4.48
+5i_robustez.json,sem_1991_2002.C4_kfold_sqrt.MAE,4.16
+5i_robustez.json,sem_1991_2002.C4_kfold_sqrt.R2,0.573
+5i_robustez.json,sem_1991_2002.C4_kfold_sqrt.RMSE,5.38
+5i_robustez.json,sem_1991_2002.C4_menos_C1_kfold.IC95[0],-0.18
+5i_robustez.json,sem_1991_2002.C4_menos_C1_kfold.IC95[1],0.44
+5i_robustez.json,sem_1991_2002.C4_menos_C1_kfold.diferenca,0.12
+5i_robustez.json,sem_1991_2002.C4_menos_C1_safra_fora.IC95[0],-0.96
+5i_robustez.json,sem_1991_2002.C4_menos_C1_safra_fora.IC95[1],0.85
+5i_robustez.json,sem_1991_2002.C4_menos_C1_safra_fora.diferenca,-0.05
+5i_robustez.json,sem_1991_2002.C4_safra_fora.MAE,6.08
+5i_robustez.json,sem_1991_2002.C4_safra_fora.R2,0.175
+5i_robustez.json,sem_1991_2002.C4_safra_fora.RMSE,7.47
+5i_robustez.json,sem_1991_2002.C4_safra_fora_vs_persistencia[0],0.9807
+5i_robustez.json,sem_1991_2002.C4_safra_fora_vs_persistencia[1],0.709
+5i_robustez.json,sem_1991_2002.C4_safra_fora_vs_persistencia[2],14
+5i_robustez.json,sem_1991_2002.C4_safra_fora_vs_persistencia[3],23
+5i_robustez.json,sem_1991_2002.C4_vs_C1_kfold_sqrt[0],0.4868
+5i_robustez.json,sem_1991_2002.C4_vs_C1_kfold_sqrt[1],0.7314
+5i_robustez.json,sem_1991_2002.C4_vs_C1_kfold_sqrt[2],13
+5i_robustez.json,sem_1991_2002.C4_vs_C1_kfold_sqrt[3],23
+5i_robustez.json,sem_1991_2002.C4_vs_C1_safra_fora[0],0.9168
+5i_robustez.json,sem_1991_2002.C4_vs_C1_safra_fora[1],0.7314
+5i_robustez.json,sem_1991_2002.C4_vs_C1_safra_fora[2],13
+5i_robustez.json,sem_1991_2002.C4_vs_C1_safra_fora[3],23
+5i_robustez.json,sem_1991_2002.N,230
+5i_robustez.json,sem_1991_2002.holm_safra_fora_vs_C1[0],1
+5i_robustez.json,sem_1991_2002.holm_safra_fora_vs_C1[1],1
+5i_robustez.json,sem_1991_2002.holm_safra_fora_vs_C1[2],0.4464
+5i_robustez.json,sem_1991_2002.holm_safra_fora_vs_C1[3],1
+5i_robustez.json,sem_1991_2002.holm_safra_fora_vs_C1[4],1
+5i_robustez.json,sem_1991_2002.holm_safra_fora_vs_C1[5],1
+5i_robustez.json,sem_1991_2002.persistencia.MAE,6.2
+5i_robustez.json,sem_1991_2002.persistencia.R2,0.104
+5i_robustez.json,sem_1991_2002.persistencia.RMSE,7.79
+5i_robustez.json,serie_completa.C1_kfold_MAE_conferencia,4.54
+5i_robustez.json,serie_completa.C1_kfold_sqrt.MAE,4.64
+5i_robustez.json,serie_completa.C1_kfold_sqrt.R2,0.406
+5i_robustez.json,serie_completa.C1_kfold_sqrt.RMSE,6.43
+5i_robustez.json,serie_completa.C1_safra_fora.MAE,6.21
+5i_robustez.json,serie_completa.C1_safra_fora.R2,0.078
+5i_robustez.json,serie_completa.C1_safra_fora.RMSE,8.01
+5i_robustez.json,serie_completa.C1_safra_fora_vs_persistencia[0],0.7936
+5i_robustez.json,serie_completa.C1_safra_fora_vs_persistencia[1],0.8907
+5i_robustez.json,serie_completa.C1_safra_fora_vs_persistencia[2],16
+5i_robustez.json,serie_completa.C1_safra_fora_vs_persistencia[3],35
+5i_robustez.json,serie_completa.C2_kfold_MAE_conferencia,4.71
+5i_robustez.json,serie_completa.C2_kfold_sqrt.MAE,4.65
+5i_robustez.json,serie_completa.C2_kfold_sqrt.R2,0.422
+5i_robustez.json,serie_completa.C2_kfold_sqrt.RMSE,6.34
+5i_robustez.json,serie_completa.C2_menos_C1_kfold.IC95[0],-0.07
+5i_robustez.json,serie_completa.C2_menos_C1_kfold.IC95[1],0.41
+5i_robustez.json,serie_completa.C2_menos_C1_kfold.diferenca,0.17
+5i_robustez.json,serie_completa.C2_menos_C1_safra_fora.IC95[0],-0.77
+5i_robustez.json,serie_completa.C2_menos_C1_safra_fora.IC95[1],0.56
+5i_robustez.json,serie_completa.C2_menos_C1_safra_fora.diferenca,-0.13
+5i_robustez.json,serie_completa.C2_safra_fora.MAE,6.08
+5i_robustez.json,serie_completa.C2_safra_fora.R2,0.075
+5i_robustez.json,serie_completa.C2_safra_fora.RMSE,8.03
+5i_robustez.json,serie_completa.C2_safra_fora_vs_persistencia[0],0.3416
+5i_robustez.json,serie_completa.C2_safra_fora_vs_persistencia[1],0.6799
+5i_robustez.json,serie_completa.C2_safra_fora_vs_persistencia[2],18
+5i_robustez.json,serie_completa.C2_safra_fora_vs_persistencia[3],35
+5i_robustez.json,serie_completa.C2_vs_C1_kfold_sqrt[0],0.5105
+5i_robustez.json,serie_completa.C2_vs_C1_kfold_sqrt[1],0.9549
+5i_robustez.json,serie_completa.C2_vs_C1_kfold_sqrt[2],18
+5i_robustez.json,serie_completa.C2_vs_C1_kfold_sqrt[3],35
+5i_robustez.json,serie_completa.C2_vs_C1_safra_fora[0],0.1925
+5i_robustez.json,serie_completa.C2_vs_C1_safra_fora[1],0.3945
+5i_robustez.json,serie_completa.C2_vs_C1_safra_fora[2],20
+5i_robustez.json,serie_completa.C2_vs_C1_safra_fora[3],35
+5i_robustez.json,serie_completa.C3_kfold_MAE_conferencia,4.76
+5i_robustez.json,serie_completa.C3_kfold_sqrt.MAE,4.88
+5i_robustez.json,serie_completa.C3_kfold_sqrt.R2,0.385
+5i_robustez.json,serie_completa.C3_kfold_sqrt.RMSE,6.55
+5i_robustez.json,serie_completa.C3_menos_C1_kfold.IC95[0],-0.07
+5i_robustez.json,serie_completa.C3_menos_C1_kfold.IC95[1],0.53
+5i_robustez.json,serie_completa.C3_menos_C1_kfold.diferenca,0.22
+5i_robustez.json,serie_completa.C3_menos_C1_safra_fora.IC95[0],-0.86
+5i_robustez.json,serie_completa.C3_menos_C1_safra_fora.IC95[1],0.09
+5i_robustez.json,serie_completa.C3_menos_C1_safra_fora.diferenca,-0.36
+5i_robustez.json,serie_completa.C3_safra_fora.MAE,5.85
+5i_robustez.json,serie_completa.C3_safra_fora.R2,0.166
+5i_robustez.json,serie_completa.C3_safra_fora.RMSE,7.62
+5i_robustez.json,serie_completa.C3_safra_fora_vs_persistencia[0],0.155
+5i_robustez.json,serie_completa.C3_safra_fora_vs_persistencia[1],0.4809
+5i_robustez.json,serie_completa.C3_safra_fora_vs_persistencia[2],18
+5i_robustez.json,serie_completa.C3_safra_fora_vs_persistencia[3],35
+5i_robustez.json,serie_completa.C3_vs_C1_kfold_sqrt[0],0.0447
+5i_robustez.json,serie_completa.C3_vs_C1_kfold_sqrt[1],0.3101
+5i_robustez.json,serie_completa.C3_vs_C1_kfold_sqrt[2],19
+5i_robustez.json,serie_completa.C3_vs_C1_kfold_sqrt[3],35
+5i_robustez.json,serie_completa.C3_vs_C1_safra_fora[0],0.0239
+5i_robustez.json,serie_completa.C3_vs_C1_safra_fora[1],0.1954
+5i_robustez.json,serie_completa.C3_vs_C1_safra_fora[2],20
+5i_robustez.json,serie_completa.C3_vs_C1_safra_fora[3],35
+5i_robustez.json,serie_completa.C4_kfold_MAE_conferencia,4.69
+5i_robustez.json,serie_completa.C4_kfold_sqrt.MAE,4.68
+5i_robustez.json,serie_completa.C4_kfold_sqrt.R2,0.419
+5i_robustez.json,serie_completa.C4_kfold_sqrt.RMSE,6.36
+5i_robustez.json,serie_completa.C4_menos_C1_kfold.IC95[0],-0.1
+5i_robustez.json,serie_completa.C4_menos_C1_kfold.IC95[1],0.4
+5i_robustez.json,serie_completa.C4_menos_C1_kfold.diferenca,0.15
+5i_robustez.json,serie_completa.C4_menos_C1_safra_fora.IC95[0],-0.8
+5i_robustez.json,serie_completa.C4_menos_C1_safra_fora.IC95[1],0.49
+5i_robustez.json,serie_completa.C4_menos_C1_safra_fora.diferenca,-0.16
+5i_robustez.json,serie_completa.C4_safra_fora.MAE,6.05
+5i_robustez.json,serie_completa.C4_safra_fora.R2,0.113
+5i_robustez.json,serie_completa.C4_safra_fora.RMSE,7.86
+5i_robustez.json,serie_completa.C4_safra_fora_vs_persistencia[0],0.3059
+5i_robustez.json,serie_completa.C4_safra_fora_vs_persistencia[1],0.728
+5i_robustez.json,serie_completa.C4_safra_fora_vs_persistencia[2],17
+5i_robustez.json,serie_completa.C4_safra_fora_vs_persistencia[3],35
+5i_robustez.json,serie_completa.C4_vs_C1_kfold_sqrt[0],0.4694
+5i_robustez.json,serie_completa.C4_vs_C1_kfold_sqrt[1],0.8779
+5i_robustez.json,serie_completa.C4_vs_C1_kfold_sqrt[2],19
+5i_robustez.json,serie_completa.C4_vs_C1_kfold_sqrt[3],35
+5i_robustez.json,serie_completa.C4_vs_C1_safra_fora[0],0.2739
+5i_robustez.json,serie_completa.C4_vs_C1_safra_fora[1],0.5654
+5i_robustez.json,serie_completa.C4_vs_C1_safra_fora[2],20
+5i_robustez.json,serie_completa.C4_vs_C1_safra_fora[3],35
+5i_robustez.json,serie_completa.N,350
+5i_robustez.json,serie_completa.holm_safra_fora_vs_C1[0],0.9625
+5i_robustez.json,serie_completa.holm_safra_fora_vs_C1[1],0.9625
+5i_robustez.json,serie_completa.holm_safra_fora_vs_C1[2],0.1434
+5i_robustez.json,serie_completa.holm_safra_fora_vs_C1[3],0.9625
+5i_robustez.json,serie_completa.holm_safra_fora_vs_C1[4],0.9625
+5i_robustez.json,serie_completa.holm_safra_fora_vs_C1[5],0.9625
+5i_robustez.json,serie_completa.persistencia.MAE,6.26
+5i_robustez.json,serie_completa.persistencia.R2,0.054
+5i_robustez.json,serie_completa.persistencia.RMSE,8.11
+e1_validacao_espacial_e_temporal.json,baseline_M_serie.MAE,6.26
+e1_validacao_espacial_e_temporal.json,baseline_M_serie.R2,0.054
+e1_validacao_espacial_e_temporal.json,baseline_M_serie.RMSE,8.11
+e1_validacao_espacial_e_temporal.json,groupkfold_municipio_completo.MAE,4.44
+e1_validacao_espacial_e_temporal.json,groupkfold_municipio_completo.R2,0.477
+e1_validacao_espacial_e_temporal.json,groupkfold_municipio_completo.RMSE,6.04
+e1_validacao_espacial_e_temporal.json,groupkfold_municipio_controles.MAE,4.46
+e1_validacao_espacial_e_temporal.json,groupkfold_municipio_controles.R2,0.455
+e1_validacao_espacial_e_temporal.json,groupkfold_municipio_controles.RMSE,6.16
+e1_validacao_espacial_e_temporal.json,groupkfold_municipio_sem_ndvi.MAE,4.56
+e1_validacao_espacial_e_temporal.json,groupkfold_municipio_sem_ndvi.R2,0.452
+e1_validacao_espacial_e_temporal.json,groupkfold_municipio_sem_ndvi.RMSE,6.18
+e1_validacao_espacial_e_temporal.json,holdout_2014_2023_baseline_M.MAE,4.85
+e1_validacao_espacial_e_temporal.json,holdout_2014_2023_baseline_M.R2,-0.214
+e1_validacao_espacial_e_temporal.json,holdout_2014_2023_baseline_M.RMSE,6.15
+e1_validacao_espacial_e_temporal.json,holdout_2014_2023_completo.MAE,4.28
+e1_validacao_espacial_e_temporal.json,holdout_2014_2023_completo.R2,0.025
+e1_validacao_espacial_e_temporal.json,holdout_2014_2023_completo.RMSE,5.52
+e1_validacao_espacial_e_temporal.json,holdout_2014_2023_controles.MAE,5.25
+e1_validacao_espacial_e_temporal.json,holdout_2014_2023_controles.R2,-0.414
+e1_validacao_espacial_e_temporal.json,holdout_2014_2023_controles.RMSE,6.64
+e1_validacao_espacial_e_temporal.json,holdout_2014_2023_sem_ndvi.MAE,5.06
+e1_validacao_espacial_e_temporal.json,holdout_2014_2023_sem_ndvi.R2,-0.371
+e1_validacao_espacial_e_temporal.json,holdout_2014_2023_sem_ndvi.RMSE,6.54
+e2_kfold_por_safra.json,kfold_media_dos_vizinhos_mesma_safra_MAE,4.34
+e2_kfold_por_safra.json,kfold_so_tendencia_MAE,4.33
+e2_kfold_por_safra.json,safra_inteira_fora_baseline_M_MAE,6.26
+e2_kfold_por_safra.json,safra_inteira_fora_completo_MAE,6.52
+e2_kfold_por_safra.json,safra_inteira_fora_controles_MAE,6.39
+e2_kfold_por_safra.json,safra_inteira_fora_sem_ndvi_MAE,6.63
+e2_kfold_por_safra.json,wilcoxon_completo_vs_baseline[0],0.344
+e2_kfold_por_safra.json,wilcoxon_completo_vs_baseline[1],0.4911
+e2_kfold_por_safra.json,wilcoxon_completo_vs_baseline[2],16
+e2_kfold_por_safra.json,wilcoxon_completo_vs_baseline[3],35
+e3_residualizacao.json,sem_1991_2002.MDI_no_residuo_pct.NDVI_Amplitude,10.3
+e3_residualizacao.json,sem_1991_2002.MDI_no_residuo_pct.NDVI_Estresse_Maximo,10.5
+e3_residualizacao.json,sem_1991_2002.MDI_no_residuo_pct.NDVI_Florada,19.5
+e3_residualizacao.json,sem_1991_2002.MDI_no_residuo_pct.NDVI_Vigor_Maximo,4
+e3_residualizacao.json,sem_1991_2002.MDI_no_residuo_pct.Precip_Enchimento_Graos,5.3
+e3_residualizacao.json,sem_1991_2002.MDI_no_residuo_pct.Precip_Florada_t1,8.8
+e3_residualizacao.json,sem_1991_2002.MDI_no_residuo_pct.Precip_Inverno_Risco_Geada_t1,11.3
+e3_residualizacao.json,sem_1991_2002.MDI_no_residuo_pct.Tmin_Abs_Enchimento_Graos,5.8
+e3_residualizacao.json,sem_1991_2002.MDI_no_residuo_pct.Tmin_Abs_Florada_t1,14.6
+e3_residualizacao.json,sem_1991_2002.MDI_no_residuo_pct.Tmin_Abs_Inverno_Risco_Geada_t1,9.9
+e3_residualizacao.json,sem_1991_2002.N,230
+e3_residualizacao.json,sem_1991_2002.SHAP_no_residuo_pct.NDVI_Amplitude,8.5
+e3_residualizacao.json,sem_1991_2002.SHAP_no_residuo_pct.NDVI_Estresse_Maximo,13.3
+e3_residualizacao.json,sem_1991_2002.SHAP_no_residuo_pct.NDVI_Florada,24.9
+e3_residualizacao.json,sem_1991_2002.SHAP_no_residuo_pct.NDVI_Vigor_Maximo,2
+e3_residualizacao.json,sem_1991_2002.SHAP_no_residuo_pct.Precip_Enchimento_Graos,4.4
+e3_residualizacao.json,sem_1991_2002.SHAP_no_residuo_pct.Precip_Florada_t1,10.9
+e3_residualizacao.json,sem_1991_2002.SHAP_no_residuo_pct.Precip_Inverno_Risco_Geada_t1,7.2
+e3_residualizacao.json,sem_1991_2002.SHAP_no_residuo_pct.Tmin_Abs_Enchimento_Graos,3.5
+e3_residualizacao.json,sem_1991_2002.SHAP_no_residuo_pct.Tmin_Abs_Florada_t1,13.6
+e3_residualizacao.json,sem_1991_2002.SHAP_no_residuo_pct.Tmin_Abs_Inverno_Risco_Geada_t1,11.9
+e3_residualizacao.json,sem_1991_2002.clima_e_ndvi.MAE_linear_mais_RF,4.33
+e3_residualizacao.json,sem_1991_2002.clima_e_ndvi.MAE_so_linear,5.86
+e3_residualizacao.json,sem_1991_2002.clima_e_ndvi.R2_do_residuo_fora_da_amostra,0.38
+e3_residualizacao.json,sem_1991_2002.clima_e_ndvi.wilcoxon_comb_vs_linear[0],0
+e3_residualizacao.json,sem_1991_2002.clima_e_ndvi.wilcoxon_comb_vs_linear[1],0.0024
+e3_residualizacao.json,sem_1991_2002.clima_e_ndvi.wilcoxon_comb_vs_linear[2],16
+e3_residualizacao.json,sem_1991_2002.clima_e_ndvi.wilcoxon_comb_vs_linear[3],23
+e3_residualizacao.json,sem_1991_2002.so_clima.MAE_linear_mais_RF,4.42
+e3_residualizacao.json,sem_1991_2002.so_clima.MAE_so_linear,5.86
+e3_residualizacao.json,sem_1991_2002.so_clima.R2_do_residuo_fora_da_amostra,0.373
+e3_residualizacao.json,sem_1991_2002.so_clima.wilcoxon_comb_vs_linear[0],0
+e3_residualizacao.json,sem_1991_2002.so_clima.wilcoxon_comb_vs_linear[1],0.006
+e3_residualizacao.json,sem_1991_2002.so_clima.wilcoxon_comb_vs_linear[2],16
+e3_residualizacao.json,sem_1991_2002.so_clima.wilcoxon_comb_vs_linear[3],23
+e3_residualizacao.json,sem_1991_2002.so_ndvi.MAE_linear_mais_RF,5.14
+e3_residualizacao.json,sem_1991_2002.so_ndvi.MAE_so_linear,5.86
+e3_residualizacao.json,sem_1991_2002.so_ndvi.R2_do_residuo_fora_da_amostra,0.184
+e3_residualizacao.json,sem_1991_2002.so_ndvi.wilcoxon_comb_vs_linear[0],0.0033
+e3_residualizacao.json,sem_1991_2002.so_ndvi.wilcoxon_comb_vs_linear[1],0.1601
+e3_residualizacao.json,sem_1991_2002.so_ndvi.wilcoxon_comb_vs_linear[2],14
+e3_residualizacao.json,sem_1991_2002.so_ndvi.wilcoxon_comb_vs_linear[3],23
+e3_residualizacao.json,serie_completa.MDI_no_residuo_pct.NDVI_Amplitude,3.1
+e3_residualizacao.json,serie_completa.MDI_no_residuo_pct.NDVI_Estresse_Maximo,3.2
+e3_residualizacao.json,serie_completa.MDI_no_residuo_pct.NDVI_Florada,14.4
+e3_residualizacao.json,serie_completa.MDI_no_residuo_pct.NDVI_Vigor_Maximo,8.2
+e3_residualizacao.json,serie_completa.MDI_no_residuo_pct.Precip_Enchimento_Graos,2
+e3_residualizacao.json,serie_completa.MDI_no_residuo_pct.Precip_Florada_t1,19.9
+e3_residualizacao.json,serie_completa.MDI_no_residuo_pct.Precip_Inverno_Risco_Geada_t1,10.2
+e3_residualizacao.json,serie_completa.MDI_no_residuo_pct.Tmin_Abs_Enchimento_Graos,11.9
+e3_residualizacao.json,serie_completa.MDI_no_residuo_pct.Tmin_Abs_Florada_t1,17.5
+e3_residualizacao.json,serie_completa.MDI_no_residuo_pct.Tmin_Abs_Inverno_Risco_Geada_t1,9.4
+e3_residualizacao.json,serie_completa.N,350
+e3_residualizacao.json,serie_completa.SHAP_no_residuo_pct.NDVI_Amplitude,1.5
+e3_residualizacao.json,serie_completa.SHAP_no_residuo_pct.NDVI_Estresse_Maximo,2.5
+e3_residualizacao.json,serie_completa.SHAP_no_residuo_pct.NDVI_Florada,21.1
+e3_residualizacao.json,serie_completa.SHAP_no_residuo_pct.NDVI_Vigor_Maximo,5.5
+e3_residualizacao.json,serie_completa.SHAP_no_residuo_pct.Precip_Enchimento_Graos,1.1
+e3_residualizacao.json,serie_completa.SHAP_no_residuo_pct.Precip_Florada_t1,22.7
+e3_residualizacao.json,serie_completa.SHAP_no_residuo_pct.Precip_Inverno_Risco_Geada_t1,9.3
+e3_residualizacao.json,serie_completa.SHAP_no_residuo_pct.Tmin_Abs_Enchimento_Graos,12.3
+e3_residualizacao.json,serie_completa.SHAP_no_residuo_pct.Tmin_Abs_Florada_t1,16.6
+e3_residualizacao.json,serie_completa.SHAP_no_residuo_pct.Tmin_Abs_Inverno_Risco_Geada_t1,7.4
+e3_residualizacao.json,serie_completa.clima_e_ndvi.MAE_linear_mais_RF,4.87
+e3_residualizacao.json,serie_completa.clima_e_ndvi.MAE_so_linear,5.93
+e3_residualizacao.json,serie_completa.clima_e_ndvi.R2_do_residuo_fora_da_amostra,0.306
+e3_residualizacao.json,serie_completa.clima_e_ndvi.wilcoxon_comb_vs_linear[0],0
+e3_residualizacao.json,serie_completa.clima_e_ndvi.wilcoxon_comb_vs_linear[1],0.0067
+e3_residualizacao.json,serie_completa.clima_e_ndvi.wilcoxon_comb_vs_linear[2],23
+e3_residualizacao.json,serie_completa.clima_e_ndvi.wilcoxon_comb_vs_linear[3],35
+e3_residualizacao.json,serie_completa.so_clima.MAE_linear_mais_RF,4.85
+e3_residualizacao.json,serie_completa.so_clima.MAE_so_linear,5.93
+e3_residualizacao.json,serie_completa.so_clima.R2_do_residuo_fora_da_amostra,0.301
+e3_residualizacao.json,serie_completa.so_clima.wilcoxon_comb_vs_linear[0],0
+e3_residualizacao.json,serie_completa.so_clima.wilcoxon_comb_vs_linear[1],0.0034
+e3_residualizacao.json,serie_completa.so_clima.wilcoxon_comb_vs_linear[2],24
+e3_residualizacao.json,serie_completa.so_clima.wilcoxon_comb_vs_linear[3],35
+e3_residualizacao.json,serie_completa.so_ndvi.MAE_linear_mais_RF,5.69
+e3_residualizacao.json,serie_completa.so_ndvi.MAE_so_linear,5.93
+e3_residualizacao.json,serie_completa.so_ndvi.R2_do_residuo_fora_da_amostra,0.109
+e3_residualizacao.json,serie_completa.so_ndvi.wilcoxon_comb_vs_linear[0],0.0821
+e3_residualizacao.json,serie_completa.so_ndvi.wilcoxon_comb_vs_linear[1],0.4413
+e3_residualizacao.json,serie_completa.so_ndvi.wilcoxon_comb_vs_linear[2],20
+e3_residualizacao.json,serie_completa.so_ndvi.wilcoxon_comb_vs_linear[3],35
+e4_deficit_hidrico.json,MAE_completo,4.69
+e4_deficit_hidrico.json,MAE_completo_mais_DEF,4.55
+e4_deficit_hidrico.json,MAE_controles,4.54
+e4_deficit_hidrico.json,MAE_controles_mais_DEF,4.73
+e4_deficit_hidrico.json,MDI_das_variaveis_do_balanco_pct.DEF_Expansao_Graos,0.1
+e4_deficit_hidrico.json,MDI_das_variaveis_do_balanco_pct.DEF_Florada,6.2
+e4_deficit_hidrico.json,MDI_das_variaveis_do_balanco_pct.Tmax_Expansao_Graos,4.1
+e4_deficit_hidrico.json,wilcoxon_completo_vs_completo_mais_DEF[0],0.023
+e4_deficit_hidrico.json,wilcoxon_completo_vs_completo_mais_DEF[1],0.0124
+e4_deficit_hidrico.json,wilcoxon_completo_vs_completo_mais_DEF[2],25
+e4_deficit_hidrico.json,wilcoxon_completo_vs_completo_mais_DEF[3],35
+e4_deficit_hidrico.json,wilcoxon_controles_vs_controles_mais_DEF[0],0.3534
+e4_deficit_hidrico.json,wilcoxon_controles_vs_controles_mais_DEF[1],0.5764
+e4_deficit_hidrico.json,wilcoxon_controles_vs_controles_mais_DEF[2],18
+e4_deficit_hidrico.json,wilcoxon_controles_vs_controles_mais_DEF[3],35
+e5_dano_shap.json,efeito_medio_absoluto_do_clima_em_uma_safra,1.53
+e5_dano_shap.json,faixa_do_efeito_do_clima[0],-4.99
+e5_dano_shap.json,faixa_do_efeito_do_clima[1],4.06
+e5_dano_shap.json,safra_2003_SHAP_tmin_florada,-4.26
+e5_dano_shap.json,safras_com_inverno_mais_seco_SHAP.1990,-0.19
+e5_dano_shap.json,safras_com_inverno_mais_seco_SHAP.2011,-2.28
+e5_dano_shap.json,safras_com_inverno_mais_seco_SHAP.2021,-2.57
+e5_dano_shap.json,safras_com_inverno_mais_seco_SHAP.2022,-2.23
+e5_dano_shap.json,safras_seguintes_referencia_fixa[0].Clima (fora da partição),-1.3
+e5_dano_shap.json,safras_seguintes_referencia_fixa[0].Efeito do NDVI,-1.7
+e5_dano_shap.json,safras_seguintes_referencia_fixa[0].Efeito do clima,-2
+e5_dano_shap.json,safras_seguintes_referencia_fixa[0].Evento,Geada de 2021
+e5_dano_shap.json,safras_seguintes_referencia_fixa[0].Municípios com queda,10
+e5_dano_shap.json,safras_seguintes_referencia_fixa[0].NDVI (fora da partição),-2
+e5_dano_shap.json,safras_seguintes_referencia_fixa[0].Não explicado,-3.1
+e5_dano_shap.json,safras_seguintes_referencia_fixa[0].Observado,20.5
+e5_dano_shap.json,safras_seguintes_referencia_fixa[0].Queda,-6.8
+e5_dano_shap.json,safras_seguintes_referencia_fixa[0].Queda (%),-25
+e5_dano_shap.json,safras_seguintes_referencia_fixa[0].Referência (3 safras antes),27.3
+e5_dano_shap.json,safras_seguintes_referencia_fixa[0].Safra,2022
+e5_dano_shap.json,safras_seguintes_referencia_fixa[0].Safra afetada,1ª
+e5_dano_shap.json,safras_seguintes_referencia_fixa[0].Safras da referência,2019-2021
+e5_dano_shap.json,safras_seguintes_referencia_fixa[1].Clima (fora da partição),0.1
+e5_dano_shap.json,safras_seguintes_referencia_fixa[1].Efeito do NDVI,-1.1
+e5_dano_shap.json,safras_seguintes_referencia_fixa[1].Efeito do clima,-0.1
+e5_dano_shap.json,safras_seguintes_referencia_fixa[1].Evento,Geada de 2021
+e5_dano_shap.json,safras_seguintes_referencia_fixa[1].Municípios com queda,9
+e5_dano_shap.json,safras_seguintes_referencia_fixa[1].NDVI (fora da partição),-1.2
+e5_dano_shap.json,safras_seguintes_referencia_fixa[1].Não explicado,-1.5
+e5_dano_shap.json,safras_seguintes_referencia_fixa[1].Observado,24.6
+e5_dano_shap.json,safras_seguintes_referencia_fixa[1].Queda,-2.7
+e5_dano_shap.json,safras_seguintes_referencia_fixa[1].Queda (%),-10
+e5_dano_shap.json,safras_seguintes_referencia_fixa[1].Referência (3 safras antes),27.3
+e5_dano_shap.json,safras_seguintes_referencia_fixa[1].Safra,2023
+e5_dano_shap.json,safras_seguintes_referencia_fixa[1].Safra afetada,2ª
+e5_dano_shap.json,safras_seguintes_referencia_fixa[1].Safras da referência,2019-2021
+e5_dano_shap.json,safras_seguintes_referencia_fixa[2].Clima (fora da partição),0.6
+e5_dano_shap.json,safras_seguintes_referencia_fixa[2].Efeito do NDVI,-1.4
+e5_dano_shap.json,safras_seguintes_referencia_fixa[2].Efeito do clima,-0.3
+e5_dano_shap.json,safras_seguintes_referencia_fixa[2].Evento,Geada de 1994
+e5_dano_shap.json,safras_seguintes_referencia_fixa[2].Municípios com queda,10
+e5_dano_shap.json,safras_seguintes_referencia_fixa[2].NDVI (fora da partição),-1.8
+e5_dano_shap.json,safras_seguintes_referencia_fixa[2].Não explicado,-5.5
+e5_dano_shap.json,safras_seguintes_referencia_fixa[2].Observado,13.1
+e5_dano_shap.json,safras_seguintes_referencia_fixa[2].Queda,-7.2
+e5_dano_shap.json,safras_seguintes_referencia_fixa[2].Queda (%),-36
+e5_dano_shap.json,safras_seguintes_referencia_fixa[2].Referência (3 safras antes),20.3
+e5_dano_shap.json,safras_seguintes_referencia_fixa[2].Safra,1995
+e5_dano_shap.json,safras_seguintes_referencia_fixa[2].Safra afetada,1ª
+e5_dano_shap.json,safras_seguintes_referencia_fixa[2].Safras da referência,1992-1994
+e5_dano_shap.json,safras_seguintes_referencia_fixa[3].Clima (fora da partição),1.7
+e5_dano_shap.json,safras_seguintes_referencia_fixa[3].Efeito do NDVI,-0.5
+e5_dano_shap.json,safras_seguintes_referencia_fixa[3].Efeito do clima,1.5
+e5_dano_shap.json,safras_seguintes_referencia_fixa[3].Evento,Geada de 1994
+e5_dano_shap.json,safras_seguintes_referencia_fixa[3].Municípios com queda,9
+e5_dano_shap.json,safras_seguintes_referencia_fixa[3].NDVI (fora da partição),-0.5
+e5_dano_shap.json,safras_seguintes_referencia_fixa[3].Não explicado,-1.4
+e5_dano_shap.json,safras_seguintes_referencia_fixa[3].Observado,19.9
+e5_dano_shap.json,safras_seguintes_referencia_fixa[3].Queda,-0.4
+e5_dano_shap.json,safras_seguintes_referencia_fixa[3].Queda (%),-2
+e5_dano_shap.json,safras_seguintes_referencia_fixa[3].Referência (3 safras antes),20.3
+e5_dano_shap.json,safras_seguintes_referencia_fixa[3].Safra,1996
+e5_dano_shap.json,safras_seguintes_referencia_fixa[3].Safra afetada,2ª
+e5_dano_shap.json,safras_seguintes_referencia_fixa[3].Safras da referência,1992-1994
+e5_dano_shap.json,safras_seguintes_referencia_fixa[4].Clima (fora da partição),-0.1
+e5_dano_shap.json,safras_seguintes_referencia_fixa[4].Efeito do NDVI,1
+e5_dano_shap.json,safras_seguintes_referencia_fixa[4].Efeito do clima,0.1
+e5_dano_shap.json,safras_seguintes_referencia_fixa[4].Evento,Seca de 2014
+e5_dano_shap.json,safras_seguintes_referencia_fixa[4].Municípios com queda,2
+e5_dano_shap.json,safras_seguintes_referencia_fixa[4].NDVI (fora da partição),1.6
+e5_dano_shap.json,safras_seguintes_referencia_fixa[4].Não explicado,0.2
+e5_dano_shap.json,safras_seguintes_referencia_fixa[4].Observado,26.9
+e5_dano_shap.json,safras_seguintes_referencia_fixa[4].Queda,1.4
+e5_dano_shap.json,safras_seguintes_referencia_fixa[4].Queda (%),5
+e5_dano_shap.json,safras_seguintes_referencia_fixa[4].Referência (3 safras antes),25.6
+e5_dano_shap.json,safras_seguintes_referencia_fixa[4].Safra,2014
+e5_dano_shap.json,safras_seguintes_referencia_fixa[4].Safra afetada,1ª
+e5_dano_shap.json,safras_seguintes_referencia_fixa[4].Safras da referência,2011-2013
+e5_dano_shap.json,safras_seguintes_referencia_fixa[5].Clima (fora da partição),0.7
+e5_dano_shap.json,safras_seguintes_referencia_fixa[5].Efeito do NDVI,0.1
+e5_dano_shap.json,safras_seguintes_referencia_fixa[5].Efeito do clima,0.6
+e5_dano_shap.json,safras_seguintes_referencia_fixa[5].Evento,Seca de 2014
+e5_dano_shap.json,safras_seguintes_referencia_fixa[5].Municípios com queda,3
+e5_dano_shap.json,safras_seguintes_referencia_fixa[5].NDVI (fora da partição),0.3
+e5_dano_shap.json,safras_seguintes_referencia_fixa[5].Não explicado,0.4
+e5_dano_shap.json,safras_seguintes_referencia_fixa[5].Observado,26.6
+e5_dano_shap.json,safras_seguintes_referencia_fixa[5].Queda,1.1
+e5_dano_shap.json,safras_seguintes_referencia_fixa[5].Queda (%),4
+e5_dano_shap.json,safras_seguintes_referencia_fixa[5].Referência (3 safras antes),25.6
+e5_dano_shap.json,safras_seguintes_referencia_fixa[5].Safra,2015
+e5_dano_shap.json,safras_seguintes_referencia_fixa[5].Safra afetada,2ª
+e5_dano_shap.json,safras_seguintes_referencia_fixa[5].Safras da referência,2011-2013
+e5_dano_shap.json,tabela[0].Efeito dela,-0.3
+e5_dano_shap.json,tabela[0].Efeito do NDVI,0.2
+e5_dano_shap.json,tabela[0].Efeito do clima,0.1
+e5_dano_shap.json,tabela[0].Evento,Geada de 1994
+e5_dano_shap.json,tabela[0].M(t),19.7
+e5_dano_shap.json,tabela[0].Observado,21.2
+e5_dano_shap.json,tabela[0].Observado - M(t),1.5
+e5_dano_shap.json,tabela[0].Safra,1994
+e5_dano_shap.json,tabela[0].Variável climática de maior efeito negativo,Precip_Florada_t1
+e5_dano_shap.json,tabela[1].Efeito dela,-1.2
+e5_dano_shap.json,tabela[1].Efeito do NDVI,-1.4
+e5_dano_shap.json,tabela[1].Efeito do clima,-0.3
+e5_dano_shap.json,tabela[1].Evento,Após a geada de 1994
+e5_dano_shap.json,tabela[1].M(t),20.3
+e5_dano_shap.json,tabela[1].Observado,13.1
+e5_dano_shap.json,tabela[1].Observado - M(t),-7.2
+e5_dano_shap.json,tabela[1].Safra,1995
+e5_dano_shap.json,tabela[1].Variável climática de maior efeito negativo,Precip_Florada_t1
+e5_dano_shap.json,tabela[2].Efeito dela,-0.1
+e5_dano_shap.json,tabela[2].Efeito do NDVI,-0.3
+e5_dano_shap.json,tabela[2].Efeito do clima,1.2
+e5_dano_shap.json,tabela[2].Evento,Geada de 2000
+e5_dano_shap.json,tabela[2].M(t),28.5
+e5_dano_shap.json,tabela[2].Observado,22.4
+e5_dano_shap.json,tabela[2].Observado - M(t),-6.1
+e5_dano_shap.json,tabela[2].Safra,2000
+e5_dano_shap.json,tabela[2].Variável climática de maior efeito negativo,Tmin_Abs_Florada_t1
+e5_dano_shap.json,tabela[3].Efeito dela,-1
+e5_dano_shap.json,tabela[3].Efeito do NDVI,0.3
+e5_dano_shap.json,tabela[3].Efeito do clima,0.6
+e5_dano_shap.json,tabela[3].Evento,Após a geada de 2000
+e5_dano_shap.json,tabela[3].M(t),26.2
+e5_dano_shap.json,tabela[3].Observado,20.2
+e5_dano_shap.json,tabela[3].Observado - M(t),-6.1
+e5_dano_shap.json,tabela[3].Safra,2001
+e5_dano_shap.json,tabela[3].Variável climática de maior efeito negativo,Tmin_Abs_Enchimento_Graos
+e5_dano_shap.json,tabela[4].Efeito dela,-0.4
+e5_dano_shap.json,tabela[4].Efeito do NDVI,1
+e5_dano_shap.json,tabela[4].Efeito do clima,0.1
+e5_dano_shap.json,tabela[4].Evento,Seca de 2014
+e5_dano_shap.json,tabela[4].M(t),25.6
+e5_dano_shap.json,tabela[4].Observado,26.9
+e5_dano_shap.json,tabela[4].Observado - M(t),1.4
+e5_dano_shap.json,tabela[4].Safra,2014
+e5_dano_shap.json,tabela[4].Variável climática de maior efeito negativo,Precip_Florada_t1
+e5_dano_shap.json,tabela[5].Efeito dela,-0.2
+e5_dano_shap.json,tabela[5].Efeito do NDVI,0.1
+e5_dano_shap.json,tabela[5].Efeito do clima,0.6
+e5_dano_shap.json,tabela[5].Evento,Após a seca de 2014
+e5_dano_shap.json,tabela[5].M(t),27.5
+e5_dano_shap.json,tabela[5].Observado,26.6
+e5_dano_shap.json,tabela[5].Observado - M(t),-0.9
+e5_dano_shap.json,tabela[5].Safra,2015
+e5_dano_shap.json,tabela[5].Variável climática de maior efeito negativo,Tmin_Abs_Florada_t1
+e5_dano_shap.json,tabela[6].Efeito dela,-2.6
+e5_dano_shap.json,tabela[6].Efeito do NDVI,-1.2
+e5_dano_shap.json,tabela[6].Efeito do clima,-1.6
+e5_dano_shap.json,tabela[6].Evento,Geada de 2021
+e5_dano_shap.json,tabela[6].M(t),29.9
+e5_dano_shap.json,tabela[6].Observado,21
+e5_dano_shap.json,tabela[6].Observado - M(t),-8.9
+e5_dano_shap.json,tabela[6].Safra,2021
+e5_dano_shap.json,tabela[6].Variável climática de maior efeito negativo,Precip_Inverno_Risco_Geada_t1
+e5_dano_shap.json,tabela[7].Efeito dela,-2.2
+e5_dano_shap.json,tabela[7].Efeito do NDVI,-1.7
+e5_dano_shap.json,tabela[7].Efeito do clima,-2
+e5_dano_shap.json,tabela[7].Evento,Após a geada de 2021
+e5_dano_shap.json,tabela[7].M(t),27.3
+e5_dano_shap.json,tabela[7].Observado,20.5
+e5_dano_shap.json,tabela[7].Observado - M(t),-6.8
+e5_dano_shap.json,tabela[7].Safra,2022
+e5_dano_shap.json,tabela[7].Variável climática de maior efeito negativo,Precip_Inverno_Risco_Geada_t1
+e5_dano_shap.json,tabela[8].Efeito dela,-0.3
+e5_dano_shap.json,tabela[8].Efeito do NDVI,-1.1
+e5_dano_shap.json,tabela[8].Efeito do clima,-0.1
+e5_dano_shap.json,tabela[8].Evento,Segunda safra após a geada de 2021
+e5_dano_shap.json,tabela[8].M(t),24.6
+e5_dano_shap.json,tabela[8].Observado,24.6
+e5_dano_shap.json,tabela[8].Observado - M(t),0
+e5_dano_shap.json,tabela[8].Safra,2023
+e5_dano_shap.json,tabela[8].Variável climática de maior efeito negativo,Precip_Florada_t1
+e5_dano_shap_por_evento.csv,1994 | Geada de 1994 | Precip_Florada_t1 :: Efeito dela,-0.3
+e5_dano_shap_por_evento.csv,1994 | Geada de 1994 | Precip_Florada_t1 :: Efeito do NDVI,0.2
+e5_dano_shap_por_evento.csv,1994 | Geada de 1994 | Precip_Florada_t1 :: Efeito do clima,0.1
+e5_dano_shap_por_evento.csv,1994 | Geada de 1994 | Precip_Florada_t1 :: M(t),19.7
+e5_dano_shap_por_evento.csv,1994 | Geada de 1994 | Precip_Florada_t1 :: Observado,21.2
+e5_dano_shap_por_evento.csv,1994 | Geada de 1994 | Precip_Florada_t1 :: Observado - M(t),1.5
+e5_dano_shap_por_evento.csv,1995 | Após a geada de 1994 | Precip_Florada_t1 :: Efeito dela,-1.2
+e5_dano_shap_por_evento.csv,1995 | Após a geada de 1994 | Precip_Florada_t1 :: Efeito do NDVI,-1.4
+e5_dano_shap_por_evento.csv,1995 | Após a geada de 1994 | Precip_Florada_t1 :: Efeito do clima,-0.3
+e5_dano_shap_por_evento.csv,1995 | Após a geada de 1994 | Precip_Florada_t1 :: M(t),20.3
+e5_dano_shap_por_evento.csv,1995 | Após a geada de 1994 | Precip_Florada_t1 :: Observado,13.1
+e5_dano_shap_por_evento.csv,1995 | Após a geada de 1994 | Precip_Florada_t1 :: Observado - M(t),-7.2
+e5_dano_shap_por_evento.csv,2000 | Geada de 2000 | Tmin_Abs_Florada_t1 :: Efeito dela,-0.1
+e5_dano_shap_por_evento.csv,2000 | Geada de 2000 | Tmin_Abs_Florada_t1 :: Efeito do NDVI,-0.3
+e5_dano_shap_por_evento.csv,2000 | Geada de 2000 | Tmin_Abs_Florada_t1 :: Efeito do clima,1.2
+e5_dano_shap_por_evento.csv,2000 | Geada de 2000 | Tmin_Abs_Florada_t1 :: M(t),28.5
+e5_dano_shap_por_evento.csv,2000 | Geada de 2000 | Tmin_Abs_Florada_t1 :: Observado,22.4
+e5_dano_shap_por_evento.csv,2000 | Geada de 2000 | Tmin_Abs_Florada_t1 :: Observado - M(t),-6.1
+e5_dano_shap_por_evento.csv,2001 | Após a geada de 2000 | Tmin_Abs_Enchimento_Graos :: Efeito dela,-1
+e5_dano_shap_por_evento.csv,2001 | Após a geada de 2000 | Tmin_Abs_Enchimento_Graos :: Efeito do NDVI,0.3
+e5_dano_shap_por_evento.csv,2001 | Após a geada de 2000 | Tmin_Abs_Enchimento_Graos :: Efeito do clima,0.6
+e5_dano_shap_por_evento.csv,2001 | Após a geada de 2000 | Tmin_Abs_Enchimento_Graos :: M(t),26.2
+e5_dano_shap_por_evento.csv,2001 | Após a geada de 2000 | Tmin_Abs_Enchimento_Graos :: Observado,20.2
+e5_dano_shap_por_evento.csv,2001 | Após a geada de 2000 | Tmin_Abs_Enchimento_Graos :: Observado - M(t),-6.1
+e5_dano_shap_por_evento.csv,2014 | Seca de 2014 | Precip_Florada_t1 :: Efeito dela,-0.4
+e5_dano_shap_por_evento.csv,2014 | Seca de 2014 | Precip_Florada_t1 :: Efeito do NDVI,1
+e5_dano_shap_por_evento.csv,2014 | Seca de 2014 | Precip_Florada_t1 :: Efeito do clima,0.1
+e5_dano_shap_por_evento.csv,2014 | Seca de 2014 | Precip_Florada_t1 :: M(t),25.6
+e5_dano_shap_por_evento.csv,2014 | Seca de 2014 | Precip_Florada_t1 :: Observado,26.9
+e5_dano_shap_por_evento.csv,2014 | Seca de 2014 | Precip_Florada_t1 :: Observado - M(t),1.4
+e5_dano_shap_por_evento.csv,2015 | Após a seca de 2014 | Tmin_Abs_Florada_t1 :: Efeito dela,-0.2
+e5_dano_shap_por_evento.csv,2015 | Após a seca de 2014 | Tmin_Abs_Florada_t1 :: Efeito do NDVI,0.1
+e5_dano_shap_por_evento.csv,2015 | Após a seca de 2014 | Tmin_Abs_Florada_t1 :: Efeito do clima,0.6
+e5_dano_shap_por_evento.csv,2015 | Após a seca de 2014 | Tmin_Abs_Florada_t1 :: M(t),27.5
+e5_dano_shap_por_evento.csv,2015 | Após a seca de 2014 | Tmin_Abs_Florada_t1 :: Observado,26.6
+e5_dano_shap_por_evento.csv,2015 | Após a seca de 2014 | Tmin_Abs_Florada_t1 :: Observado - M(t),-0.9
+e5_dano_shap_por_evento.csv,2021 | Geada de 2021 | Precip_Inverno_Risco_Geada_t1 :: Efeito dela,-2.6
+e5_dano_shap_por_evento.csv,2021 | Geada de 2021 | Precip_Inverno_Risco_Geada_t1 :: Efeito do NDVI,-1.2
+e5_dano_shap_por_evento.csv,2021 | Geada de 2021 | Precip_Inverno_Risco_Geada_t1 :: Efeito do clima,-1.6
+e5_dano_shap_por_evento.csv,2021 | Geada de 2021 | Precip_Inverno_Risco_Geada_t1 :: M(t),29.9
+e5_dano_shap_por_evento.csv,2021 | Geada de 2021 | Precip_Inverno_Risco_Geada_t1 :: Observado,21
+e5_dano_shap_por_evento.csv,2021 | Geada de 2021 | Precip_Inverno_Risco_Geada_t1 :: Observado - M(t),-8.9
+e5_dano_shap_por_evento.csv,2022 | Após a geada de 2021 | Precip_Inverno_Risco_Geada_t1 :: Efeito dela,-2.2
+e5_dano_shap_por_evento.csv,2022 | Após a geada de 2021 | Precip_Inverno_Risco_Geada_t1 :: Efeito do NDVI,-1.7
+e5_dano_shap_por_evento.csv,2022 | Após a geada de 2021 | Precip_Inverno_Risco_Geada_t1 :: Efeito do clima,-2
+e5_dano_shap_por_evento.csv,2022 | Após a geada de 2021 | Precip_Inverno_Risco_Geada_t1 :: M(t),27.3
+e5_dano_shap_por_evento.csv,2022 | Após a geada de 2021 | Precip_Inverno_Risco_Geada_t1 :: Observado,20.5
+e5_dano_shap_por_evento.csv,2022 | Após a geada de 2021 | Precip_Inverno_Risco_Geada_t1 :: Observado - M(t),-6.8
+e5_dano_shap_por_evento.csv,2023 | Segunda safra após a geada de 2021 | Precip_Florada_t1 :: Efeito dela,-0.3
+e5_dano_shap_por_evento.csv,2023 | Segunda safra após a geada de 2021 | Precip_Florada_t1 :: Efeito do NDVI,-1.1
+e5_dano_shap_por_evento.csv,2023 | Segunda safra após a geada de 2021 | Precip_Florada_t1 :: Efeito do clima,-0.1
+e5_dano_shap_por_evento.csv,2023 | Segunda safra após a geada de 2021 | Precip_Florada_t1 :: M(t),24.6
+e5_dano_shap_por_evento.csv,2023 | Segunda safra após a geada de 2021 | Precip_Florada_t1 :: Observado,24.6
+e5_dano_shap_por_evento.csv,2023 | Segunda safra após a geada de 2021 | Precip_Florada_t1 :: Observado - M(t),0
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 1ª | 1992-1994 :: Clima (fora da partição),0.6
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 1ª | 1992-1994 :: Efeito do NDVI,-1.4
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 1ª | 1992-1994 :: Efeito do clima,-0.3
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 1ª | 1992-1994 :: Municípios com queda,10
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 1ª | 1992-1994 :: NDVI (fora da partição),-1.8
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 1ª | 1992-1994 :: Não explicado,-5.5
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 1ª | 1992-1994 :: Observado,13.1
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 1ª | 1992-1994 :: Queda,-7.2
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 1ª | 1992-1994 :: Queda (%),-36
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 1ª | 1992-1994 :: Referência (3 safras antes),20.3
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 1ª | 1992-1994 :: Safra,1995
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 2ª | 1992-1994 :: Clima (fora da partição),1.7
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 2ª | 1992-1994 :: Efeito do NDVI,-0.5
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 2ª | 1992-1994 :: Efeito do clima,1.5
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 2ª | 1992-1994 :: Municípios com queda,9
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 2ª | 1992-1994 :: NDVI (fora da partição),-0.5
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 2ª | 1992-1994 :: Não explicado,-1.4
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 2ª | 1992-1994 :: Observado,19.9
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 2ª | 1992-1994 :: Queda,-0.4
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 2ª | 1992-1994 :: Queda (%),-2
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 2ª | 1992-1994 :: Referência (3 safras antes),20.3
+e5_dano_shap_safras_seguintes.csv,Geada de 1994 | 2ª | 1992-1994 :: Safra,1996
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 1ª | 2019-2021 :: Clima (fora da partição),-1.3
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 1ª | 2019-2021 :: Efeito do NDVI,-1.7
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 1ª | 2019-2021 :: Efeito do clima,-2
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 1ª | 2019-2021 :: Municípios com queda,10
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 1ª | 2019-2021 :: NDVI (fora da partição),-2
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 1ª | 2019-2021 :: Não explicado,-3.1
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 1ª | 2019-2021 :: Observado,20.5
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 1ª | 2019-2021 :: Queda,-6.8
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 1ª | 2019-2021 :: Queda (%),-25
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 1ª | 2019-2021 :: Referência (3 safras antes),27.3
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 1ª | 2019-2021 :: Safra,2022
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 2ª | 2019-2021 :: Clima (fora da partição),0.1
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 2ª | 2019-2021 :: Efeito do NDVI,-1.1
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 2ª | 2019-2021 :: Efeito do clima,-0.1
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 2ª | 2019-2021 :: Municípios com queda,9
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 2ª | 2019-2021 :: NDVI (fora da partição),-1.2
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 2ª | 2019-2021 :: Não explicado,-1.5
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 2ª | 2019-2021 :: Observado,24.6
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 2ª | 2019-2021 :: Queda,-2.7
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 2ª | 2019-2021 :: Queda (%),-10
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 2ª | 2019-2021 :: Referência (3 safras antes),27.3
+e5_dano_shap_safras_seguintes.csv,Geada de 2021 | 2ª | 2019-2021 :: Safra,2023
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 1ª | 2011-2013 :: Clima (fora da partição),-0.1
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 1ª | 2011-2013 :: Efeito do NDVI,1
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 1ª | 2011-2013 :: Efeito do clima,0.1
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 1ª | 2011-2013 :: Municípios com queda,2
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 1ª | 2011-2013 :: NDVI (fora da partição),1.6
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 1ª | 2011-2013 :: Não explicado,0.2
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 1ª | 2011-2013 :: Observado,26.9
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 1ª | 2011-2013 :: Queda,1.4
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 1ª | 2011-2013 :: Queda (%),5
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 1ª | 2011-2013 :: Referência (3 safras antes),25.6
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 1ª | 2011-2013 :: Safra,2014
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 2ª | 2011-2013 :: Clima (fora da partição),0.7
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 2ª | 2011-2013 :: Efeito do NDVI,0.1
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 2ª | 2011-2013 :: Efeito do clima,0.6
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 2ª | 2011-2013 :: Municípios com queda,3
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 2ª | 2011-2013 :: NDVI (fora da partição),0.3
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 2ª | 2011-2013 :: Não explicado,0.4
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 2ª | 2011-2013 :: Observado,26.6
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 2ª | 2011-2013 :: Queda,1.1
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 2ª | 2011-2013 :: Queda (%),4
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 2ª | 2011-2013 :: Referência (3 safras antes),25.6
+e5_dano_shap_safras_seguintes.csv,Seca de 2014 | 2ª | 2011-2013 :: Safra,2015
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.N,289
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C1.MAE,4.51
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C1.R2,0.498
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C1.RMSE,6.04
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C1.wilcoxon_vs_M[0],0
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C1.wilcoxon_vs_M[1],0.0063
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C1.wilcoxon_vs_M[2],26
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C1.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C2.MAE,4.4
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C2.R2,0.522
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C2.RMSE,5.89
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C2.holm_safra_vs_C1,1
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C2.wilcoxon_vs_C1[0],0.3014
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C2.wilcoxon_vs_C1[1],0.4708
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C2.wilcoxon_vs_C1[2],20
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C2.wilcoxon_vs_C1[3],35
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C2.wilcoxon_vs_M[0],0
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C2.wilcoxon_vs_M[1],0.004
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C2.wilcoxon_vs_M[2],25
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C2.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C3.MAE,4.64
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C3.R2,0.447
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C3.RMSE,6.34
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C3.holm_safra_vs_C1,1
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C3.wilcoxon_vs_C1[0],0.6158
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C3.wilcoxon_vs_C1[1],0.9935
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C3.wilcoxon_vs_C1[2],18
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C3.wilcoxon_vs_C1[3],35
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C3.wilcoxon_vs_M[0],0
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C3.wilcoxon_vs_M[1],0.0144
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C3.wilcoxon_vs_M[2],21
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C3.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C4.MAE,4.46
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C4.R2,0.502
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C4.RMSE,6.02
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C4.holm_safra_vs_C1,1
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C4.wilcoxon_vs_C1[0],0.5381
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C4.wilcoxon_vs_C1[1],0.7524
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C4.wilcoxon_vs_C1[2],17
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C4.wilcoxon_vs_C1[3],35
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C4.wilcoxon_vs_M[0],0
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C4.wilcoxon_vs_M[1],0.0082
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C4.wilcoxon_vs_M[2],23
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.kfold.C4.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.persistencia_M.MAE,6.55
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.persistencia_M.R2,0.01
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.persistencia_M.RMSE,8.48
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.por_safra.1992,2
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.por_safra.1993,6
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.por_safra.1996,6
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.por_safra.1998,5
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.por_safra.1999,1
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.por_safra.2000,9
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.por_safra.2001,9
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.por_safra.2002,3
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.por_safra.2004,1
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.por_safra.2006,4
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.por_safra.2012,1
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.por_safra.2013,5
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.por_safra.2014,1
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.por_safra.2015,1
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.por_safra.2018,4
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.por_safra.2020,1
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.por_safra.2022,1
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.por_safra.2023,1
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.repeticao_safra_anterior,42
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.total,61
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.retirados.valor_regional,19
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C1.MAE,6.68
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C1.R2,0.024
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C1.RMSE,8.42
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C1.wilcoxon_vs_M[0],0.248
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C1.wilcoxon_vs_M[1],0.7402
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C1.wilcoxon_vs_M[2],14
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C1.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C2.MAE,5.97
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C2.R2,0.12
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C2.RMSE,7.99
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C2.holm_safra_vs_C1,0.1068
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C2.wilcoxon_vs_C1[0],0.0002
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C2.wilcoxon_vs_C1[1],0.0387
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C2.wilcoxon_vs_C1[2],25
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C2.wilcoxon_vs_C1[3],35
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C2.wilcoxon_vs_M[0],0.0516
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C2.wilcoxon_vs_M[1],0.4128
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C2.wilcoxon_vs_M[2],21
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C2.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C3.MAE,6.01
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C3.R2,0.145
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C3.RMSE,7.88
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C3.holm_safra_vs_C1,0.1068
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C3.wilcoxon_vs_C1[0],0
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C3.wilcoxon_vs_C1[1],0.0356
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C3.wilcoxon_vs_C1[2],24
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C3.wilcoxon_vs_C1[3],35
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C3.wilcoxon_vs_M[0],0.1695
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C3.wilcoxon_vs_M[1],0.6215
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C3.wilcoxon_vs_M[2],16
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C3.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C4.MAE,6.04
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C4.R2,0.129
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C4.RMSE,7.95
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C4.holm_safra_vs_C1,0.111
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C4.wilcoxon_vs_C1[0],0.0025
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C4.wilcoxon_vs_C1[1],0.111
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C4.wilcoxon_vs_C1[2],24
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C4.wilcoxon_vs_C1[3],35
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C4.wilcoxon_vs_M[0],0.1391
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C4.wilcoxon_vs_M[1],0.5988
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C4.wilcoxon_vs_M[2],17
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safra_fora.C4.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,A_dados_limpos.safras,35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.fracao_da_variancia_do_efeito_entre_safras,0.91
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.N,350
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.kfold.C1.MAE,4.54
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.kfold.C1.R2,0.438
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.kfold.C1.RMSE,6.26
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.kfold.C1.wilcoxon_vs_M[0],0
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.kfold.C1.wilcoxon_vs_M[1],0.0032
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.kfold.C1.wilcoxon_vs_M[2],24
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.kfold.C1.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.kfold.C2.MAE,4.71
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.kfold.C2.R2,0.405
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.kfold.C2.RMSE,6.44
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.kfold.C2.holm_safra_vs_C1,0.3507
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.kfold.C2.wilcoxon_vs_C1[0],0.2641
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.kfold.C2.wilcoxon_vs_C1[1],0.3507
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.kfold.C2.wilcoxon_vs_C1[2],16
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.kfold.C2.wilcoxon_vs_C1[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.kfold.C2.wilcoxon_vs_M[0],0
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.kfold.C2.wilcoxon_vs_M[1],0.0191
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.kfold.C2.wilcoxon_vs_M[2],23
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.kfold.C2.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.persistencia_M.MAE,6.26
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.persistencia_M.R2,0.054
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.persistencia_M.RMSE,8.11
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safra_fora.C1.MAE,6.21
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safra_fora.C1.R2,0.078
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safra_fora.C1.RMSE,8.01
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safra_fora.C1.wilcoxon_vs_M[0],0.7936
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safra_fora.C1.wilcoxon_vs_M[1],0.8907
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safra_fora.C1.wilcoxon_vs_M[2],16
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safra_fora.C1.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safra_fora.C2.MAE,6.08
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safra_fora.C2.R2,0.075
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safra_fora.C2.RMSE,8.03
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safra_fora.C2.holm_safra_vs_C1,0.3945
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safra_fora.C2.wilcoxon_vs_C1[0],0.1925
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safra_fora.C2.wilcoxon_vs_C1[1],0.3945
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safra_fora.C2.wilcoxon_vs_C1[2],20
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safra_fora.C2.wilcoxon_vs_C1[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safra_fora.C2.wilcoxon_vs_M[0],0.3416
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safra_fora.C2.wilcoxon_vs_M[1],0.6799
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safra_fora.C2.wilcoxon_vs_M[2],18
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safra_fora.C2.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=0.safras,35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.N,350
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.kfold.C1.MAE,4.69
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.kfold.C1.R2,0.434
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.kfold.C1.RMSE,6.34
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.kfold.C1.wilcoxon_vs_M[0],0
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.kfold.C1.wilcoxon_vs_M[1],0.004
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.kfold.C1.wilcoxon_vs_M[2],25
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.kfold.C1.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.kfold.C2.MAE,4.75
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.kfold.C2.R2,0.41
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.kfold.C2.RMSE,6.47
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.kfold.C2.holm_safra_vs_C1,0.8907
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.kfold.C2.wilcoxon_vs_C1[0],0.6033
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.kfold.C2.wilcoxon_vs_C1[1],0.8907
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.kfold.C2.wilcoxon_vs_C1[2],19
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.kfold.C2.wilcoxon_vs_C1[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.kfold.C2.wilcoxon_vs_M[0],0
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.kfold.C2.wilcoxon_vs_M[1],0.0091
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.kfold.C2.wilcoxon_vs_M[2],23
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.kfold.C2.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.persistencia_M.MAE,6.55
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.persistencia_M.R2,0.011
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.persistencia_M.RMSE,8.38
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safra_fora.C1.MAE,6.44
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safra_fora.C1.R2,0.05
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safra_fora.C1.RMSE,8.22
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safra_fora.C1.wilcoxon_vs_M[0],0.8038
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safra_fora.C1.wilcoxon_vs_M[1],0.8907
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safra_fora.C1.wilcoxon_vs_M[2],17
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safra_fora.C1.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safra_fora.C2.MAE,6.21
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safra_fora.C2.R2,0.06
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safra_fora.C2.RMSE,8.17
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safra_fora.C2.holm_safra_vs_C1,0.4911
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safra_fora.C2.wilcoxon_vs_C1[0],0.1465
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safra_fora.C2.wilcoxon_vs_C1[1],0.4911
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safra_fora.C2.wilcoxon_vs_C1[2],22
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safra_fora.C2.wilcoxon_vs_C1[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safra_fora.C2.wilcoxon_vs_M[0],0.1222
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safra_fora.C2.wilcoxon_vs_M[1],0.4911
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safra_fora.C2.wilcoxon_vs_M[2],19
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safra_fora.C2.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=1.safras,35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.N,350
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.kfold.C1.MAE,4.81
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.kfold.C1.R2,0.441
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.kfold.C1.RMSE,6.45
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.kfold.C1.wilcoxon_vs_M[0],0
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.kfold.C1.wilcoxon_vs_M[1],0.001
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.kfold.C1.wilcoxon_vs_M[2],24
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.kfold.C1.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.kfold.C2.MAE,4.71
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.kfold.C2.R2,0.456
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.kfold.C2.RMSE,6.36
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.kfold.C2.holm_safra_vs_C1,0.5223
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.kfold.C2.wilcoxon_vs_C1[0],0.5283
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.kfold.C2.wilcoxon_vs_C1[1],0.5223
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.kfold.C2.wilcoxon_vs_C1[2],20
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.kfold.C2.wilcoxon_vs_C1[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.kfold.C2.wilcoxon_vs_M[0],0
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.kfold.C2.wilcoxon_vs_M[1],0.0013
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.kfold.C2.wilcoxon_vs_M[2],24
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.kfold.C2.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.persistencia_M.MAE,6.94
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.persistencia_M.R2,-0.039
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.persistencia_M.RMSE,8.8
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safra_fora.C1.MAE,6.57
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safra_fora.C1.R2,0.075
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safra_fora.C1.RMSE,8.3
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safra_fora.C1.wilcoxon_vs_M[0],0.217
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safra_fora.C1.wilcoxon_vs_M[1],0.4317
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safra_fora.C1.wilcoxon_vs_M[2],21
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safra_fora.C1.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safra_fora.C2.MAE,6.36
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safra_fora.C2.R2,0.076
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safra_fora.C2.RMSE,8.29
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safra_fora.C2.holm_safra_vs_C1,0.7524
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safra_fora.C2.wilcoxon_vs_C1[0],0.1632
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safra_fora.C2.wilcoxon_vs_C1[1],0.7524
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safra_fora.C2.wilcoxon_vs_C1[2],18
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safra_fora.C2.wilcoxon_vs_C1[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safra_fora.C2.wilcoxon_vs_M[0],0.0161
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safra_fora.C2.wilcoxon_vs_M[1],0.1898
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safra_fora.C2.wilcoxon_vs_M[2],20
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safra_fora.C2.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=2.safras,35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.N,350
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.kfold.C1.MAE,5.15
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.kfold.C1.R2,0.475
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.kfold.C1.RMSE,6.77
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.kfold.C1.wilcoxon_vs_M[0],0
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.kfold.C1.wilcoxon_vs_M[1],0.0002
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.kfold.C1.wilcoxon_vs_M[2],27
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.kfold.C1.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.kfold.C2.MAE,4.78
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.kfold.C2.R2,0.527
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.kfold.C2.RMSE,6.43
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.kfold.C2.holm_safra_vs_C1,0.1788
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.kfold.C2.wilcoxon_vs_C1[0],0.0387
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.kfold.C2.wilcoxon_vs_C1[1],0.1788
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.kfold.C2.wilcoxon_vs_C1[2],19
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.kfold.C2.wilcoxon_vs_C1[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.kfold.C2.wilcoxon_vs_M[0],0
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.kfold.C2.wilcoxon_vs_M[1],0.0001
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.kfold.C2.wilcoxon_vs_M[2],25
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.kfold.C2.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.persistencia_M.MAE,7.95
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.persistencia_M.R2,-0.141
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.persistencia_M.RMSE,9.98
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safra_fora.C1.MAE,7.53
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safra_fora.C1.R2,-0.008
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safra_fora.C1.RMSE,9.38
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safra_fora.C1.wilcoxon_vs_M[0],0.3657
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safra_fora.C1.wilcoxon_vs_M[1],0.5329
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safra_fora.C1.wilcoxon_vs_M[2],19
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safra_fora.C1.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safra_fora.C2.MAE,6.51
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safra_fora.C2.R2,0.207
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safra_fora.C2.RMSE,8.32
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safra_fora.C2.holm_safra_vs_C1,0.0313
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safra_fora.C2.wilcoxon_vs_C1[0],0
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safra_fora.C2.wilcoxon_vs_C1[1],0.0313
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safra_fora.C2.wilcoxon_vs_C1[2],21
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safra_fora.C2.wilcoxon_vs_C1[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safra_fora.C2.wilcoxon_vs_M[0],0
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safra_fora.C2.wilcoxon_vs_M[1],0.0158
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safra_fora.C2.wilcoxon_vs_M[2],22
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safra_fora.C2.wilcoxon_vs_M[3],35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.s=4.safras,35
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.variaveis[0],Tmin_Abs_Inverno_Risco_Geada_t1
+e6_dados_limpos_e_sinal_plantado.json,B_sinal_plantado.variaveis[1],Precip_Florada_t1
+e7_modelo_por_municipio.json,N,350
+e7_modelo_por_municipio.json,kfold5_no_municipio.C1.MAE,6.08
+e7_modelo_por_municipio.json,kfold5_no_municipio.C1.MAE_por_municipio.Arceburgo,5.75
+e7_modelo_por_municipio.json,kfold5_no_municipio.C1.MAE_por_municipio.Cabo Verde,6.12
+e7_modelo_por_municipio.json,kfold5_no_municipio.C1.MAE_por_municipio.Guaranesia,6
+e7_modelo_por_municipio.json,kfold5_no_municipio.C1.MAE_por_municipio.Guaxupe,5.22
+e7_modelo_por_municipio.json,kfold5_no_municipio.C1.MAE_por_municipio.Itamogi,7.89
+e7_modelo_por_municipio.json,kfold5_no_municipio.C1.MAE_por_municipio.Jacui,6.2
+e7_modelo_por_municipio.json,kfold5_no_municipio.C1.MAE_por_municipio.Juruaia,5.17
+e7_modelo_por_municipio.json,kfold5_no_municipio.C1.MAE_por_municipio.Monte Belo,5.61
+e7_modelo_por_municipio.json,kfold5_no_municipio.C1.MAE_por_municipio.Muzambinho,5.91
+e7_modelo_por_municipio.json,kfold5_no_municipio.C1.MAE_por_municipio.Nova Resende,6.98
+e7_modelo_por_municipio.json,kfold5_no_municipio.C1.R2,0.119
+e7_modelo_por_municipio.json,kfold5_no_municipio.C1.RMSE,7.83
+e7_modelo_por_municipio.json,kfold5_no_municipio.C1.wilcoxon_vs_M[0],0.3618
+e7_modelo_por_municipio.json,kfold5_no_municipio.C1.wilcoxon_vs_M[1],0.633
+e7_modelo_por_municipio.json,kfold5_no_municipio.C1.wilcoxon_vs_M[2],17
+e7_modelo_por_municipio.json,kfold5_no_municipio.C1.wilcoxon_vs_M[3],35
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.MAE,6.44
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.MAE_por_municipio.Arceburgo,5.54
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.MAE_por_municipio.Cabo Verde,6.49
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.MAE_por_municipio.Guaranesia,6.17
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.MAE_por_municipio.Guaxupe,5
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.MAE_por_municipio.Itamogi,9.76
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.MAE_por_municipio.Jacui,6.96
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.MAE_por_municipio.Juruaia,5.21
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.MAE_por_municipio.Monte Belo,6.48
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.MAE_por_municipio.Muzambinho,5.69
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.MAE_por_municipio.Nova Resende,7.07
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.R2,0.044
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.RMSE,8.16
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.holm_safra_vs_C1,0.3219
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.wilcoxon_vs_C1[0],0.0632
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.wilcoxon_vs_C1[1],0.1073
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.wilcoxon_vs_C1[2],13
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.wilcoxon_vs_C1[3],35
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.wilcoxon_vs_M[0],0.3299
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.wilcoxon_vs_M[1],0.4128
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.wilcoxon_vs_M[2],14
+e7_modelo_por_municipio.json,kfold5_no_municipio.C2.wilcoxon_vs_M[3],35
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.MAE,6.2
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.MAE_por_municipio.Arceburgo,5.65
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.MAE_por_municipio.Cabo Verde,5.19
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.MAE_por_municipio.Guaranesia,6.11
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.MAE_por_municipio.Guaxupe,5.56
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.MAE_por_municipio.Itamogi,9.18
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.MAE_por_municipio.Jacui,7.11
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.MAE_por_municipio.Juruaia,5.03
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.MAE_por_municipio.Monte Belo,5.82
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.MAE_por_municipio.Muzambinho,5.84
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.MAE_por_municipio.Nova Resende,6.49
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.R2,0.1
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.RMSE,7.92
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.holm_safra_vs_C1,0.5032
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.wilcoxon_vs_C1[0],0.7277
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.wilcoxon_vs_C1[1],0.4609
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.wilcoxon_vs_C1[2],14
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.wilcoxon_vs_C1[3],35
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.wilcoxon_vs_M[0],0.9455
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.wilcoxon_vs_M[1],0.8398
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.wilcoxon_vs_M[2],16
+e7_modelo_por_municipio.json,kfold5_no_municipio.C3.wilcoxon_vs_M[3],35
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.MAE,6.29
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.MAE_por_municipio.Arceburgo,5.53
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.MAE_por_municipio.Cabo Verde,5.6
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.MAE_por_municipio.Guaranesia,6.13
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.MAE_por_municipio.Guaxupe,5.14
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.MAE_por_municipio.Itamogi,9.69
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.MAE_por_municipio.Jacui,7.05
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.MAE_por_municipio.Juruaia,5.1
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.MAE_por_municipio.Monte Belo,6.51
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.MAE_por_municipio.Muzambinho,5.74
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.MAE_por_municipio.Nova Resende,6.43
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.R2,0.089
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.RMSE,7.96
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.holm_safra_vs_C1,0.5032
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.wilcoxon_vs_C1[0],0.2762
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.wilcoxon_vs_C1[1],0.2516
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.wilcoxon_vs_C1[2],13
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.wilcoxon_vs_C1[3],35
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.wilcoxon_vs_M[0],0.5031
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.wilcoxon_vs_M[1],0.5764
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.wilcoxon_vs_M[2],15
+e7_modelo_por_municipio.json,kfold5_no_municipio.C4.wilcoxon_vs_M[3],35
+e7_modelo_por_municipio.json,loo_no_municipio.C1.MAE,5.76
+e7_modelo_por_municipio.json,loo_no_municipio.C1.MAE_por_municipio.Arceburgo,5.1
+e7_modelo_por_municipio.json,loo_no_municipio.C1.MAE_por_municipio.Cabo Verde,5.4
+e7_modelo_por_municipio.json,loo_no_municipio.C1.MAE_por_municipio.Guaranesia,5.51
+e7_modelo_por_municipio.json,loo_no_municipio.C1.MAE_por_municipio.Guaxupe,4.46
+e7_modelo_por_municipio.json,loo_no_municipio.C1.MAE_por_municipio.Itamogi,7.88
+e7_modelo_por_municipio.json,loo_no_municipio.C1.MAE_por_municipio.Jacui,6.16
+e7_modelo_por_municipio.json,loo_no_municipio.C1.MAE_por_municipio.Juruaia,4.77
+e7_modelo_por_municipio.json,loo_no_municipio.C1.MAE_por_municipio.Monte Belo,5.97
+e7_modelo_por_municipio.json,loo_no_municipio.C1.MAE_por_municipio.Muzambinho,5.67
+e7_modelo_por_municipio.json,loo_no_municipio.C1.MAE_por_municipio.Nova Resende,6.71
+e7_modelo_por_municipio.json,loo_no_municipio.C1.R2,0.206
+e7_modelo_por_municipio.json,loo_no_municipio.C1.RMSE,7.44
+e7_modelo_por_municipio.json,loo_no_municipio.C1.wilcoxon_vs_M[0],0.0022
+e7_modelo_por_municipio.json,loo_no_municipio.C1.wilcoxon_vs_M[1],0.1002
+e7_modelo_por_municipio.json,loo_no_municipio.C1.wilcoxon_vs_M[2],23
+e7_modelo_por_municipio.json,loo_no_municipio.C1.wilcoxon_vs_M[3],35
+e7_modelo_por_municipio.json,loo_no_municipio.C2.MAE,6.34
+e7_modelo_por_municipio.json,loo_no_municipio.C2.MAE_por_municipio.Arceburgo,5.41
+e7_modelo_por_municipio.json,loo_no_municipio.C2.MAE_por_municipio.Cabo Verde,6.04
+e7_modelo_por_municipio.json,loo_no_municipio.C2.MAE_por_municipio.Guaranesia,5.78
+e7_modelo_por_municipio.json,loo_no_municipio.C2.MAE_por_municipio.Guaxupe,5.39
+e7_modelo_por_municipio.json,loo_no_municipio.C2.MAE_por_municipio.Itamogi,9.68
+e7_modelo_por_municipio.json,loo_no_municipio.C2.MAE_por_municipio.Jacui,6.6
+e7_modelo_por_municipio.json,loo_no_municipio.C2.MAE_por_municipio.Juruaia,4.96
+e7_modelo_por_municipio.json,loo_no_municipio.C2.MAE_por_municipio.Monte Belo,6.81
+e7_modelo_por_municipio.json,loo_no_municipio.C2.MAE_por_municipio.Muzambinho,5.73
+e7_modelo_por_municipio.json,loo_no_municipio.C2.MAE_por_municipio.Nova Resende,7.05
+e7_modelo_por_municipio.json,loo_no_municipio.C2.R2,0.074
+e7_modelo_por_municipio.json,loo_no_municipio.C2.RMSE,8.03
+e7_modelo_por_municipio.json,loo_no_municipio.C2.holm_safra_vs_C1,0.0546
+e7_modelo_por_municipio.json,loo_no_municipio.C2.wilcoxon_vs_C1[0],0.0005
+e7_modelo_por_municipio.json,loo_no_municipio.C2.wilcoxon_vs_C1[1],0.0182
+e7_modelo_por_municipio.json,loo_no_municipio.C2.wilcoxon_vs_C1[2],9
+e7_modelo_por_municipio.json,loo_no_municipio.C2.wilcoxon_vs_C1[3],35
+e7_modelo_por_municipio.json,loo_no_municipio.C2.wilcoxon_vs_M[0],0.9539
+e7_modelo_por_municipio.json,loo_no_municipio.C2.wilcoxon_vs_M[1],0.5118
+e7_modelo_por_municipio.json,loo_no_municipio.C2.wilcoxon_vs_M[2],15
+e7_modelo_por_municipio.json,loo_no_municipio.C2.wilcoxon_vs_M[3],35
+e7_modelo_por_municipio.json,loo_no_municipio.C3.MAE,6.08
+e7_modelo_por_municipio.json,loo_no_municipio.C3.MAE_por_municipio.Arceburgo,5.23
+e7_modelo_por_municipio.json,loo_no_municipio.C3.MAE_por_municipio.Cabo Verde,5.32
+e7_modelo_por_municipio.json,loo_no_municipio.C3.MAE_por_municipio.Guaranesia,6
+e7_modelo_por_municipio.json,loo_no_municipio.C3.MAE_por_municipio.Guaxupe,5.46
+e7_modelo_por_municipio.json,loo_no_municipio.C3.MAE_por_municipio.Itamogi,8.59
+e7_modelo_por_municipio.json,loo_no_municipio.C3.MAE_por_municipio.Jacui,6.98
+e7_modelo_por_municipio.json,loo_no_municipio.C3.MAE_por_municipio.Juruaia,4.78
+e7_modelo_por_municipio.json,loo_no_municipio.C3.MAE_por_municipio.Monte Belo,6.35
+e7_modelo_por_municipio.json,loo_no_municipio.C3.MAE_por_municipio.Muzambinho,5.58
+e7_modelo_por_municipio.json,loo_no_municipio.C3.MAE_por_municipio.Nova Resende,6.46
+e7_modelo_por_municipio.json,loo_no_municipio.C3.R2,0.144
+e7_modelo_por_municipio.json,loo_no_municipio.C3.RMSE,7.72
+e7_modelo_por_municipio.json,loo_no_municipio.C3.holm_safra_vs_C1,0.1397
+e7_modelo_por_municipio.json,loo_no_municipio.C3.wilcoxon_vs_C1[0],0.0556
+e7_modelo_por_municipio.json,loo_no_municipio.C3.wilcoxon_vs_C1[1],0.1397
+e7_modelo_por_municipio.json,loo_no_municipio.C3.wilcoxon_vs_C1[2],14
+e7_modelo_por_municipio.json,loo_no_municipio.C3.wilcoxon_vs_C1[3],35
+e7_modelo_por_municipio.json,loo_no_municipio.C3.wilcoxon_vs_M[0],0.3307
+e7_modelo_por_municipio.json,loo_no_municipio.C3.wilcoxon_vs_M[1],0.728
+e7_modelo_por_municipio.json,loo_no_municipio.C3.wilcoxon_vs_M[2],18
+e7_modelo_por_municipio.json,loo_no_municipio.C3.wilcoxon_vs_M[3],35
+e7_modelo_por_municipio.json,loo_no_municipio.C4.MAE,6.33
+e7_modelo_por_municipio.json,loo_no_municipio.C4.MAE_por_municipio.Arceburgo,5.25
+e7_modelo_por_municipio.json,loo_no_municipio.C4.MAE_por_municipio.Cabo Verde,5.52
+e7_modelo_por_municipio.json,loo_no_municipio.C4.MAE_por_municipio.Guaranesia,6.03
+e7_modelo_por_municipio.json,loo_no_municipio.C4.MAE_por_municipio.Guaxupe,5.41
+e7_modelo_por_municipio.json,loo_no_municipio.C4.MAE_por_municipio.Itamogi,9.91
+e7_modelo_por_municipio.json,loo_no_municipio.C4.MAE_por_municipio.Jacui,6.99
+e7_modelo_por_municipio.json,loo_no_municipio.C4.MAE_por_municipio.Juruaia,5.01
+e7_modelo_por_municipio.json,loo_no_municipio.C4.MAE_por_municipio.Monte Belo,7.04
+e7_modelo_por_municipio.json,loo_no_municipio.C4.MAE_por_municipio.Muzambinho,5.65
+e7_modelo_por_municipio.json,loo_no_municipio.C4.MAE_por_municipio.Nova Resende,6.45
+e7_modelo_por_municipio.json,loo_no_municipio.C4.R2,0.081
+e7_modelo_por_municipio.json,loo_no_municipio.C4.RMSE,8
+e7_modelo_por_municipio.json,loo_no_municipio.C4.holm_safra_vs_C1,0.0546
+e7_modelo_por_municipio.json,loo_no_municipio.C4.wilcoxon_vs_C1[0],0.0012
+e7_modelo_por_municipio.json,loo_no_municipio.C4.wilcoxon_vs_C1[1],0.02
+e7_modelo_por_municipio.json,loo_no_municipio.C4.wilcoxon_vs_C1[2],12
+e7_modelo_por_municipio.json,loo_no_municipio.C4.wilcoxon_vs_C1[3],35
+e7_modelo_por_municipio.json,loo_no_municipio.C4.wilcoxon_vs_M[0],0.6066
+e7_modelo_por_municipio.json,loo_no_municipio.C4.wilcoxon_vs_M[1],0.4809
+e7_modelo_por_municipio.json,loo_no_municipio.C4.wilcoxon_vs_M[2],14
+e7_modelo_por_municipio.json,loo_no_municipio.C4.wilcoxon_vs_M[3],35
+e7_modelo_por_municipio.json,persistencia_M.MAE,6.26
+e7_modelo_por_municipio.json,persistencia_M.R2,0.054
+e7_modelo_por_municipio.json,persistencia_M.RMSE,8.11
+e8_doze_municipios_cenario1.json,10_municipios.C1_kfold.MAE,4.54
+e8_doze_municipios_cenario1.json,10_municipios.C1_kfold.R2,0.438
+e8_doze_municipios_cenario1.json,10_municipios.C1_kfold.RMSE,6.26
+e8_doze_municipios_cenario1.json,10_municipios.C1_kfold.wilcoxon_vs_M[0],0
+e8_doze_municipios_cenario1.json,10_municipios.C1_kfold.wilcoxon_vs_M[1],0.0032
+e8_doze_municipios_cenario1.json,10_municipios.C1_kfold.wilcoxon_vs_M[2],24
+e8_doze_municipios_cenario1.json,10_municipios.C1_kfold.wilcoxon_vs_M[3],35
+e8_doze_municipios_cenario1.json,10_municipios.C1_safra_fora.MAE,6.21
+e8_doze_municipios_cenario1.json,10_municipios.C1_safra_fora.R2,0.078
+e8_doze_municipios_cenario1.json,10_municipios.C1_safra_fora.RMSE,8.01
+e8_doze_municipios_cenario1.json,10_municipios.C1_safra_fora.wilcoxon_vs_M[0],0.7936
+e8_doze_municipios_cenario1.json,10_municipios.C1_safra_fora.wilcoxon_vs_M[1],0.8907
+e8_doze_municipios_cenario1.json,10_municipios.C1_safra_fora.wilcoxon_vs_M[2],16
+e8_doze_municipios_cenario1.json,10_municipios.C1_safra_fora.wilcoxon_vs_M[3],35
+e8_doze_municipios_cenario1.json,10_municipios.N,350
+e8_doze_municipios_cenario1.json,10_municipios.media_real_sc,22.51
+e8_doze_municipios_cenario1.json,10_municipios.persistencia.MAE,6.26
+e8_doze_municipios_cenario1.json,10_municipios.persistencia.R2,0.054
+e8_doze_municipios_cenario1.json,10_municipios.persistencia.RMSE,8.11
+e8_doze_municipios_cenario1.json,10_municipios.repetidos,42
+e8_doze_municipios_cenario1.json,12_municipios.C1_kfold.MAE,4.49
+e8_doze_municipios_cenario1.json,12_municipios.C1_kfold.R2,0.445
+e8_doze_municipios_cenario1.json,12_municipios.C1_kfold.RMSE,6.12
+e8_doze_municipios_cenario1.json,12_municipios.C1_kfold.wilcoxon_vs_M[0],0
+e8_doze_municipios_cenario1.json,12_municipios.C1_kfold.wilcoxon_vs_M[1],0.0012
+e8_doze_municipios_cenario1.json,12_municipios.C1_kfold.wilcoxon_vs_M[2],26
+e8_doze_municipios_cenario1.json,12_municipios.C1_kfold.wilcoxon_vs_M[3],35
+e8_doze_municipios_cenario1.json,12_municipios.C1_safra_fora.MAE,6.3
+e8_doze_municipios_cenario1.json,12_municipios.C1_safra_fora.R2,0.033
+e8_doze_municipios_cenario1.json,12_municipios.C1_safra_fora.RMSE,8.07
+e8_doze_municipios_cenario1.json,12_municipios.C1_safra_fora.wilcoxon_vs_M[0],0.9079
+e8_doze_municipios_cenario1.json,12_municipios.C1_safra_fora.wilcoxon_vs_M[1],0.9806
+e8_doze_municipios_cenario1.json,12_municipios.C1_safra_fora.wilcoxon_vs_M[2],18
+e8_doze_municipios_cenario1.json,12_municipios.C1_safra_fora.wilcoxon_vs_M[3],35
+e8_doze_municipios_cenario1.json,12_municipios.Monte Santo de Minas.MAE_C1_kfold,4.41
+e8_doze_municipios_cenario1.json,12_municipios.Monte Santo de Minas.MAE_persistencia,7.2
+e8_doze_municipios_cenario1.json,12_municipios.N,420
+e8_doze_municipios_cenario1.json,12_municipios.Sao Sebastiao do Paraiso.MAE_C1_kfold,4.47
+e8_doze_municipios_cenario1.json,12_municipios.Sao Sebastiao do Paraiso.MAE_persistencia,6.54
+e8_doze_municipios_cenario1.json,12_municipios.media_real_sc,22.56
+e8_doze_municipios_cenario1.json,12_municipios.persistencia.MAE,6.36
+e8_doze_municipios_cenario1.json,12_municipios.persistencia.R2,0.006
+e8_doze_municipios_cenario1.json,12_municipios.persistencia.RMSE,8.19
+e8_doze_municipios_cenario1.json,12_municipios.repetidos,45
+erro_por_municipio.csv,Arceburgo :: erro_baseline,5.52
+erro_por_municipio.csv,Arceburgo :: erro_rf,4.65
+erro_por_municipio.csv,Arceburgo :: reducao_pct,15.77
+erro_por_municipio.csv,Cabo Verde :: erro_baseline,6.35
+erro_por_municipio.csv,Cabo Verde :: erro_rf,3.29
+erro_por_municipio.csv,Cabo Verde :: reducao_pct,48.17
+erro_por_municipio.csv,Guaranesia :: erro_baseline,6.09
+erro_por_municipio.csv,Guaranesia :: erro_rf,4.5
+erro_por_municipio.csv,Guaranesia :: reducao_pct,26.14
+erro_por_municipio.csv,Guaxupe :: erro_baseline,5.9
+erro_por_municipio.csv,Guaxupe :: erro_rf,2.9
+erro_por_municipio.csv,Guaxupe :: reducao_pct,50.76
+erro_por_municipio.csv,Itamogi :: erro_baseline,8.66
+erro_por_municipio.csv,Itamogi :: erro_rf,6.85
+erro_por_municipio.csv,Itamogi :: reducao_pct,20.87
+erro_por_municipio.csv,Jacui :: erro_baseline,6.03
+erro_por_municipio.csv,Jacui :: erro_rf,4.2
+erro_por_municipio.csv,Jacui :: reducao_pct,30.44
+erro_por_municipio.csv,Juruaia :: erro_baseline,4.81
+erro_por_municipio.csv,Juruaia :: erro_rf,4.15
+erro_por_municipio.csv,Juruaia :: reducao_pct,13.61
+erro_por_municipio.csv,Monte Belo :: erro_baseline,6.23
+erro_por_municipio.csv,Monte Belo :: erro_rf,6.61
+erro_por_municipio.csv,Monte Belo :: reducao_pct,-6.18
+erro_por_municipio.csv,Muzambinho :: erro_baseline,5.73
+erro_por_municipio.csv,Muzambinho :: erro_rf,4.02
+erro_por_municipio.csv,Muzambinho :: reducao_pct,29.93
+erro_por_municipio.csv,Nova Resende :: erro_baseline,7.27
+erro_por_municipio.csv,Nova Resende :: erro_rf,5.74
+erro_por_municipio.csv,Nova Resende :: reducao_pct,21.01
+tabela1_cenarios.csv,sem_1991_2002 | C1 Base | nan :: MAE,4.18
+tabela1_cenarios.csv,sem_1991_2002 | C1 Base | nan :: R2,0.57
+tabela1_cenarios.csv,sem_1991_2002 | C1 Base | nan :: RMSE,5.4
+tabela1_cenarios.csv,sem_1991_2002 | C1 Base | nan :: p_safra_vs_M,0.0091
+tabela1_cenarios.csv,sem_1991_2002 | C2 Base + clima | 0.9168 [1.0] :: MAE,4.24
+tabela1_cenarios.csv,sem_1991_2002 | C2 Base + clima | 0.9168 [1.0] :: R2,0.556
+tabela1_cenarios.csv,sem_1991_2002 | C2 Base + clima | 0.9168 [1.0] :: RMSE,5.48
+tabela1_cenarios.csv,sem_1991_2002 | C2 Base + clima | 0.9168 [1.0] :: p_safra_vs_M,0.0301
+tabela1_cenarios.csv,sem_1991_2002 | C3 Base + NDVI | 0.2467 [1.0] :: MAE,4.34
+tabela1_cenarios.csv,sem_1991_2002 | C3 Base + NDVI | 0.2467 [1.0] :: R2,0.545
+tabela1_cenarios.csv,sem_1991_2002 | C3 Base + NDVI | 0.2467 [1.0] :: RMSE,5.55
+tabela1_cenarios.csv,sem_1991_2002 | C3 Base + NDVI | 0.2467 [1.0] :: p_safra_vs_M,0.0749
+tabela1_cenarios.csv,sem_1991_2002 | C4 Completo | 0.709 [1.0] :: MAE,4.19
+tabela1_cenarios.csv,sem_1991_2002 | C4 Completo | 0.709 [1.0] :: R2,0.569
+tabela1_cenarios.csv,sem_1991_2002 | C4 Completo | 0.709 [1.0] :: RMSE,5.4
+tabela1_cenarios.csv,sem_1991_2002 | C4 Completo | 0.709 [1.0] :: p_safra_vs_M,0.0301
+tabela1_cenarios.csv,"sem_1991_2002 | C4 Completo, safra inteira fora | nan :: MAE",6.08
+tabela1_cenarios.csv,"sem_1991_2002 | C4 Completo, safra inteira fora | nan :: R2",0.175
+tabela1_cenarios.csv,"sem_1991_2002 | C4 Completo, safra inteira fora | nan :: RMSE",7.47
+tabela1_cenarios.csv,"sem_1991_2002 | C4 Completo, safra inteira fora | nan :: p_safra_vs_M",0.709
+tabela1_cenarios.csv,sem_1991_2002 | Persistência histórica M(t) | nan :: MAE,6.2
+tabela1_cenarios.csv,sem_1991_2002 | Persistência histórica M(t) | nan :: R2,0.104
+tabela1_cenarios.csv,sem_1991_2002 | Persistência histórica M(t) | nan :: RMSE,7.79
+tabela1_cenarios.csv,sem_1991_2002 | Persistência histórica M(t) | nan :: p_safra_vs_M,
+tabela1_cenarios.csv,serie_completa | C1 Base | nan :: MAE,4.54
+tabela1_cenarios.csv,serie_completa | C1 Base | nan :: R2,0.438
+tabela1_cenarios.csv,serie_completa | C1 Base | nan :: RMSE,6.26
+tabela1_cenarios.csv,serie_completa | C1 Base | nan :: p_safra_vs_M,0.0032
+tabela1_cenarios.csv,serie_completa | C2 Base + clima | 0.3507 [1.0] :: MAE,4.71
+tabela1_cenarios.csv,serie_completa | C2 Base + clima | 0.3507 [1.0] :: R2,0.405
+tabela1_cenarios.csv,serie_completa | C2 Base + clima | 0.3507 [1.0] :: RMSE,6.44
+tabela1_cenarios.csv,serie_completa | C2 Base + clima | 0.3507 [1.0] :: p_safra_vs_M,0.0191
+tabela1_cenarios.csv,serie_completa | C3 Base + NDVI | 0.3341 [1.0] :: MAE,4.76
+tabela1_cenarios.csv,serie_completa | C3 Base + NDVI | 0.3341 [1.0] :: R2,0.415
+tabela1_cenarios.csv,serie_completa | C3 Base + NDVI | 0.3341 [1.0] :: RMSE,6.38
+tabela1_cenarios.csv,serie_completa | C3 Base + NDVI | 0.3341 [1.0] :: p_safra_vs_M,0.0287
+tabela1_cenarios.csv,serie_completa | C4 Completo | 0.2947 [1.0] :: MAE,4.69
+tabela1_cenarios.csv,serie_completa | C4 Completo | 0.2947 [1.0] :: R2,0.415
+tabela1_cenarios.csv,serie_completa | C4 Completo | 0.2947 [1.0] :: RMSE,6.38
+tabela1_cenarios.csv,serie_completa | C4 Completo | 0.2947 [1.0] :: p_safra_vs_M,0.0144
+tabela1_cenarios.csv,"serie_completa | C4 Completo, safra inteira fora | nan :: MAE",6.05
+tabela1_cenarios.csv,"serie_completa | C4 Completo, safra inteira fora | nan :: R2",0.113
+tabela1_cenarios.csv,"serie_completa | C4 Completo, safra inteira fora | nan :: RMSE",7.86
+tabela1_cenarios.csv,"serie_completa | C4 Completo, safra inteira fora | nan :: p_safra_vs_M",0.728
+tabela1_cenarios.csv,serie_completa | Persistência histórica M(t) | nan :: MAE,6.26
+tabela1_cenarios.csv,serie_completa | Persistência histórica M(t) | nan :: R2,0.054
+tabela1_cenarios.csv,serie_completa | Persistência histórica M(t) | nan :: RMSE,8.11
+tabela1_cenarios.csv,serie_completa | Persistência histórica M(t) | nan :: p_safra_vs_M,
+tabela2_previsores.csv,"geada (sem 2000 e 2001) | 1994, 1995, 2021, 2022, 2023 :: MAE_RF",4.61
+tabela2_previsores.csv,"geada (sem 2000 e 2001) | 1994, 1995, 2021, 2022, 2023 :: MAE_baseline",5.71
+tabela2_previsores.csv,"geada (sem 2000 e 2001) | 1994, 1995, 2021, 2022, 2023 :: MAE_so_controles",5.87
+tabela2_previsores.csv,"geada (sem 2000 e 2001) | 1994, 1995, 2021, 2022, 2023 :: N",50
+tabela2_previsores.csv,"geada (sem 2000 e 2001) | 1994, 1995, 2021, 2022, 2023 :: p_Wilcoxon_RF_vs_baseline",0.015
+tabela2_previsores.csv,"geada | 1994, 1995, 2000, 2001, 2021, 2022, 2023 :: MAE_RF",6.9
+tabela2_previsores.csv,"geada | 1994, 1995, 2000, 2001, 2021, 2022, 2023 :: MAE_baseline",5.91
+tabela2_previsores.csv,"geada | 1994, 1995, 2000, 2001, 2021, 2022, 2023 :: MAE_so_controles",7.28
+tabela2_previsores.csv,"geada | 1994, 1995, 2000, 2001, 2021, 2022, 2023 :: N",70
+tabela2_previsores.csv,"geada | 1994, 1995, 2000, 2001, 2021, 2022, 2023 :: p_Wilcoxon_RF_vs_baseline",0.984
+tabela2_previsores.csv,"seca | 2014, 2015, 2016, 2017 :: MAE_RF",4.16
+tabela2_previsores.csv,"seca | 2014, 2015, 2016, 2017 :: MAE_baseline",4.21
+tabela2_previsores.csv,"seca | 2014, 2015, 2016, 2017 :: MAE_so_controles",4.27
+tabela2_previsores.csv,"seca | 2014, 2015, 2016, 2017 :: N",40
+tabela2_previsores.csv,"seca | 2014, 2015, 2016, 2017 :: p_Wilcoxon_RF_vs_baseline",0.995
+tabela3_safras_de_evento.csv,"1995 | Geada 1994, 1ª safra :: C1",16.9
+tabela3_safras_de_evento.csv,"1995 | Geada 1994, 1ª safra :: C2",18
+tabela3_safras_de_evento.csv,"1995 | Geada 1994, 1ª safra :: C3",15.6
+tabela3_safras_de_evento.csv,"1995 | Geada 1994, 1ª safra :: C4",17.3
+tabela3_safras_de_evento.csv,"1995 | Geada 1994, 1ª safra :: C5",
+tabela3_safras_de_evento.csv,"1995 | Geada 1994, 1ª safra :: C6",16.9
+tabela3_safras_de_evento.csv,"1995 | Geada 1994, 1ª safra :: Persistência",20.3
+tabela3_safras_de_evento.csv,"1995 | Geada 1994, 1ª safra :: Queda",-7.2
+tabela3_safras_de_evento.csv,"1995 | Geada 1994, 1ª safra :: Real",13.1
+tabela3_safras_de_evento.csv,"1996 | Geada 1994, 2ª safra :: C1",18.9
+tabela3_safras_de_evento.csv,"1996 | Geada 1994, 2ª safra :: C2",20.8
+tabela3_safras_de_evento.csv,"1996 | Geada 1994, 2ª safra :: C3",19.6
+tabela3_safras_de_evento.csv,"1996 | Geada 1994, 2ª safra :: C4",20.9
+tabela3_safras_de_evento.csv,"1996 | Geada 1994, 2ª safra :: C5",
+tabela3_safras_de_evento.csv,"1996 | Geada 1994, 2ª safra :: C6",
+tabela3_safras_de_evento.csv,"1996 | Geada 1994, 2ª safra :: Persistência",18.1
+tabela3_safras_de_evento.csv,"1996 | Geada 1994, 2ª safra :: Queda",-0.4
+tabela3_safras_de_evento.csv,"1996 | Geada 1994, 2ª safra :: Real",19.9
+tabela3_safras_de_evento.csv,"2014 | Seca 2014, enchimento :: C1",28.4
+tabela3_safras_de_evento.csv,"2014 | Seca 2014, enchimento :: C2",28
+tabela3_safras_de_evento.csv,"2014 | Seca 2014, enchimento :: C3",28.9
+tabela3_safras_de_evento.csv,"2014 | Seca 2014, enchimento :: C4",28.3
+tabela3_safras_de_evento.csv,"2014 | Seca 2014, enchimento :: C5",24.1
+tabela3_safras_de_evento.csv,"2014 | Seca 2014, enchimento :: C6",
+tabela3_safras_de_evento.csv,"2014 | Seca 2014, enchimento :: Persistência",25.6
+tabela3_safras_de_evento.csv,"2014 | Seca 2014, enchimento :: Queda",1.4
+tabela3_safras_de_evento.csv,"2014 | Seca 2014, enchimento :: Real",26.9
+tabela3_safras_de_evento.csv,"2015 | Seca 2014, florada :: C1",28
+tabela3_safras_de_evento.csv,"2015 | Seca 2014, florada :: C2",27.8
+tabela3_safras_de_evento.csv,"2015 | Seca 2014, florada :: C3",28
+tabela3_safras_de_evento.csv,"2015 | Seca 2014, florada :: C4",28
+tabela3_safras_de_evento.csv,"2015 | Seca 2014, florada :: C5",27.6
+tabela3_safras_de_evento.csv,"2015 | Seca 2014, florada :: C6",
+tabela3_safras_de_evento.csv,"2015 | Seca 2014, florada :: Persistência",27.5
+tabela3_safras_de_evento.csv,"2015 | Seca 2014, florada :: Queda",1.1
+tabela3_safras_de_evento.csv,"2015 | Seca 2014, florada :: Real",26.6
+tabela3_safras_de_evento.csv,"2022 | Geada 2021, 1ª safra :: C1",21.5
+tabela3_safras_de_evento.csv,"2022 | Geada 2021, 1ª safra :: C2",21.2
+tabela3_safras_de_evento.csv,"2022 | Geada 2021, 1ª safra :: C3",21.6
+tabela3_safras_de_evento.csv,"2022 | Geada 2021, 1ª safra :: C4",21.4
+tabela3_safras_de_evento.csv,"2022 | Geada 2021, 1ª safra :: C5",
+tabela3_safras_de_evento.csv,"2022 | Geada 2021, 1ª safra :: C6",26.1
+tabela3_safras_de_evento.csv,"2022 | Geada 2021, 1ª safra :: Persistência",27.3
+tabela3_safras_de_evento.csv,"2022 | Geada 2021, 1ª safra :: Queda",-6.8
+tabela3_safras_de_evento.csv,"2022 | Geada 2021, 1ª safra :: Real",20.5
+tabela3_safras_de_evento.csv,"2023 | Geada 2021, 2ª safra :: C1",23.4
+tabela3_safras_de_evento.csv,"2023 | Geada 2021, 2ª safra :: C2",25.7
+tabela3_safras_de_evento.csv,"2023 | Geada 2021, 2ª safra :: C3",24.7
+tabela3_safras_de_evento.csv,"2023 | Geada 2021, 2ª safra :: C4",25
+tabela3_safras_de_evento.csv,"2023 | Geada 2021, 2ª safra :: C5",
+tabela3_safras_de_evento.csv,"2023 | Geada 2021, 2ª safra :: C6",27.9
+tabela3_safras_de_evento.csv,"2023 | Geada 2021, 2ª safra :: Persistência",24.6
+tabela3_safras_de_evento.csv,"2023 | Geada 2021, 2ª safra :: Queda",-2.7
+tabela3_safras_de_evento.csv,"2023 | Geada 2021, 2ª safra :: Real",24.6
