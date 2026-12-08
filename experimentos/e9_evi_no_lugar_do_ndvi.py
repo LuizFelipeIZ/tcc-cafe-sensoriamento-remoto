@@ -27,9 +27,11 @@ O que faz
 4. Média dos 10 municípios nas safras de evento (1995, 1996, 2014, 2015,
    2022 e 2023), como na Tabela 3.
 
-Precisa de dados/processados/evi_harmonizado_rma.csv, gerado pela etapa 2b
-depois que dados/brutos/evi_landsat_por_sensor_1989_2023.csv (etapa 1c2,
-no Colab) estiver no repositório.
+Precisa de dados/processados/evi_harmonizado_rma.csv, gerado por
+`python executar_tudo.py --indice EVI` depois que
+dados/brutos/evi_landsat_por_sensor_1989_2023.csv (etapa 1c2, no Colab)
+estiver no repositório. Roda com o índice padrão (NDVI): as saídas ficam
+em resultados/.
 
     python experimentos/e9_evi_no_lugar_do_ndvi.py   (~10 min com 2 núcleos)
 
@@ -64,7 +66,7 @@ SAFRAS_EVENTO = [1995, 1996, 2014, 2015, 2022, 2023]
 arq_evi = DADOS_PROC / "evi_harmonizado_rma.csv"
 if not arq_evi.exists():
     sys.exit("Falta dados/processados/evi_harmonizado_rma.csv. Rode a etapa 1c2 no Colab, copie o CSV para "
-             "dados/brutos/ e rode: python etapa2_preprocessamento/2b_calibracao_ndvi.py")
+             "dados/brutos/ e rode: python executar_tudo.py --indice EVI")
 
 base = carregar_base().merge(pd.read_csv(arq_evi)[[ANO, MUN] + EVI], on=[ANO, MUN], how="left")
 faltam = int(base[EVI].isna().any(axis=1).sum())

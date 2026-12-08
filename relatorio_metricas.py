@@ -24,6 +24,7 @@ Como rodar
 ----------
     python relatorio_metricas.py                 # compara com o último commit
     python relatorio_metricas.py --contra main   # compara com outro commit/branch
+    INDICE_VEGETACAO=EVI python relatorio_metricas.py   # resultados do EVI (resultados/evi/)
 Roda sozinho no final de `python executar_tudo.py`.
 
 Fluxo para revisar uma alteração: rodar executar_tudo.py, abrir
@@ -39,14 +40,16 @@ import numpy as np
 import pandas as pd
 
 RAIZ = Path(__file__).resolve().parent
-RESULTADOS = RAIZ / "resultados"
+sys.path.insert(0, str(RAIZ))
+from config import RESULTADOS  # noqa: E402  (resultados/ no NDVI, resultados/evi/ no EVI)
 SAIDA_CSV = RESULTADOS / "metricas_todas.csv"
 SAIDA_MD = RESULTADOS / "RELATORIO_METRICAS.md"
 TOLERANCIA = 1e-9
 
 # Tabelas por observação (centenas de linhas): ficam fora do consolidado
 IGNORAR = {"predicoes_kfold.csv", "cenarios_predicoes.csv", "5i_predicoes_safra_fora.csv",
-           "previsor_seca.csv", "previsor_geada.csv", "e9_evi_predicoes.csv", "metricas_todas.csv"}
+           "previsor_seca.csv", "previsor_geada.csv", "e9_evi_predicoes.csv", "metricas_todas.csv",
+           "comparativo_ndvi_evi.csv"}
 
 # Tabelas mostradas por inteiro no relatório (as que existirem)
 TABELAS = [
@@ -89,11 +92,12 @@ def _linhas_csv(caminho):
             yield caminho.name, f"{rotulo} :: {c}", linha[c]
 
 
-def coletar():
+def coletar(pasta=RESULTADOS):
+    """Todas as métricas de uma pasta de resultados: DataFrame (fonte, chave, valor)."""
     linhas = []
-    for caminho in sorted(RESULTADOS.glob("*.json")):
+    for caminho in sorted(pasta.glob("*.json")):
         linhas += list(_linhas_json(caminho))
-    for caminho in sorted(RESULTADOS.glob("*.csv")):
+    for caminho in sorted(pasta.glob("*.csv")):
         if caminho.name not in IGNORAR:
             linhas += list(_linhas_csv(caminho))
     df = pd.DataFrame(linhas, columns=["fonte", "chave", "valor"])

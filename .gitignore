@@ -6,4 +6,6 @@ venv/
 .DS_Store
 Thumbs.db
 *.npy
+resultados/**/RELATORIO_METRICAS.md
 resultados/RELATORIO_METRICAS.md
+dados/sul_de_minas/gee/

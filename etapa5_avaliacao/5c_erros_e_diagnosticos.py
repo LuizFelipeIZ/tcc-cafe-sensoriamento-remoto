@@ -39,7 +39,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from config import (ALVO, ANO, FIGURAS, KG_POR_SACA, LIMITES, MUN, RESULTADOS,  # noqa: E402
+from config import (ALVO, ANO, FIGURAS, INDICE, KG_POR_SACA, LIMITES, MUN, RESULTADOS,  # noqa: E402
                     SAFRAS_REPETIDAS, carregar_base, salvar_json)
 
 plt.rcParams.update({"font.family": "serif", "font.size": 9})
@@ -75,7 +75,7 @@ saida["erro_por_municipio"] = mun.to_dict("index")
 fig, ax = plt.subplots(1, 2, figsize=(7.4, 3.6), sharex=True, sharey=True)
 lim = (5, 48)
 for a, est, titulo, cor in [(ax[0], bl, "Persistência histórica M(t)", CINZA),
-                            (ax[1], rf, "Random Forest (clima e NDVI)", ESCURO)]:
+                            (ax[1], rf, f"Random Forest (clima e {INDICE})", ESCURO)]:
     a.scatter(obs, est, s=9, alpha=0.6, color=cor, edgecolor="none")
     a.plot(lim, lim, color=VERMELHO, lw=1, ls="--")
     texto = f"MAE = {np.mean(np.abs(obs - est)):.2f}\nRMSE = {np.sqrt(np.mean((obs - est) ** 2)):.2f}"

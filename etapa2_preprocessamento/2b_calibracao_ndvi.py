@@ -35,8 +35,9 @@ Como rodar
 Saídas:
     dados/processados/ndvi_harmonizado_rma.csv  (série final, escala do L8)
     resultados/2b_calibracao_ndvi.json          (coeficientes e validação)
-O mesmo procedimento é aplicado ao EVI (etapa 1c2) quando o arquivo da coleta
-existe: dados/processados/evi_harmonizado_rma.csv e resultados/2b_calibracao_evi.json.
+Com INDICE_VEGETACAO=EVI (python executar_tudo.py --indice EVI), o mesmo
+procedimento é aplicado ao EVI da etapa 1c2: dados/processados/evi_harmonizado_rma.csv
+e resultados/evi/2b_calibracao_evi.json.
 """
 import sys
 from pathlib import Path
@@ -45,7 +46,7 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from config import DADOS_BRUTOS, DADOS_PROC, salvar_json  # noqa: E402
+from config import DADOS_BRUTOS, DADOS_PROC, INDICE, salvar_json  # noqa: E402
 
 PARES = {
     "L7->L8": ("L7", "L8", list(range(2014, 2023))),
@@ -144,9 +145,8 @@ def harmonizar(prefixo, arquivo_bruto):
     print(serie.groupby("Sensor_base").size().to_dict(), "\n")
 
 
-harmonizar("NDVI", "ndvi_landsat_por_sensor_1989_2023.csv")
-# EVI (etapa 1c2, recomendação da banca): só se o arquivo da coleta já estiver em dados/brutos/
-if (DADOS_BRUTOS / "evi_landsat_por_sensor_1989_2023.csv").exists():
-    harmonizar("EVI", "evi_landsat_por_sensor_1989_2023.csv")
-else:
-    print("EVI: dados/brutos/evi_landsat_por_sensor_1989_2023.csv ainda não existe (rode a etapa 1c2 no Colab).")
+# Índice escolhido em config (INDICE_VEGETACAO; padrão NDVI). O EVI vem da etapa 1c2.
+arquivo = f"{INDICE.lower()}_landsat_por_sensor_1989_2023.csv"
+if not (DADOS_BRUTOS / arquivo).exists():
+    sys.exit(f"Falta dados/brutos/{arquivo}" + (" (rode a etapa 1c2 no Colab)." if INDICE == "EVI" else "."))
+harmonizar(INDICE, arquivo)

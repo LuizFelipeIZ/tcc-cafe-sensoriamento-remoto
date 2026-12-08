@@ -35,7 +35,7 @@ from matplotlib.lines import Line2D  # noqa: E402
 from matplotlib.patches import Patch  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from config import ANO, FIGURAS, MUN, RESULTADOS, salvar_json  # noqa: E402
+from config import ANO, FIGURAS, INDICE, MUN, RESULTADOS, salvar_json  # noqa: E402
 
 plt.rcParams.update({"font.family": "serif", "font.serif": ["Times New Roman", "Liberation Serif", "DejaVu Serif"],
                      "font.size": 8, "axes.linewidth": 0.6, "xtick.major.width": 0.6, "ytick.major.width": 0.6})
@@ -44,7 +44,7 @@ MUNICIPIOS = [("Guaxupe", "Guaxupé"), ("Muzambinho", "Muzambinho"), ("Nova Rese
               ("Cabo Verde", "Cabo Verde")]
 EVENTOS = [((1995, 1996), "geada 1994"), ((2014, 2015), "seca 2014"), ((2022, 2023), "geada 2021")]
 SAFRAS_EVENTO = [a for (anos, _) in EVENTOS for a in anos]
-NOMES = {"C1": "Cenário 1: base", "C2": "Cenário 2: base + clima", "C3": "Cenário 3: base + NDVI",
+NOMES = {"C1": "Cenário 1: base", "C2": "Cenário 2: base + clima", "C3": f"Cenário 3: base + {INDICE}",
          "C4": "Cenário 4: completo", "C5": "Cenário 5: previsor de seca", "C6": "Cenário 6: previsor de geada"}
 
 ARQUIVO = {"C1": "figura3_cenario1.png", "C2": "figura4_cenario2.png", "C3": "figura5_cenario3.png",

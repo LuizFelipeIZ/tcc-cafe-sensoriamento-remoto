@@ -41,7 +41,8 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from config import ALVO, ANO, CLIMA, CONTROLES, DADOS_PROC, KG_POR_SACA, MUN, NDVI, salvar_json  # noqa: E402
+from config import (ALVO, ANO, BASE_MODELAGEM, CLIMA, CONTROLES, DADOS_PROC, INDICE, INDICE_HARMONIZADO,  # noqa: E402
+                    KG_POR_SACA, MUN, NDVI, salvar_json)
 
 df = pd.read_csv(DADOS_PROC / "matriz_mestra.csv").sort_values([MUN, ANO]).reset_index(drop=True)
 g = df.groupby(MUN)[ALVO]
@@ -59,15 +60,18 @@ for col in ["Precip_Florada", "Tmin_Abs_Florada", "Precip_Inverno_Risco_Geada",
             "Tmin_Abs_Inverno_Risco_Geada", "Dias_Abaixo_3C"]:
     df[col + "_t1"] = df.groupby(MUN)[col].shift(1)
 
-# NDVI harmonizado --------------------------------------------------------------
-ndvi = pd.read_csv(DADOS_PROC / "ndvi_harmonizado_rma.csv")
+# Índice de vegetação harmonizado (NDVI ou EVI, etapa 2b) ------------------------
+if not INDICE_HARMONIZADO.exists():
+    sys.exit(f"Falta {INDICE_HARMONIZADO.name}. Rode a etapa 2b (e, para o EVI, a coleta 1c2 antes).")
+ndvi = pd.read_csv(INDICE_HARMONIZADO)
 df = df.merge(ndvi[[ANO, MUN] + NDVI], on=[ANO, MUN], how="left")
 
 # Base final: só linhas completas -------------------------------------------------
 base = df.dropna(subset=CLIMA + NDVI + CONTROLES + [ALVO, "media_movel_3anos"]).reset_index(drop=True)
-base.to_csv(DADOS_PROC / "base_modelagem.csv", index=False)
+base.to_csv(BASE_MODELAGEM, index=False)
 
 resumo = {
+    "indice_vegetacao": INDICE,
     "N": len(base),
     "municipios": int(base[MUN].nunique()),
     "safras": [int(base[ANO].min()), int(base[ANO].max())],
@@ -81,4 +85,4 @@ salvar_json(resumo, "3_base.json")
 print(f"Base de modelagem: N = {resumo['N']} ({resumo['municipios']} municípios x "
       f"{base[ANO].nunique()} safras, {resumo['safras'][0]}-{resumo['safras'][1]})")
 print("Rendimento (sacas/ha):", resumo["rendimento_sacas_ha"])
-print("Salvo: dados/processados/base_modelagem.csv")
+print(f"Índice de vegetação: {INDICE}. Salvo: dados/processados/{BASE_MODELAGEM.name}")

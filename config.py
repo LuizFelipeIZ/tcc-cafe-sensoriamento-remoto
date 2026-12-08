@@ -7,7 +7,20 @@ hiperparâmetros do Random Forest e as funções usadas em várias etapas
 (métricas, teste de Wilcoxon por observação e por safra, ajuste de Holm).
 
 Mudar algo aqui muda o projeto inteiro, por isso cada item está comentado.
+
+Índice de vegetação
+-------------------
+O pipeline roda com o NDVI (padrão, o do TCC) ou com o EVI (recomendação da
+banca). A escolha vem da variável de ambiente INDICE_VEGETACAO, que o
+executar_tudo.py define com a opção --indice:
+
+    python executar_tudo.py                 # NDVI -> resultados/
+    python executar_tudo.py --indice EVI    # EVI  -> resultados/evi/
+
+As colunas do índice entram no lugar das do NDVI (EVI_Vigor_Maximo etc.);
+as saídas do EVI ficam em pastas próprias para não sobrescrever as do TCC.
 """
+import os
 from pathlib import Path
 
 import numpy as np
@@ -24,8 +37,15 @@ RAIZ = Path(__file__).resolve().parent
 DADOS_BRUTOS = RAIZ / "dados" / "brutos"            # saídas da etapa 1 (coleta)
 DADOS_PROC = RAIZ / "dados" / "processados"         # geradas pelas etapas 2 e 3
 LIMITES = RAIZ / "dados" / "limites"                # limites municipais (mapas)
-RESULTADOS = RAIZ / "resultados"                    # tabelas e JSON de resultados
+INDICE = os.environ.get("INDICE_VEGETACAO", "NDVI").upper()   # "NDVI" ou "EVI"
+if INDICE not in ("NDVI", "EVI"):
+    raise ValueError(f"INDICE_VEGETACAO deve ser NDVI ou EVI, não {INDICE!r}")
+SUFIXO = "" if INDICE == "NDVI" else f"_{INDICE.lower()}"      # "" no NDVI (nomes do TCC)
+
+RESULTADOS = RAIZ / "resultados" / ("" if INDICE == "NDVI" else INDICE.lower())   # tabelas e JSON
 FIGURAS = RESULTADOS / "figuras"                    # figuras do TCC
+BASE_MODELAGEM = DADOS_PROC / f"base_modelagem{SUFIXO}.csv"     # etapa 3
+INDICE_HARMONIZADO = DADOS_PROC / f"{INDICE.lower()}_harmonizado_rma.csv"   # etapa 2b
 
 for _p in (DADOS_PROC, RESULTADOS, FIGURAS):
     _p.mkdir(parents=True, exist_ok=True)
@@ -64,11 +84,13 @@ CLIMA = [
     "Precip_Inverno_Risco_Geada_t1",     # chuva jun-ago do ano t-1
     "Tmin_Abs_Inverno_Risco_Geada_t1",   # mínima absoluta jun-ago do ano t-1
 ]
+# Variáveis do índice de vegetação. O nome da lista ficou NDVI (o do TCC),
+# mas as colunas seguem o INDICE escolhido (NDVI_... ou EVI_...).
 NDVI = [
-    "NDVI_Vigor_Maximo",     # percentil 90 do NDVI, jul t-1 a jun t
-    "NDVI_Estresse_Maximo",  # percentil 10 do NDVI, jul t-1 a jun t
-    "NDVI_Florada",          # média do NDVI set-nov t-1
-    "NDVI_Amplitude",        # vigor - estresse (perda de folhas no ano)
+    f"{INDICE}_Vigor_Maximo",     # percentil 90 do índice, jul t-1 a jun t
+    f"{INDICE}_Estresse_Maximo",  # percentil 10 do índice, jul t-1 a jun t
+    f"{INDICE}_Florada",          # média do índice set-nov t-1
+    f"{INDICE}_Amplitude",        # vigor - estresse (perda de folhas no ano)
 ]
 VARIAVEIS = CONTROLES + CLIMA + NDVI
 
@@ -93,6 +115,10 @@ NOMES = {
     "NDVI_Estresse_Maximo": "NDVI estresse máximo",
     "NDVI_Florada": "NDVI na florada",
     "NDVI_Amplitude": "NDVI amplitude",
+    "EVI_Vigor_Maximo": "EVI vigor máximo",
+    "EVI_Estresse_Maximo": "EVI estresse máximo",
+    "EVI_Florada": "EVI na florada",
+    "EVI_Amplitude": "EVI amplitude",
 }
 
 # ---------------------------------------------------------------------------
@@ -180,11 +206,11 @@ def holm(p_valores):
 
 
 def carregar_base():
-    """Base de modelagem gerada na etapa 3 (N = 350)."""
-    caminho = DADOS_PROC / "base_modelagem.csv"
+    """Base de modelagem gerada na etapa 3 (N = 350), com o índice escolhido."""
+    caminho = BASE_MODELAGEM
     if not caminho.exists():
         raise FileNotFoundError(
-            "base_modelagem.csv não encontrada. Rode antes as etapas 2 e 3:\n"
+            f"{caminho.name} não encontrada. Rode antes as etapas 2 e 3:\n"
             "  python etapa2_preprocessamento/2a_auditoria_e_matriz.py\n"
             "  python etapa2_preprocessamento/2b_calibracao_ndvi.py\n"
             "  python etapa3_base/3_montar_base.py"

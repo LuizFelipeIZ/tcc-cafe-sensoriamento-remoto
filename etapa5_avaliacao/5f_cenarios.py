@@ -42,7 +42,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from config import (ALVO, ANO, CLIMA, CONTROLES, FIGURAS, KG_POR_SACA, MUN, NDVI, RESULTADOS,  # noqa: E402
+from config import (ALVO, ANO, CLIMA, CONTROLES, FIGURAS, INDICE, KG_POR_SACA, MUN, NDVI, RESULTADOS,  # noqa: E402
                     SAFRAS_REPETIDAS, carregar_base, holm, metricas, salvar_json, validacao_aninhada,
                     wilcoxon_obs_e_safra)
 
@@ -52,7 +52,7 @@ plt.rcParams.update({"font.family": "serif", "font.serif": ["Times New Roman", "
 CENARIOS = {   # mesma ordem de colunas da etapa 4a (reprodutibilidade exata)
     "C1": ("Base", CONTROLES),
     "C2": ("Base + clima", CONTROLES + CLIMA),
-    "C3": ("Base + NDVI", CONTROLES + NDVI),
+    "C3": (f"Base + {INDICE}", CONTROLES + NDVI),
     "C4": ("Completo", CONTROLES + CLIMA + NDVI),
 }
 

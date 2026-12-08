@@ -27,7 +27,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.patches import FancyBboxPatch, Patch  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from config import ALVO, ANO, DADOS_PROC, FIGURAS, KG_POR_SACA, LIMITES, MUNICIPIOS  # noqa: E402
+from config import ALVO, ANO, DADOS_PROC, FIGURAS, INDICE, INDICE_HARMONIZADO, KG_POR_SACA, LIMITES, MUNICIPIOS  # noqa: E402
 
 plt.rcParams.update({"font.family": "serif", "font.size": 9})
 ESCURO, CINZA_CLARO, VERDE_CLARO, AZUL_CLARO = "#0B3D2A", "#EEEEEE", "#DBF3EC", "#DCE9F3"
@@ -80,21 +80,21 @@ def figura1_fluxograma():
         caixa(xcol(i), Y[0], COL, HS[0], t, CINZA)
     # Máscara (colunas 2 e 3)
     caixa(xcol(1), Y[1], 2 * COL + GAP, HS[1],
-          "MapBiomas, Coleção 9 (30 m): pixels da classe café\nNDVI: máscara do ano da safra  ·  clima: união de cinco anos",
+          f"MapBiomas, Coleção 9 (30 m): pixels da classe café\n{INDICE}: máscara do ano da safra  ·  clima: união de cinco anos",
           AZUL)
     # Processamento
     proc = ["kg/ha → sacas/ha; valores\nrepetidos; tendência T(t)\ne anomalia bienal A(t)",
             "chuva e Tmín por fase:\ninverno, florada e enchimento;\nbalanço hídrico",
-            "compósitos P90, P10 e\nNDVI na florada; ajuste\nentre sensores"]
+            f"compósitos P90, P10 e\n{INDICE} na florada; ajuste\nentre sensores"]
     for i, t in enumerate(proc):
         caixa(xcol(i), Y[2], COL, HS[2], t, BRANCO)
     # Variáveis e modelo (largura total)
     caixa(xcol(0), Y[3], X1 - X0, HS[3],
           "N = 350 (10 municípios × 35 safras): produtividade (sacas/ha) e variáveis\n"
-          "independentes: 2 controles, 6 de clima, 4 de NDVI e as dos previsores (Quadro 1)", VERDE)
+          f"independentes: 2 controles, 6 de clima, 4 de {INDICE} e as dos previsores (Quadro 1)", VERDE)
     # Cenários (duas caixas)
     W2 = (X1 - X0 - GAP) / 2
-    cen = [("Cenários 1 a 4: validação cruzada aninhada", "1 Base  ·  2 Base + clima\n3 Base + NDVI  ·  4 Completo"),
+    cen = [("Cenários 1 a 4: validação cruzada aninhada", f"1 Base  ·  2 Base + clima\n3 Base + {INDICE}  ·  4 Completo"),
            ("Cenários 5 e 6: janela expansiva", "5 Previsor de seca\n6 Previsor de geada")]
     for i, (tit, t) in enumerate(cen):
         x = X0 + i * (W2 + GAP)
@@ -168,13 +168,13 @@ except ImportError:
     print("[aviso] geopandas não instalado: Figura 2 não gerada")
 
 # ---------------------------------------------------------------------------
-# Séries: NDVI harmonizado e rendimento regional
+# Séries: índice de vegetação (NDVI ou EVI) harmonizado e rendimento regional
 # ---------------------------------------------------------------------------
-H = pd.read_csv(DADOS_PROC / "ndvi_harmonizado_rma.csv").groupby(ANO)[
-    ["NDVI_Vigor_Maximo", "NDVI_Estresse_Maximo", "NDVI_Amplitude"]].mean()
+VIG, EST, AMP = f"{INDICE}_Vigor_Maximo", f"{INDICE}_Estresse_Maximo", f"{INDICE}_Amplitude"
+H = pd.read_csv(INDICE_HARMONIZADO).groupby(ANO)[[VIG, EST, AMP]].mean()
 fig, a = plt.subplots(figsize=(6.6, 3.3))
-for col, cor, rot in [("NDVI_Vigor_Maximo", "#9A9A9A", "Vigor máximo"), ("NDVI_Estresse_Maximo", ESCURO, "Estresse máximo"),
-                      ("NDVI_Amplitude", "#2E86AB", "Amplitude")]:
+for col, cor, rot in [(VIG, "#9A9A9A", "Vigor máximo"), (EST, ESCURO, "Estresse máximo"),
+                      (AMP, "#2E86AB", "Amplitude")]:
     a.plot(H.index, H[col], "o-", ms=3, color=cor, label=rot)
 for x in (1999.5, 2013.5):
     a.axvline(x, color="#BBBBBB", ls=":", lw=1)
@@ -184,11 +184,11 @@ for ev in (1995, 2001, 2015, 2022):
     a.axvspan(ev - 0.5, ev + 0.5, color="#F2D7D5", zorder=0)
 a.set_ylim(0.1, 0.98)
 a.set_xlim(1988.5, 2023.5)
-a.set_ylabel("NDVI (escala do Landsat 8)")
+a.set_ylabel(f"{INDICE} (escala do Landsat 8)")
 a.legend(frameon=False, fontsize=7.5, loc="center left", ncol=3, bbox_to_anchor=(0, 0.42))
 a.spines[["top", "right"]].set_visible(False)
 plt.tight_layout()
-plt.savefig(FIGURAS / "serie_ndvi_harmonizado.png", dpi=300)
+plt.savefig(FIGURAS / f"serie_{INDICE.lower()}_harmonizado.png", dpi=300)
 plt.close()
 
 M = pd.read_csv(DADOS_PROC / "matriz_mestra.csv").groupby(ANO)[ALVO].mean() / KG_POR_SACA

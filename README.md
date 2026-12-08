@@ -104,6 +104,7 @@ tcc-cafe-sensoriamento-remoto/
 ├── config.py                      caminhos, variáveis, hiperparâmetros e funções comuns
 ├── executar_tudo.py               roda as etapas 2 a 5 em ordem
 ├── relatorio_metricas.py          todas as métricas num arquivo e o que mudou
+├── comparar_indices.py            NDVI x EVI lado a lado (depois de rodar os dois)
 ├── requirements.txt
 │
 ├── etapa1_coleta/                 ETAPA 1: de onde vêm os dados (precisa de internet)
@@ -112,7 +113,8 @@ tcc-cafe-sensoriamento-remoto/
 │   ├── 1b2_enchimento_dez_abr_gee.py   janela de enchimento corrigida
 │   ├── 1c_ndvi_landsat_gee.py
 │   ├── 1c2_evi_landsat_gee.py          EVI (recomendação da banca)
-│   └── 1d_balanco_hidrico_openmeteo.py
+│   ├── 1d_balanco_hidrico_openmeteo.py
+│   └── sul_de_minas/              coleta da mesorregião inteira (r1 a r5, pós-defesa)
 │
 ├── etapa2_preprocessamento/       ETAPA 2: auditoria e calibração
 │   ├── 2a_auditoria_e_matriz.py
@@ -157,6 +159,16 @@ python -m venv .venv && source .venv/bin/activate      # no Windows: .venv\Scrip
 pip install -r requirements.txt
 python executar_tudo.py                                 # ou: python executar_tudo.py --com-experimentos
 ```
+
+### Com o EVI no lugar do NDVI (recomendação da banca)
+
+Depois da coleta do EVI (`etapa1_coleta/1c2_evi_landsat_gee.py`, no Colab) e de copiar o CSV para `dados/brutos/`:
+
+```bash
+python executar_tudo.py --indice EVI
+```
+
+Roda **as mesmas etapas 2 a 5** com os 4 indicadores do EVI no lugar dos do NDVI; as saídas vão para `resultados/evi/`, sem tocar nas do TCC. Com as duas versões prontas, o `comparar_indices.py` (que roda sozinho no fim) escreve [`resultados/comparativo_ndvi_evi.md`](resultados/comparativo_ndvi_evi.md): Tabela 1, safra inteira fora, safras de evento, MDI e calibração entre sensores, NDVI e EVI lado a lado, e `comparativo_ndvi_evi.csv` com todas as métricas das duas versões.
 
 ### Revisar as métricas depois de qualquer alteração
 
@@ -367,7 +379,10 @@ Testes de reserva, feitos depois do texto final e que não estão no TCC:
 * **e7, um modelo por município**, treinado só com as outras safras dele: Cenário 1 com 5,76 sacas/ha (uma safra fora por vez), contra 6,26 da persistência (p = 0,10); com clima, 6,34, pior que a base.
 * **e8, 12 municípios no Cenário 1.** Com São Sebastião do Paraíso e Monte Santo de Minas (N = 420), o Cenário 1 errou 4,49 sacas/ha, contra 6,36 da persistência (p = 0,001 por safra); com a safra inteira fora, 6,30 (p = 0,98). A conclusão do TCC se mantém.
 
-Análise pedida na defesa (25/11/2026):
+Análises pedidas na defesa (25/11/2026) e próximos passos:
+
+* **EVI em todo o pipeline:** `python executar_tudo.py --indice EVI` e o comparativo em `resultados/comparativo_ndvi_evi.md` (Seção 6).
+* **Expansão para o Sul de Minas:** coleta da mesorregião Sul/Sudoeste de Minas (146 municípios), pelo código IBGE, com clima diário na área de café, NDVI e EVI juntos e índices de intensidade de evento. Ver [`etapa1_coleta/sul_de_minas/README.md`](etapa1_coleta/sul_de_minas/README.md).
 
 * **e9, EVI no lugar do NDVI.** A banca recomendou testar o EVI, que satura menos que o NDVI em dossel denso. O experimento compara o Cenário 3 e o 4 com NDVI e com EVI (K-Fold aninhado e safra inteira fora, com e sem 1991-2002), contra a persistência e o Cenário 1 (Holm), e o EVI contra o NDVI diretamente; mede também a correlação de cada indicador com o que a persistência não explica e as safras de evento. **Aguarda a coleta do EVI** (`etapa1_coleta/1c2_evi_landsat_gee.py`, no Colab). Depois: copiar o CSV para `dados/brutos/` e rodar `python etapa2_preprocessamento/2b_calibracao_ndvi.py` e `python experimentos/e9_evi_no_lugar_do_ndvi.py`.
 

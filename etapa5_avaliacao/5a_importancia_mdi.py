@@ -44,7 +44,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.patches import Patch  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from config import (ALVO, CLIMA, CONTROLES, FASES, FIGURAS, KG_POR_SACA, NDVI, NOMES, VARIAVEIS,  # noqa: E402
+from config import (ALVO, CLIMA, CONTROLES, FASES, FIGURAS, INDICE, KG_POR_SACA, NDVI, NOMES, VARIAVEIS,  # noqa: E402
                     busca_em_grade, carregar_base, kfold_externo, salvar_json)
 
 ESCURO, CLARO, AZUL = "#0B3D2A", "#13CBA0", "#2E86AB"
@@ -58,7 +58,7 @@ X, y = base[VARIAVEIS], base[ALVO]
 modelo = busca_em_grade().fit(X, y).best_estimator_
 mdi = pd.Series(modelo.feature_importances_ * 100, index=VARIAVEIS)
 
-grupos = {"Controles": CONTROLES, **FASES, "NDVI": NDVI}
+grupos = {"Controles": CONTROLES, **FASES, INDICE: NDVI}
 por_grupo = {g: {"MDI": round(float(mdi[v].sum()), 1)} for g, v in grupos.items()}
 # Parcela de cada fase dentro do clima. O TCC soma as importâncias já
 # arredondadas a uma casa (9,2 + 3,8 = 13,0 de 36,6), por isso informa 48/36/16.
@@ -98,10 +98,10 @@ a.set_xlabel("Importância MDI (%)")
 a.set_title("(a) Por variável", fontsize=9.5, fontweight="bold", loc="left")
 a.spines[["top", "right"]].set_visible(False)
 a.legend(handles=[Patch(color=ESCURO, label="Controles"), Patch(color=CLARO, label="Clima"),
-                  Patch(color=AZUL, label="NDVI")], frameon=False, fontsize=7.5, loc="lower right")
+                  Patch(color=AZUL, label=INDICE)], frameon=False, fontsize=7.5, loc="lower right")
 
-rotulos = ["Controles", "Florada (t-1)", "NDVI", "Inverno (t-1)", "Enchimento"][::-1]
-cor_grupo = {"Controles": ESCURO, "NDVI": AZUL}
+rotulos = ["Controles", "Florada (t-1)", INDICE, "Inverno (t-1)", "Enchimento"][::-1]
+cor_grupo = {"Controles": ESCURO, INDICE: AZUL}
 pos = np.arange(len(rotulos))
 v_mdi = [por_grupo[g]["MDI"] for g in rotulos]
 b.barh(pos, v_mdi, height=0.6, color=[cor_grupo.get(g, CLARO) for g in rotulos])

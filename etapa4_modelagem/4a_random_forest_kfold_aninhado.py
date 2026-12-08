@@ -47,7 +47,7 @@ import pandas as pd
 from sklearn.model_selection import LeaveOneGroupOut
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from config import (ALVO, ANO, CLIMA, CONTROLES, MUN, NDVI, RESULTADOS, SAFRAS_REPETIDAS,  # noqa: E402
+from config import (ALVO, ANO, CLIMA, CONTROLES, INDICE, MUN, NDVI, RESULTADOS, SAFRAS_REPETIDAS,  # noqa: E402
                     busca_em_grade, carregar_base, holm, metricas, salvar_json, validacao_aninhada,
                     wilcoxon_obs_e_safra)
 
@@ -133,7 +133,7 @@ for nome_conj, r in saida.items():
     t1.append([nome_conj, "Rendimento de dois anos antes Y(t-2)", r["baseline_Y_t2"]["Y_t2"]["MAE"],
                r["baseline_Y_t2"]["Y_t2"]["RMSE"], r["baseline_Y_t2"]["Y_t2"]["R2"], "", ""])
     c = r["completo"]
-    t1.append([nome_conj, "Random Forest (clima + NDVI)", c["MAE"], c["RMSE"], c["R2"],
+    t1.append([nome_conj, f"Random Forest (clima + {INDICE})", c["MAE"], c["RMSE"], c["R2"],
                c["dp_MAE_entre_partes"], f"p obs={r['wilcoxon_RF_vs_M'][0]}, p safra={r['wilcoxon_RF_vs_M'][1]}"])
     sf = r["completo_safra_fora"]
     t1.append([nome_conj, "Random Forest, safra inteira fora", sf["MAE"], sf["RMSE"], sf["R2"], "",
@@ -164,4 +164,4 @@ for nome_conj in conjuntos:
     print(f"  RF x Y(t-2): p safra {r['baseline_Y_t2']['wilcoxon_RF_vs_Y_t2'][1]}")
     for nome in ["sem_ndvi", "sem_clima", "controles"]:
         print(f"  {nome:10s} MAE {r[nome]['MAE']:.2f}  p {r[f'wilcoxon_{nome}_vs_completo'][:2]}")
-print(f"\nSpearman |NDVI x clima| máximo: {saida['spearman_max_abs_ndvi_clima']}")
+print(f"\nSpearman |{INDICE} x clima| máximo: {saida['spearman_max_abs_ndvi_clima']}")
