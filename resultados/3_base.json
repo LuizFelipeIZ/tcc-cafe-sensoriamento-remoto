@@ -1,4 +1,5 @@
 {
+ "indice_vegetacao": "NDVI",
  "N": 350,
  "municipios": 10,
  "safras": [

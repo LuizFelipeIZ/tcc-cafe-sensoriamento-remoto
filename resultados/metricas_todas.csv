@@ -135,6 +135,7 @@ fonte,chave,valor
 2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L7->L8.RMA.razao_desvio_padrao,1.066
 2b_calibracao_ndvi.json,validacao_safra_fora.NDVI_Vigor_Maximo | L7->L8.RMA.vies,-0.0001
 3_base.json,N,350
+3_base.json,indice_vegetacao,NDVI
 3_base.json,municipios,10
 3_base.json,rendimento_sacas_ha.max,51
 3_base.json,rendimento_sacas_ha.media,22.51
