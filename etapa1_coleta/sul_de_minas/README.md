@@ -16,6 +16,7 @@ Tudo o que precisa do Earth Engine roda no **Google Colab**; o resto, em qualque
 | 3b | `r3_clima_diario_gee.py` | Colab + Earth Engine | uma tarefa por ano com o clima **diário** na área de café (tmin, tmed, tmax, chuva) → Google Drive | horas (no servidor) |
 | 4 | `r4_indices_vegetacao_gee.py` | Colab + Earth Engine | NDVI **e** EVI por sensor e safra (Landsat 5, 7, 8 e 9) → Google Drive | horas (no servidor) |
 | 5 | `r5_consolidar.py` | qualquer lugar | junta tudo no formato de `dados/brutos/`, calcula as janelas, o balanço hídrico e os índices de evento, e **confere** os 10 municípios do TCC | 2 min |
+| 6 | `r6_analise_regional.py` | qualquer lugar | escolhe os municípios, harmoniza NDVI e EVI entre sensores, monta a base e roda os cenários (C1 a C5, NDVI e EVI) com K-Fold e **safra fora**, Wilcoxon por safra com Holm e a relação **intensidade do evento x quebra** entre municípios → `resultados/sul_de_minas/RELATORIO_REGIONAL.md` | 10-40 min |
 
 No Colab:
 
@@ -34,7 +35,12 @@ import ee; ee.Authenticate(); ee.Initialize(project="spatial-garage-267618")
 # ... quando as tarefas terminarem:
 from google.colab import drive; drive.mount("/content/drive")
 !python etapa1_coleta/sul_de_minas/r5_consolidar.py --pasta /content/drive/MyDrive/gee_sul_de_minas
+!python etapa1_coleta/sul_de_minas/r6_analise_regional.py
+# copia os resultados para o Drive (o Claude lê de lá) — a pasta gee/ não vai junto
+!mkdir -p /content/drive/MyDrive/gee_sul_de_minas/resultados && cp resultados/sul_de_minas/* dados/sul_de_minas/*.csv /content/drive/MyDrive/gee_sul_de_minas/resultados/
 ```
+
+Se a sessão do Colab reiniciou, rode de novo o `r1` e o `r2` (são rápidos) antes do `r5`: os arquivos deles ficam só na sessão.
 
 As tarefas do Earth Engine rodam no servidor: dá para fechar o Colab depois de lançá-las e voltar quando estiverem prontas.
 
