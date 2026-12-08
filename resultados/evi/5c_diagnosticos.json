@@ -1,0 +1,93 @@
+{
+ "vies_por_faixa": {
+  "0-12 sacas/ha": {
+   "n": 35,
+   "vies_medio": 7.62
+  },
+  "12-20 sacas/ha": {
+   "n": 105,
+   "vies_medio": 3.03
+  },
+  "20-30 sacas/ha": {
+   "n": 140,
+   "vies_medio": 0.17
+  },
+  "30-35 sacas/ha": {
+   "n": 41,
+   "vies_medio": -3.83
+  },
+  "35-60 sacas/ha": {
+   "n": 29,
+   "vies_medio": -13.08
+  }
+ },
+ "municipios_em_que_o_RF_errou_menos": 9,
+ "erro_por_municipio": {
+  "Itamogi": {
+   "erro_rf": 6.75,
+   "erro_baseline": 8.66,
+   "reducao_pct": 21.99
+  },
+  "Monte Belo": {
+   "erro_rf": 6.51,
+   "erro_baseline": 6.23,
+   "reducao_pct": -4.48
+  },
+  "Nova Resende": {
+   "erro_rf": 5.65,
+   "erro_baseline": 7.27,
+   "reducao_pct": 22.2
+  },
+  "Arceburgo": {
+   "erro_rf": 4.66,
+   "erro_baseline": 5.52,
+   "reducao_pct": 15.65
+  },
+  "Guaranesia": {
+   "erro_rf": 4.38,
+   "erro_baseline": 6.09,
+   "reducao_pct": 28.06
+  },
+  "Jacui": {
+   "erro_rf": 4.33,
+   "erro_baseline": 6.03,
+   "reducao_pct": 28.24
+  },
+  "Muzambinho": {
+   "erro_rf": 4.09,
+   "erro_baseline": 5.73,
+   "reducao_pct": 28.65
+  },
+  "Juruaia": {
+   "erro_rf": 4.04,
+   "erro_baseline": 4.81,
+   "reducao_pct": 15.96
+  },
+  "Cabo Verde": {
+   "erro_rf": 3.19,
+   "erro_baseline": 6.35,
+   "reducao_pct": 49.75
+  },
+  "Guaxupe": {
+   "erro_rf": 2.86,
+   "erro_baseline": 5.9,
+   "reducao_pct": 51.55
+  }
+ },
+ "coeficiente_linear_da_anomalia_bienal": {
+  "serie_completa": 0.13,
+  "sem_1991_2002": -0.21
+ },
+ "produtividade_media_por_municipio": {
+  "Arceburgo": 21.0,
+  "Cabo Verde": 24.3,
+  "Guaranesia": 20.8,
+  "Guaxupe": 22.0,
+  "Itamogi": 24.6,
+  "Jacui": 22.3,
+  "Juruaia": 21.8,
+  "Monte Belo": 23.5,
+  "Muzambinho": 20.1,
+  "Nova Resende": 24.7
+ }
+}

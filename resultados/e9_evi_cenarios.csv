@@ -1,0 +1,23 @@
+conjunto,validacao,cenario,MAE,RMSE,R2,p_obs_vs_M,p_safra_vs_M,p_safra_vs_C1,p_safra_vs_NDVI
+serie_completa,-,Persistência M(t),6.26,8.11,0.054,,,,
+serie_completa,kfold,1 Base,4.54,6.26,0.438,0.0,0.0032,,
+serie_completa,kfold,3 Base + NDVI,4.76,6.38,0.415,0.0,0.0287,,
+serie_completa,kfold,3E Base + EVI,4.72,6.46,0.4,0.0,0.0371,0.2449,0.3766
+serie_completa,kfold,4 Completo (NDVI),4.69,6.38,0.415,0.0,0.0144,,
+serie_completa,kfold,4E Completo (EVI),4.65,6.39,0.414,0.0,0.0137,0.6215,0.1633
+serie_completa,safra_fora,1 Base,6.21,8.01,0.078,0.7936,0.8907,,
+serie_completa,safra_fora,3 Base + NDVI,5.85,7.62,0.166,0.155,0.4809,,
+serie_completa,safra_fora,3E Base + EVI,6.07,7.92,0.098,0.3411,0.5876,0.7158,0.1736
+serie_completa,safra_fora,4 Completo (NDVI),6.05,7.86,0.113,0.3059,0.728,,
+serie_completa,safra_fora,4E Completo (EVI),6.2,8.06,0.066,0.6734,0.9163,0.9163,0.1684
+sem_1991_2002,-,Persistência M(t),6.2,7.79,0.104,,,,
+sem_1991_2002,kfold,1 Base,4.18,5.4,0.57,0.0,0.0091,,
+sem_1991_2002,kfold,3 Base + NDVI,4.34,5.55,0.545,0.0,0.0749,,
+sem_1991_2002,kfold,3E Base + EVI,4.16,5.4,0.57,0.0,0.0277,0.9168,0.1424
+sem_1991_2002,kfold,4 Completo (NDVI),4.19,5.4,0.569,0.0,0.0301,,
+sem_1991_2002,kfold,4E Completo (EVI),4.1,5.31,0.583,0.0,0.0214,0.601,0.6221
+sem_1991_2002,safra_fora,1 Base,6.13,7.76,0.111,0.7699,0.8462,,
+sem_1991_2002,safra_fora,3 Base + NDVI,6.33,7.98,0.059,0.3377,0.6869,,
+sem_1991_2002,safra_fora,3E Base + EVI,6.36,7.98,0.058,0.3743,0.754,0.4452,0.8462
+sem_1991_2002,safra_fora,4 Completo (NDVI),6.08,7.47,0.175,0.9807,0.709,,
+sem_1991_2002,safra_fora,4E Completo (EVI),6.24,7.68,0.128,0.6729,0.9406,0.9168,0.2861

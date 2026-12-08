@@ -1,0 +1,138 @@
+{
+ "validacao_safra_fora": {
+  "EVI_Vigor_Maximo | L7->L8": {
+   "N": 90,
+   "R2": 0.791,
+   "OLS": {
+    "a": 0.095,
+    "b": 0.876,
+    "MAE_safra_fora": 0.0134,
+    "vies": 0.0002,
+    "razao_desvio_padrao": 0.888
+   },
+   "RMA": {
+    "a": 0.029,
+    "b": 0.985,
+    "MAE_safra_fora": 0.0138,
+    "vies": 0.0001,
+    "razao_desvio_padrao": 1.003
+   }
+  },
+  "EVI_Vigor_Maximo | L5->L7": {
+   "N": 110,
+   "R2": 0.629,
+   "OLS": {
+    "a": 0.071,
+    "b": 0.918,
+    "MAE_safra_fora": 0.0276,
+    "vies": -0.0002,
+    "razao_desvio_padrao": 0.811
+   },
+   "RMA": {
+    "a": -0.073,
+    "b": 1.157,
+    "MAE_safra_fora": 0.0287,
+    "vies": -0.0004,
+    "razao_desvio_padrao": 1.036
+   }
+  },
+  "EVI_Estresse_Maximo | L7->L8": {
+   "N": 90,
+   "R2": 0.838,
+   "OLS": {
+    "a": 0.033,
+    "b": 1.017,
+    "MAE_safra_fora": 0.0143,
+    "vies": -0.0003,
+    "razao_desvio_padrao": 0.925
+   },
+   "RMA": {
+    "a": 0.001,
+    "b": 1.111,
+    "MAE_safra_fora": 0.0148,
+    "vies": -0.0005,
+    "razao_desvio_padrao": 1.023
+   }
+  },
+  "EVI_Estresse_Maximo | L5->L7": {
+   "N": 110,
+   "R2": 0.705,
+   "OLS": {
+    "a": 0.106,
+    "b": 0.714,
+    "MAE_safra_fora": 0.0203,
+    "vies": -0.0018,
+    "razao_desvio_padrao": 0.883
+   },
+   "RMA": {
+    "a": 0.061,
+    "b": 0.851,
+    "MAE_safra_fora": 0.0185,
+    "vies": -0.0009,
+    "razao_desvio_padrao": 1.035
+   }
+  },
+  "EVI_Florada | L7->L8": {
+   "N": 90,
+   "R2": 0.459,
+   "OLS": {
+    "a": 0.06,
+    "b": 0.941,
+    "MAE_safra_fora": 0.0327,
+    "vies": 0.0004,
+    "razao_desvio_padrao": 0.672
+   },
+   "RMA": {
+    "a": -0.11,
+    "b": 1.39,
+    "MAE_safra_fora": 0.0403,
+    "vies": -0.0008,
+    "razao_desvio_padrao": 1.077
+   }
+  },
+  "EVI_Florada | L5->L7": {
+   "N": 110,
+   "R2": 0.785,
+   "OLS": {
+    "a": 0.062,
+    "b": 0.862,
+    "MAE_safra_fora": 0.0234,
+    "vies": -0.0002,
+    "razao_desvio_padrao": 0.89
+   },
+   "RMA": {
+    "a": 0.017,
+    "b": 0.974,
+    "MAE_safra_fora": 0.0258,
+    "vies": 0.0006,
+    "razao_desvio_padrao": 1.042
+   }
+  }
+ },
+ "coeficientes_rma": {
+  "EVI_Vigor_Maximo | L7->L8": {
+   "a": 0.02853028079459008,
+   "b": 0.9851259256464189
+  },
+  "EVI_Vigor_Maximo | L5->L7": {
+   "a": -0.07295120003848554,
+   "b": 1.156836050494707
+  },
+  "EVI_Estresse_Maximo | L7->L8": {
+   "a": 0.0012207524585644558,
+   "b": 1.110693807604342
+  },
+  "EVI_Estresse_Maximo | L5->L7": {
+   "a": 0.06050047073182274,
+   "b": 0.8507294352506168
+  },
+  "EVI_Florada | L7->L8": {
+   "a": -0.11036498671568679,
+   "b": 1.389705771029382
+  },
+  "EVI_Florada | L5->L7": {
+   "a": 0.017156081862727546,
+   "b": 0.9735951059961279
+  }
+ }
+}

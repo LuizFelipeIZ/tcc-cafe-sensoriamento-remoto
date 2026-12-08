@@ -1,0 +1,9 @@
+conjunto,modelo,MAE,RMSE,R2,dp_MAE,Wilcoxon_vs_M
+serie_completa,Persistência histórica M(t),6.26,8.11,0.054,,
+serie_completa,Rendimento de dois anos antes Y(t-2),6.24,8.66,-0.055,,
+serie_completa,Random Forest (clima + EVI),4.65,6.39,0.414,0.55,"p obs=0.0, p safra=0.0137"
+serie_completa,"Random Forest, safra inteira fora",6.2,8.06,0.066,,"p obs=0.6734, p safra=0.9163"
+sem_1991_2002,Persistência histórica M(t),6.2,7.79,0.104,,
+sem_1991_2002,Rendimento de dois anos antes Y(t-2),5.73,7.52,0.189,,
+sem_1991_2002,Random Forest (clima + EVI),4.1,5.31,0.583,0.41,"p obs=0.0, p safra=0.0214"
+sem_1991_2002,"Random Forest, safra inteira fora",6.24,7.68,0.128,,"p obs=0.6729, p safra=0.9406"

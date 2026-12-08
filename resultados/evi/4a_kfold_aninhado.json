@@ -1,0 +1,201 @@
+{
+ "serie_completa": {
+  "N": 350,
+  "baseline_M": {
+   "MAE": 6.26,
+   "RMSE": 8.11,
+   "R2": 0.054
+  },
+  "completo": {
+   "MAE": 4.65,
+   "RMSE": 6.39,
+   "R2": 0.414,
+   "dp_MAE_entre_partes": 0.55
+  },
+  "sem_ndvi": {
+   "MAE": 4.71,
+   "RMSE": 6.44,
+   "R2": 0.405,
+   "dp_MAE_entre_partes": 0.51
+  },
+  "sem_clima": {
+   "MAE": 4.72,
+   "RMSE": 6.46,
+   "R2": 0.4,
+   "dp_MAE_entre_partes": 0.43
+  },
+  "controles": {
+   "MAE": 4.54,
+   "RMSE": 6.26,
+   "R2": 0.438,
+   "dp_MAE_entre_partes": 0.42
+  },
+  "wilcoxon_RF_vs_M": [
+   0.0,
+   0.0137,
+   24,
+   35
+  ],
+  "completo_safra_fora": {
+   "MAE": 6.2,
+   "RMSE": 8.06,
+   "R2": 0.066
+  },
+  "wilcoxon_safra_fora_vs_M": [
+   0.6734,
+   0.9163,
+   17,
+   35
+  ],
+  "wilcoxon_sem_ndvi_vs_completo": [
+   0.1475,
+   0.2449,
+   22,
+   35
+  ],
+  "wilcoxon_sem_clima_vs_completo": [
+   0.2471,
+   0.7771,
+   18,
+   35
+  ],
+  "wilcoxon_controles_vs_completo": [
+   0.4426,
+   0.6215,
+   18,
+   35
+  ],
+  "holm_obs_safra": [
+   0.885,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baseline_Y_t2": {
+   "N": 340,
+   "Y_t2": {
+    "MAE": 6.24,
+    "RMSE": 8.66,
+    "R2": -0.055
+   },
+   "M": {
+    "MAE": 6.38,
+    "RMSE": 8.22,
+    "R2": 0.049
+   },
+   "RF": {
+    "MAE": 4.73,
+    "RMSE": 6.47,
+    "R2": 0.411
+   },
+   "wilcoxon_RF_vs_Y_t2": [
+    0.0,
+    0.0153,
+    24,
+    34
+   ]
+  }
+ },
+ "sem_1991_2002": {
+  "N": 230,
+  "baseline_M": {
+   "MAE": 6.2,
+   "RMSE": 7.79,
+   "R2": 0.104
+  },
+  "completo": {
+   "MAE": 4.1,
+   "RMSE": 5.31,
+   "R2": 0.583,
+   "dp_MAE_entre_partes": 0.41
+  },
+  "sem_ndvi": {
+   "MAE": 4.24,
+   "RMSE": 5.48,
+   "R2": 0.556,
+   "dp_MAE_entre_partes": 0.34
+  },
+  "sem_clima": {
+   "MAE": 4.16,
+   "RMSE": 5.4,
+   "R2": 0.57,
+   "dp_MAE_entre_partes": 0.5
+  },
+  "controles": {
+   "MAE": 4.18,
+   "RMSE": 5.4,
+   "R2": 0.57,
+   "dp_MAE_entre_partes": 0.28
+  },
+  "wilcoxon_RF_vs_M": [
+   0.0,
+   0.0214,
+   14,
+   23
+  ],
+  "completo_safra_fora": {
+   "MAE": 6.24,
+   "RMSE": 7.68,
+   "R2": 0.128
+  },
+  "wilcoxon_safra_fora_vs_M": [
+   0.6729,
+   0.9406,
+   13,
+   23
+  ],
+  "wilcoxon_sem_ndvi_vs_completo": [
+   0.1436,
+   0.1262,
+   15,
+   23
+  ],
+  "wilcoxon_sem_clima_vs_completo": [
+   0.8668,
+   0.3765,
+   15,
+   23
+  ],
+  "wilcoxon_controles_vs_completo": [
+   0.6245,
+   0.601,
+   13,
+   23
+  ],
+  "holm_obs_safra": [
+   0.7572,
+   0.7572,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "baseline_Y_t2": {
+   "N": 220,
+   "Y_t2": {
+    "MAE": 5.73,
+    "RMSE": 7.52,
+    "R2": 0.189
+   },
+   "M": {
+    "MAE": 6.38,
+    "RMSE": 7.95,
+    "R2": 0.093
+   },
+   "RF": {
+    "MAE": 4.16,
+    "RMSE": 5.38,
+    "R2": 0.583
+   },
+   "wilcoxon_RF_vs_Y_t2": [
+    0.0001,
+    0.0127,
+    15,
+    22
+   ]
+  }
+ },
+ "spearman_max_abs_ndvi_clima": 0.36
+}

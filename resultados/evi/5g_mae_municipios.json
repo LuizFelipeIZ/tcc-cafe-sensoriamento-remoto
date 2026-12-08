@@ -1,0 +1,134 @@
+{
+ "C1": {
+  "Guaxupé": {
+   "MAE": 2.73,
+   "MAE_eventos": 2.33,
+   "MAE_persistencia": 5.9
+  },
+  "Muzambinho": {
+   "MAE": 4.11,
+   "MAE_eventos": 3.63,
+   "MAE_persistencia": 5.73
+  },
+  "Nova Resende": {
+   "MAE": 5.64,
+   "MAE_eventos": 4.39,
+   "MAE_persistencia": 7.27
+  },
+  "Cabo Verde": {
+   "MAE": 3.2,
+   "MAE_eventos": 2.05,
+   "MAE_persistencia": 6.35
+  }
+ },
+ "C2": {
+  "Guaxupé": {
+   "MAE": 2.87,
+   "MAE_eventos": 3.38,
+   "MAE_persistencia": 5.9
+  },
+  "Muzambinho": {
+   "MAE": 4.3,
+   "MAE_eventos": 3.07,
+   "MAE_persistencia": 5.73
+  },
+  "Nova Resende": {
+   "MAE": 5.88,
+   "MAE_eventos": 6.32,
+   "MAE_persistencia": 7.27
+  },
+  "Cabo Verde": {
+   "MAE": 3.5,
+   "MAE_eventos": 2.82,
+   "MAE_persistencia": 6.35
+  }
+ },
+ "C3": {
+  "Guaxupé": {
+   "MAE": 2.97,
+   "MAE_eventos": 2.59,
+   "MAE_persistencia": 5.9
+  },
+  "Muzambinho": {
+   "MAE": 4.14,
+   "MAE_eventos": 3.99,
+   "MAE_persistencia": 5.73
+  },
+  "Nova Resende": {
+   "MAE": 5.64,
+   "MAE_eventos": 3.76,
+   "MAE_persistencia": 7.27
+  },
+  "Cabo Verde": {
+   "MAE": 3.67,
+   "MAE_eventos": 2.81,
+   "MAE_persistencia": 6.35
+  }
+ },
+ "C4": {
+  "Guaxupé": {
+   "MAE": 2.86,
+   "MAE_eventos": 3.08,
+   "MAE_persistencia": 5.9
+  },
+  "Muzambinho": {
+   "MAE": 4.09,
+   "MAE_eventos": 4.01,
+   "MAE_persistencia": 5.73
+  },
+  "Nova Resende": {
+   "MAE": 5.65,
+   "MAE_eventos": 5.79,
+   "MAE_persistencia": 7.27
+  },
+  "Cabo Verde": {
+   "MAE": 3.19,
+   "MAE_eventos": 2.58,
+   "MAE_persistencia": 6.35
+  }
+ },
+ "C5": {
+  "Guaxupé": {
+   "MAE": 3.47,
+   "MAE_persistencia": 3.54,
+   "N": 4
+  },
+  "Muzambinho": {
+   "MAE": 3.6,
+   "MAE_persistencia": 2.86,
+   "N": 4
+  },
+  "Nova Resende": {
+   "MAE": 5.65,
+   "MAE_persistencia": 3.42,
+   "N": 4
+  },
+  "Cabo Verde": {
+   "MAE": 2.92,
+   "MAE_persistencia": 2.64,
+   "N": 4
+  }
+ },
+ "C6": {
+  "Guaxupé": {
+   "MAE": 6.58,
+   "MAE_persistencia": 5.65,
+   "N": 7
+  },
+  "Muzambinho": {
+   "MAE": 7.27,
+   "MAE_persistencia": 4.89,
+   "N": 7
+  },
+  "Nova Resende": {
+   "MAE": 5.75,
+   "MAE_persistencia": 6.89,
+   "N": 7
+  },
+  "Cabo Verde": {
+   "MAE": 4.62,
+   "MAE_persistencia": 7.33,
+   "N": 7
+  }
+ }
+}

@@ -1,0 +1,9 @@
+conjunto,modelo,MAE,p_obs [Holm],p_safra [Holm]
+serie_completa,completo,4.65,,
+serie_completa,sem_ndvi,4.71,0.1475 [0.885],0.2449 [1.0]
+serie_completa,sem_clima,4.72,0.2471 [1.0],0.7771 [1.0]
+serie_completa,controles,4.54,0.4426 [1.0],0.6215 [1.0]
+sem_1991_2002,completo,4.1,,
+sem_1991_2002,sem_ndvi,4.24,0.1436 [0.7572],0.1262 [0.7572]
+sem_1991_2002,sem_clima,4.16,0.8668 [1.0],0.3765 [1.0]
+sem_1991_2002,controles,4.18,0.6245 [1.0],0.601 [1.0]

@@ -1,0 +1,326 @@
+{
+ "serie_completa": {
+  "N": 350,
+  "persistencia": {
+   "MAE": 6.26,
+   "RMSE": 8.11,
+   "R2": 0.054
+  },
+  "C1_safra_fora": {
+   "MAE": 6.21,
+   "RMSE": 8.01,
+   "R2": 0.078
+  },
+  "C1_safra_fora_vs_persistencia": [
+   0.7936,
+   0.8907,
+   16,
+   35
+  ],
+  "C2_safra_fora": {
+   "MAE": 6.08,
+   "RMSE": 8.03,
+   "R2": 0.075
+  },
+  "C2_safra_fora_vs_persistencia": [
+   0.3416,
+   0.6799,
+   18,
+   35
+  ],
+  "C3_safra_fora": {
+   "MAE": 6.07,
+   "RMSE": 7.92,
+   "R2": 0.098
+  },
+  "C3_safra_fora_vs_persistencia": [
+   0.3411,
+   0.5876,
+   21,
+   35
+  ],
+  "C4_safra_fora": {
+   "MAE": 6.2,
+   "RMSE": 8.06,
+   "R2": 0.066
+  },
+  "C4_safra_fora_vs_persistencia": [
+   0.6734,
+   0.9163,
+   17,
+   35
+  ],
+  "C2_vs_C1_safra_fora": [
+   0.1925,
+   0.3945,
+   20,
+   35
+  ],
+  "C3_vs_C1_safra_fora": [
+   0.3563,
+   0.7158,
+   19,
+   35
+  ],
+  "C4_vs_C1_safra_fora": [
+   0.8835,
+   0.9163,
+   18,
+   35
+  ],
+  "holm_safra_fora_vs_C1": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "C1_kfold_MAE_conferencia": 4.54,
+  "C2_kfold_MAE_conferencia": 4.71,
+  "C3_kfold_MAE_conferencia": 4.72,
+  "C4_kfold_MAE_conferencia": 4.65,
+  "C2_menos_C1_kfold": {
+   "diferenca": 0.17,
+   "IC95": [
+    -0.07,
+    0.41
+   ]
+  },
+  "C2_menos_C1_safra_fora": {
+   "diferenca": -0.13,
+   "IC95": [
+    -0.77,
+    0.56
+   ]
+  },
+  "C3_menos_C1_kfold": {
+   "diferenca": 0.17,
+   "IC95": [
+    -0.12,
+    0.46
+   ]
+  },
+  "C3_menos_C1_safra_fora": {
+   "diferenca": -0.14,
+   "IC95": [
+    -0.62,
+    0.32
+   ]
+  },
+  "C4_menos_C1_kfold": {
+   "diferenca": 0.1,
+   "IC95": [
+    -0.17,
+    0.38
+   ]
+  },
+  "C4_menos_C1_safra_fora": {
+   "diferenca": -0.0,
+   "IC95": [
+    -0.65,
+    0.64
+   ]
+  },
+  "C1_kfold_sqrt": {
+   "MAE": 4.64,
+   "RMSE": 6.43,
+   "R2": 0.406
+  },
+  "C2_kfold_sqrt": {
+   "MAE": 4.65,
+   "RMSE": 6.34,
+   "R2": 0.422
+  },
+  "C3_kfold_sqrt": {
+   "MAE": 4.96,
+   "RMSE": 6.69,
+   "R2": 0.357
+  },
+  "C4_kfold_sqrt": {
+   "MAE": 4.69,
+   "RMSE": 6.39,
+   "R2": 0.413
+  },
+  "C2_vs_C1_kfold_sqrt": [
+   0.5105,
+   0.9549,
+   18,
+   35
+  ],
+  "C3_vs_C1_kfold_sqrt": [
+   0.0134,
+   0.2383,
+   19,
+   35
+  ],
+  "C4_vs_C1_kfold_sqrt": [
+   0.2149,
+   0.9163,
+   19,
+   35
+  ]
+ },
+ "sem_1991_2002": {
+  "N": 230,
+  "persistencia": {
+   "MAE": 6.2,
+   "RMSE": 7.79,
+   "R2": 0.104
+  },
+  "C1_safra_fora": {
+   "MAE": 6.13,
+   "RMSE": 7.76,
+   "R2": 0.111
+  },
+  "C1_safra_fora_vs_persistencia": [
+   0.7699,
+   0.8462,
+   10,
+   23
+  ],
+  "C2_safra_fora": {
+   "MAE": 5.93,
+   "RMSE": 7.38,
+   "R2": 0.195
+  },
+  "C2_safra_fora_vs_persistencia": [
+   0.5682,
+   0.5202,
+   14,
+   23
+  ],
+  "C3_safra_fora": {
+   "MAE": 6.36,
+   "RMSE": 7.98,
+   "R2": 0.058
+  },
+  "C3_safra_fora_vs_persistencia": [
+   0.3743,
+   0.754,
+   11,
+   23
+  ],
+  "C4_safra_fora": {
+   "MAE": 6.24,
+   "RMSE": 7.68,
+   "R2": 0.128
+  },
+  "C4_safra_fora_vs_persistencia": [
+   0.6729,
+   0.9406,
+   13,
+   23
+  ],
+  "C2_vs_C1_safra_fora": [
+   0.3688,
+   0.2345,
+   16,
+   23
+  ],
+  "C3_vs_C1_safra_fora": [
+   0.1568,
+   0.4452,
+   10,
+   23
+  ],
+  "C4_vs_C1_safra_fora": [
+   0.5299,
+   0.9168,
+   13,
+   23
+  ],
+  "holm_safra_fora_vs_C1": [
+   1.0,
+   1.0,
+   0.9408,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "C1_kfold_MAE_conferencia": 4.36,
+  "C2_kfold_MAE_conferencia": 4.44,
+  "C3_kfold_MAE_conferencia": 4.58,
+  "C4_kfold_MAE_conferencia": 4.39,
+  "C2_menos_C1_kfold": {
+   "diferenca": 0.08,
+   "IC95": [
+    -0.19,
+    0.37
+   ]
+  },
+  "C2_menos_C1_safra_fora": {
+   "diferenca": -0.21,
+   "IC95": [
+    -1.16,
+    0.75
+   ]
+  },
+  "C3_menos_C1_kfold": {
+   "diferenca": 0.22,
+   "IC95": [
+    -0.15,
+    0.61
+   ]
+  },
+  "C3_menos_C1_safra_fora": {
+   "diferenca": 0.23,
+   "IC95": [
+    -0.36,
+    0.83
+   ]
+  },
+  "C4_menos_C1_kfold": {
+   "diferenca": 0.03,
+   "IC95": [
+    -0.29,
+    0.39
+   ]
+  },
+  "C4_menos_C1_safra_fora": {
+   "diferenca": 0.1,
+   "IC95": [
+    -0.78,
+    0.98
+   ]
+  },
+  "C1_kfold_sqrt": {
+   "MAE": 4.18,
+   "RMSE": 5.38,
+   "R2": 0.573
+  },
+  "C2_kfold_sqrt": {
+   "MAE": 4.14,
+   "RMSE": 5.39,
+   "R2": 0.57
+  },
+  "C3_kfold_sqrt": {
+   "MAE": 4.25,
+   "RMSE": 5.49,
+   "R2": 0.554
+  },
+  "C4_kfold_sqrt": {
+   "MAE": 4.08,
+   "RMSE": 5.3,
+   "R2": 0.586
+  },
+  "C2_vs_C1_kfold_sqrt": [
+   0.6379,
+   0.5009,
+   14,
+   23
+  ],
+  "C3_vs_C1_kfold_sqrt": [
+   0.7294,
+   0.8697,
+   14,
+   23
+  ],
+  "C4_vs_C1_kfold_sqrt": [
+   0.237,
+   0.2861,
+   16,
+   23
+  ]
+ }
+}

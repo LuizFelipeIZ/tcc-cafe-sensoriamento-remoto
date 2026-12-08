@@ -128,7 +128,7 @@ for k, v in c_n["validacao_safra_fora"].items():
         linhas.append([k.replace("NDVI_", ""), v["R2"], w["R2"], v["RMA"]["razao_desvio_padrao"],
                        w["RMA"]["razao_desvio_padrao"]])
 md += ["## 5. Calibração entre sensores (etapa 2b)", "",
-       _md_tabela(pd.DataFrame(linhas, columns=["indicador | par", "R² NDVI", "R² EVI", "dp preservado NDVI",
+       _md_tabela(pd.DataFrame(linhas, columns=["indicador / par", "R² NDVI", "R² EVI", "dp preservado NDVI",
                                                 "dp preservado EVI"])),
        "", "R² entre os dois sensores nos anos de sobreposição; dp preservado: razão de desvios padrão "
        "na validação deixando uma safra de fora (1 = variabilidade preservada).", ""]

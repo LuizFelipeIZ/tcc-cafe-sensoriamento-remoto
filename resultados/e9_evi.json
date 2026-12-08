@@ -1,0 +1,564 @@
+{
+ "N": 350,
+ "series": {
+  "Vigor_Maximo": {
+   "r_pearson_EVI_NDVI": 0.895,
+   "CV_NDVI_%": 2.4,
+   "CV_EVI_%": 8.8,
+   "media_NDVI": 0.832,
+   "media_EVI": 0.619
+  },
+  "Estresse_Maximo": {
+   "r_pearson_EVI_NDVI": 0.889,
+   "CV_NDVI_%": 10.9,
+   "CV_EVI_%": 12.6,
+   "media_NDVI": 0.596,
+   "media_EVI": 0.367
+  },
+  "Florada": {
+   "r_pearson_EVI_NDVI": 0.906,
+   "CV_NDVI_%": 10.7,
+   "CV_EVI_%": 20.0,
+   "media_NDVI": 0.634,
+   "media_EVI": 0.418
+  },
+  "Amplitude": {
+   "r_pearson_EVI_NDVI": 0.515,
+   "CV_NDVI_%": 24.1,
+   "CV_EVI_%": 18.4,
+   "media_NDVI": 0.237,
+   "media_EVI": 0.251
+  },
+  "fracao_NDVI_vigor_acima_0.80_%": 93.4
+ },
+ "sinal_spearman": {
+  "NDVI_Vigor_Maximo": {
+   "Y_menos_M": {
+    "rho": 0.001,
+    "p": 0.9813
+   },
+   "residuo_C1_kfold": {
+    "rho": -0.008,
+    "p": 0.8879
+   }
+  },
+  "NDVI_Estresse_Maximo": {
+   "Y_menos_M": {
+    "rho": 0.162,
+    "p": 0.0024
+   },
+   "residuo_C1_kfold": {
+    "rho": 0.041,
+    "p": 0.4447
+   }
+  },
+  "NDVI_Florada": {
+   "Y_menos_M": {
+    "rho": 0.339,
+    "p": 0.0
+   },
+   "residuo_C1_kfold": {
+    "rho": 0.148,
+    "p": 0.0055
+   }
+  },
+  "NDVI_Amplitude": {
+   "Y_menos_M": {
+    "rho": -0.195,
+    "p": 0.0002
+   },
+   "residuo_C1_kfold": {
+    "rho": -0.07,
+    "p": 0.1914
+   }
+  },
+  "EVI_Vigor_Maximo": {
+   "Y_menos_M": {
+    "rho": 0.074,
+    "p": 0.1651
+   },
+   "residuo_C1_kfold": {
+    "rho": 0.001,
+    "p": 0.9847
+   }
+  },
+  "EVI_Estresse_Maximo": {
+   "Y_menos_M": {
+    "rho": 0.246,
+    "p": 0.0
+   },
+   "residuo_C1_kfold": {
+    "rho": 0.079,
+    "p": 0.1419
+   }
+  },
+  "EVI_Florada": {
+   "Y_menos_M": {
+    "rho": 0.289,
+    "p": 0.0
+   },
+   "residuo_C1_kfold": {
+    "rho": 0.113,
+    "p": 0.0344
+   }
+  },
+  "EVI_Amplitude": {
+   "Y_menos_M": {
+    "rho": -0.244,
+    "p": 0.0
+   },
+   "residuo_C1_kfold": {
+    "rho": -0.109,
+    "p": 0.0414
+   }
+  }
+ },
+ "serie_completa": {
+  "N": 350,
+  "persistencia": {
+   "MAE": 6.26,
+   "RMSE": 8.11,
+   "R2": 0.054
+  },
+  "C1_kfold": {
+   "MAE": 4.54,
+   "RMSE": 6.26,
+   "R2": 0.438,
+   "wilcoxon_vs_persistencia": [
+    0.0,
+    0.0032,
+    24,
+    35
+   ]
+  },
+  "C3_kfold": {
+   "MAE": 4.76,
+   "RMSE": 6.38,
+   "R2": 0.415,
+   "wilcoxon_vs_persistencia": [
+    0.0,
+    0.0287,
+    21,
+    35
+   ]
+  },
+  "C3E_kfold": {
+   "MAE": 4.72,
+   "RMSE": 6.46,
+   "R2": 0.4,
+   "wilcoxon_vs_persistencia": [
+    0.0,
+    0.0371,
+    24,
+    35
+   ]
+  },
+  "C4_kfold": {
+   "MAE": 4.69,
+   "RMSE": 6.38,
+   "R2": 0.415,
+   "wilcoxon_vs_persistencia": [
+    0.0,
+    0.0144,
+    23,
+    35
+   ]
+  },
+  "C4E_kfold": {
+   "MAE": 4.65,
+   "RMSE": 6.39,
+   "R2": 0.414,
+   "wilcoxon_vs_persistencia": [
+    0.0,
+    0.0137,
+    24,
+    35
+   ]
+  },
+  "C3E_vs_C1_kfold": [
+   0.1157,
+   0.2449,
+   14,
+   35
+  ],
+  "C4E_vs_C1_kfold": [
+   0.4426,
+   0.6215,
+   18,
+   35
+  ],
+  "holm_vs_C1_kfold": [
+   0.4628,
+   0.7347,
+   0.8852,
+   0.8852
+  ],
+  "C3E_vs_C3_kfold": [
+   0.7569,
+   0.3766,
+   21,
+   35
+  ],
+  "C4E_vs_C4_kfold": [
+   0.7544,
+   0.1633,
+   22,
+   35
+  ],
+  "C1_safra_fora": {
+   "MAE": 6.21,
+   "RMSE": 8.01,
+   "R2": 0.078,
+   "wilcoxon_vs_persistencia": [
+    0.7936,
+    0.8907,
+    16,
+    35
+   ]
+  },
+  "C3_safra_fora": {
+   "MAE": 5.85,
+   "RMSE": 7.62,
+   "R2": 0.166,
+   "wilcoxon_vs_persistencia": [
+    0.155,
+    0.4809,
+    18,
+    35
+   ]
+  },
+  "C3E_safra_fora": {
+   "MAE": 6.07,
+   "RMSE": 7.92,
+   "R2": 0.098,
+   "wilcoxon_vs_persistencia": [
+    0.3411,
+    0.5876,
+    21,
+    35
+   ]
+  },
+  "C4_safra_fora": {
+   "MAE": 6.05,
+   "RMSE": 7.86,
+   "R2": 0.113,
+   "wilcoxon_vs_persistencia": [
+    0.3059,
+    0.728,
+    17,
+    35
+   ]
+  },
+  "C4E_safra_fora": {
+   "MAE": 6.2,
+   "RMSE": 8.06,
+   "R2": 0.066,
+   "wilcoxon_vs_persistencia": [
+    0.6734,
+    0.9163,
+    17,
+    35
+   ]
+  },
+  "C3E_vs_C1_safra_fora": [
+   0.3563,
+   0.7158,
+   19,
+   35
+  ],
+  "C4E_vs_C1_safra_fora": [
+   0.8835,
+   0.9163,
+   18,
+   35
+  ],
+  "holm_vs_C1_safra_fora": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "C3E_vs_C3_safra_fora": [
+   0.0246,
+   0.1736,
+   15,
+   35
+  ],
+  "C4E_vs_C4_safra_fora": [
+   0.0121,
+   0.1684,
+   16,
+   35
+  ]
+ },
+ "sem_1991_2002": {
+  "N": 230,
+  "persistencia": {
+   "MAE": 6.2,
+   "RMSE": 7.79,
+   "R2": 0.104
+  },
+  "C1_kfold": {
+   "MAE": 4.18,
+   "RMSE": 5.4,
+   "R2": 0.57,
+   "wilcoxon_vs_persistencia": [
+    0.0,
+    0.0091,
+    15,
+    23
+   ]
+  },
+  "C3_kfold": {
+   "MAE": 4.34,
+   "RMSE": 5.55,
+   "R2": 0.545,
+   "wilcoxon_vs_persistencia": [
+    0.0,
+    0.0749,
+    13,
+    23
+   ]
+  },
+  "C3E_kfold": {
+   "MAE": 4.16,
+   "RMSE": 5.4,
+   "R2": 0.57,
+   "wilcoxon_vs_persistencia": [
+    0.0,
+    0.0277,
+    15,
+    23
+   ]
+  },
+  "C4_kfold": {
+   "MAE": 4.19,
+   "RMSE": 5.4,
+   "R2": 0.569,
+   "wilcoxon_vs_persistencia": [
+    0.0,
+    0.0301,
+    15,
+    23
+   ]
+  },
+  "C4E_kfold": {
+   "MAE": 4.1,
+   "RMSE": 5.31,
+   "R2": 0.583,
+   "wilcoxon_vs_persistencia": [
+    0.0,
+    0.0214,
+    14,
+    23
+   ]
+  },
+  "C3E_vs_C1_kfold": [
+   0.7101,
+   0.9168,
+   12,
+   23
+  ],
+  "C4E_vs_C1_kfold": [
+   0.6245,
+   0.601,
+   13,
+   23
+  ],
+  "holm_vs_C1_kfold": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "C3E_vs_C3_kfold": [
+   0.0935,
+   0.1424,
+   15,
+   23
+  ],
+  "C4E_vs_C4_kfold": [
+   0.6521,
+   0.6221,
+   12,
+   23
+  ],
+  "C1_safra_fora": {
+   "MAE": 6.13,
+   "RMSE": 7.76,
+   "R2": 0.111,
+   "wilcoxon_vs_persistencia": [
+    0.7699,
+    0.8462,
+    10,
+    23
+   ]
+  },
+  "C3_safra_fora": {
+   "MAE": 6.33,
+   "RMSE": 7.98,
+   "R2": 0.059,
+   "wilcoxon_vs_persistencia": [
+    0.3377,
+    0.6869,
+    10,
+    23
+   ]
+  },
+  "C3E_safra_fora": {
+   "MAE": 6.36,
+   "RMSE": 7.98,
+   "R2": 0.058,
+   "wilcoxon_vs_persistencia": [
+    0.3743,
+    0.754,
+    11,
+    23
+   ]
+  },
+  "C4_safra_fora": {
+   "MAE": 6.08,
+   "RMSE": 7.47,
+   "R2": 0.175,
+   "wilcoxon_vs_persistencia": [
+    0.9807,
+    0.709,
+    14,
+    23
+   ]
+  },
+  "C4E_safra_fora": {
+   "MAE": 6.24,
+   "RMSE": 7.68,
+   "R2": 0.128,
+   "wilcoxon_vs_persistencia": [
+    0.6729,
+    0.9406,
+    13,
+    23
+   ]
+  },
+  "C3E_vs_C1_safra_fora": [
+   0.1568,
+   0.4452,
+   10,
+   23
+  ],
+  "C4E_vs_C1_safra_fora": [
+   0.5299,
+   0.9168,
+   13,
+   23
+  ],
+  "holm_vs_C1_safra_fora": [
+   0.6272,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "C3E_vs_C3_safra_fora": [
+   0.7526,
+   0.8462,
+   10,
+   23
+  ],
+  "C4E_vs_C4_safra_fora": [
+   0.0942,
+   0.2861,
+   10,
+   23
+  ]
+ },
+ "safras_de_evento": [
+  {
+   "Ano": 1995,
+   "real": 13.1,
+   "persistencia": 20.3,
+   "C1_kfold": 16.9,
+   "C3_kfold": 15.6,
+   "C3E_kfold": 18.0,
+   "C4_kfold": 17.3,
+   "C4E_kfold": 18.4,
+   "C1_safra_fora": 21.0,
+   "C3_safra_fora": 20.3,
+   "C3E_safra_fora": 21.0,
+   "C4_safra_fora": 24.4,
+   "C4E_safra_fora": 26.0
+  },
+  {
+   "Ano": 1996,
+   "real": 19.9,
+   "persistencia": 18.1,
+   "C1_kfold": 18.9,
+   "C3_kfold": 19.6,
+   "C3E_kfold": 20.5,
+   "C4_kfold": 20.9,
+   "C4E_kfold": 20.8,
+   "C1_safra_fora": 16.5,
+   "C3_safra_fora": 18.5,
+   "C3E_safra_fora": 18.8,
+   "C4_safra_fora": 22.4,
+   "C4E_safra_fora": 22.7
+  },
+  {
+   "Ano": 2014,
+   "real": 26.9,
+   "persistencia": 25.6,
+   "C1_kfold": 28.4,
+   "C3_kfold": 28.9,
+   "C3E_kfold": 29.7,
+   "C4_kfold": 28.3,
+   "C4E_kfold": 28.7,
+   "C1_safra_fora": 28.2,
+   "C3_safra_fora": 31.2,
+   "C3E_safra_fora": 31.1,
+   "C4_safra_fora": 32.7,
+   "C4E_safra_fora": 32.1
+  },
+  {
+   "Ano": 2015,
+   "real": 26.6,
+   "persistencia": 27.5,
+   "C1_kfold": 28.0,
+   "C3_kfold": 28.0,
+   "C3E_kfold": 27.1,
+   "C4_kfold": 28.0,
+   "C4E_kfold": 27.7,
+   "C1_safra_fora": 28.7,
+   "C3_safra_fora": 28.6,
+   "C3E_safra_fora": 27.8,
+   "C4_safra_fora": 28.8,
+   "C4E_safra_fora": 28.1
+  },
+  {
+   "Ano": 2022,
+   "real": 20.5,
+   "persistencia": 27.3,
+   "C1_kfold": 21.5,
+   "C3_kfold": 21.6,
+   "C3E_kfold": 21.5,
+   "C4_kfold": 21.4,
+   "C4E_kfold": 20.9,
+   "C1_safra_fora": 24.0,
+   "C3_safra_fora": 23.8,
+   "C3E_safra_fora": 24.4,
+   "C4_safra_fora": 24.8,
+   "C4E_safra_fora": 25.6
+  },
+  {
+   "Ano": 2023,
+   "real": 24.6,
+   "persistencia": 24.6,
+   "C1_kfold": 23.4,
+   "C3_kfold": 24.6,
+   "C3E_kfold": 24.6,
+   "C4_kfold": 25.0,
+   "C4E_kfold": 25.3,
+   "C1_safra_fora": 19.0,
+   "C3_safra_fora": 24.7,
+   "C3E_safra_fora": 23.6,
+   "C4_safra_fora": 26.2,
+   "C4E_safra_fora": 25.5
+  }
+ ]
+}

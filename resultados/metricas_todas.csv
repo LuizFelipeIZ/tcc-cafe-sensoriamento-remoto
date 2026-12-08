@@ -1948,6 +1948,520 @@ e8_doze_municipios_cenario1.json,12_municipios.persistencia.MAE,6.36
 e8_doze_municipios_cenario1.json,12_municipios.persistencia.R2,0.006
 e8_doze_municipios_cenario1.json,12_municipios.persistencia.RMSE,8.19
 e8_doze_municipios_cenario1.json,12_municipios.repetidos,45
+e9_evi.json,N,350
+e9_evi.json,safras_de_evento[0].Ano,1995
+e9_evi.json,safras_de_evento[0].C1_kfold,16.9
+e9_evi.json,safras_de_evento[0].C1_safra_fora,21
+e9_evi.json,safras_de_evento[0].C3E_kfold,18
+e9_evi.json,safras_de_evento[0].C3E_safra_fora,21
+e9_evi.json,safras_de_evento[0].C3_kfold,15.6
+e9_evi.json,safras_de_evento[0].C3_safra_fora,20.3
+e9_evi.json,safras_de_evento[0].C4E_kfold,18.4
+e9_evi.json,safras_de_evento[0].C4E_safra_fora,26
+e9_evi.json,safras_de_evento[0].C4_kfold,17.3
+e9_evi.json,safras_de_evento[0].C4_safra_fora,24.4
+e9_evi.json,safras_de_evento[0].persistencia,20.3
+e9_evi.json,safras_de_evento[0].real,13.1
+e9_evi.json,safras_de_evento[1].Ano,1996
+e9_evi.json,safras_de_evento[1].C1_kfold,18.9
+e9_evi.json,safras_de_evento[1].C1_safra_fora,16.5
+e9_evi.json,safras_de_evento[1].C3E_kfold,20.5
+e9_evi.json,safras_de_evento[1].C3E_safra_fora,18.8
+e9_evi.json,safras_de_evento[1].C3_kfold,19.6
+e9_evi.json,safras_de_evento[1].C3_safra_fora,18.5
+e9_evi.json,safras_de_evento[1].C4E_kfold,20.8
+e9_evi.json,safras_de_evento[1].C4E_safra_fora,22.7
+e9_evi.json,safras_de_evento[1].C4_kfold,20.9
+e9_evi.json,safras_de_evento[1].C4_safra_fora,22.4
+e9_evi.json,safras_de_evento[1].persistencia,18.1
+e9_evi.json,safras_de_evento[1].real,19.9
+e9_evi.json,safras_de_evento[2].Ano,2014
+e9_evi.json,safras_de_evento[2].C1_kfold,28.4
+e9_evi.json,safras_de_evento[2].C1_safra_fora,28.2
+e9_evi.json,safras_de_evento[2].C3E_kfold,29.7
+e9_evi.json,safras_de_evento[2].C3E_safra_fora,31.1
+e9_evi.json,safras_de_evento[2].C3_kfold,28.9
+e9_evi.json,safras_de_evento[2].C3_safra_fora,31.2
+e9_evi.json,safras_de_evento[2].C4E_kfold,28.7
+e9_evi.json,safras_de_evento[2].C4E_safra_fora,32.1
+e9_evi.json,safras_de_evento[2].C4_kfold,28.3
+e9_evi.json,safras_de_evento[2].C4_safra_fora,32.7
+e9_evi.json,safras_de_evento[2].persistencia,25.6
+e9_evi.json,safras_de_evento[2].real,26.9
+e9_evi.json,safras_de_evento[3].Ano,2015
+e9_evi.json,safras_de_evento[3].C1_kfold,28
+e9_evi.json,safras_de_evento[3].C1_safra_fora,28.7
+e9_evi.json,safras_de_evento[3].C3E_kfold,27.1
+e9_evi.json,safras_de_evento[3].C3E_safra_fora,27.8
+e9_evi.json,safras_de_evento[3].C3_kfold,28
+e9_evi.json,safras_de_evento[3].C3_safra_fora,28.6
+e9_evi.json,safras_de_evento[3].C4E_kfold,27.7
+e9_evi.json,safras_de_evento[3].C4E_safra_fora,28.1
+e9_evi.json,safras_de_evento[3].C4_kfold,28
+e9_evi.json,safras_de_evento[3].C4_safra_fora,28.8
+e9_evi.json,safras_de_evento[3].persistencia,27.5
+e9_evi.json,safras_de_evento[3].real,26.6
+e9_evi.json,safras_de_evento[4].Ano,2022
+e9_evi.json,safras_de_evento[4].C1_kfold,21.5
+e9_evi.json,safras_de_evento[4].C1_safra_fora,24
+e9_evi.json,safras_de_evento[4].C3E_kfold,21.5
+e9_evi.json,safras_de_evento[4].C3E_safra_fora,24.4
+e9_evi.json,safras_de_evento[4].C3_kfold,21.6
+e9_evi.json,safras_de_evento[4].C3_safra_fora,23.8
+e9_evi.json,safras_de_evento[4].C4E_kfold,20.9
+e9_evi.json,safras_de_evento[4].C4E_safra_fora,25.6
+e9_evi.json,safras_de_evento[4].C4_kfold,21.4
+e9_evi.json,safras_de_evento[4].C4_safra_fora,24.8
+e9_evi.json,safras_de_evento[4].persistencia,27.3
+e9_evi.json,safras_de_evento[4].real,20.5
+e9_evi.json,safras_de_evento[5].Ano,2023
+e9_evi.json,safras_de_evento[5].C1_kfold,23.4
+e9_evi.json,safras_de_evento[5].C1_safra_fora,19
+e9_evi.json,safras_de_evento[5].C3E_kfold,24.6
+e9_evi.json,safras_de_evento[5].C3E_safra_fora,23.6
+e9_evi.json,safras_de_evento[5].C3_kfold,24.6
+e9_evi.json,safras_de_evento[5].C3_safra_fora,24.7
+e9_evi.json,safras_de_evento[5].C4E_kfold,25.3
+e9_evi.json,safras_de_evento[5].C4E_safra_fora,25.5
+e9_evi.json,safras_de_evento[5].C4_kfold,25
+e9_evi.json,safras_de_evento[5].C4_safra_fora,26.2
+e9_evi.json,safras_de_evento[5].persistencia,24.6
+e9_evi.json,safras_de_evento[5].real,24.6
+e9_evi.json,sem_1991_2002.C1_kfold.MAE,4.18
+e9_evi.json,sem_1991_2002.C1_kfold.R2,0.57
+e9_evi.json,sem_1991_2002.C1_kfold.RMSE,5.4
+e9_evi.json,sem_1991_2002.C1_kfold.wilcoxon_vs_persistencia[0],0
+e9_evi.json,sem_1991_2002.C1_kfold.wilcoxon_vs_persistencia[1],0.0091
+e9_evi.json,sem_1991_2002.C1_kfold.wilcoxon_vs_persistencia[2],15
+e9_evi.json,sem_1991_2002.C1_kfold.wilcoxon_vs_persistencia[3],23
+e9_evi.json,sem_1991_2002.C1_safra_fora.MAE,6.13
+e9_evi.json,sem_1991_2002.C1_safra_fora.R2,0.111
+e9_evi.json,sem_1991_2002.C1_safra_fora.RMSE,7.76
+e9_evi.json,sem_1991_2002.C1_safra_fora.wilcoxon_vs_persistencia[0],0.7699
+e9_evi.json,sem_1991_2002.C1_safra_fora.wilcoxon_vs_persistencia[1],0.8462
+e9_evi.json,sem_1991_2002.C1_safra_fora.wilcoxon_vs_persistencia[2],10
+e9_evi.json,sem_1991_2002.C1_safra_fora.wilcoxon_vs_persistencia[3],23
+e9_evi.json,sem_1991_2002.C3E_kfold.MAE,4.16
+e9_evi.json,sem_1991_2002.C3E_kfold.R2,0.57
+e9_evi.json,sem_1991_2002.C3E_kfold.RMSE,5.4
+e9_evi.json,sem_1991_2002.C3E_kfold.wilcoxon_vs_persistencia[0],0
+e9_evi.json,sem_1991_2002.C3E_kfold.wilcoxon_vs_persistencia[1],0.0277
+e9_evi.json,sem_1991_2002.C3E_kfold.wilcoxon_vs_persistencia[2],15
+e9_evi.json,sem_1991_2002.C3E_kfold.wilcoxon_vs_persistencia[3],23
+e9_evi.json,sem_1991_2002.C3E_safra_fora.MAE,6.36
+e9_evi.json,sem_1991_2002.C3E_safra_fora.R2,0.058
+e9_evi.json,sem_1991_2002.C3E_safra_fora.RMSE,7.98
+e9_evi.json,sem_1991_2002.C3E_safra_fora.wilcoxon_vs_persistencia[0],0.3743
+e9_evi.json,sem_1991_2002.C3E_safra_fora.wilcoxon_vs_persistencia[1],0.754
+e9_evi.json,sem_1991_2002.C3E_safra_fora.wilcoxon_vs_persistencia[2],11
+e9_evi.json,sem_1991_2002.C3E_safra_fora.wilcoxon_vs_persistencia[3],23
+e9_evi.json,sem_1991_2002.C3E_vs_C1_kfold[0],0.7101
+e9_evi.json,sem_1991_2002.C3E_vs_C1_kfold[1],0.9168
+e9_evi.json,sem_1991_2002.C3E_vs_C1_kfold[2],12
+e9_evi.json,sem_1991_2002.C3E_vs_C1_kfold[3],23
+e9_evi.json,sem_1991_2002.C3E_vs_C1_safra_fora[0],0.1568
+e9_evi.json,sem_1991_2002.C3E_vs_C1_safra_fora[1],0.4452
+e9_evi.json,sem_1991_2002.C3E_vs_C1_safra_fora[2],10
+e9_evi.json,sem_1991_2002.C3E_vs_C1_safra_fora[3],23
+e9_evi.json,sem_1991_2002.C3E_vs_C3_kfold[0],0.0935
+e9_evi.json,sem_1991_2002.C3E_vs_C3_kfold[1],0.1424
+e9_evi.json,sem_1991_2002.C3E_vs_C3_kfold[2],15
+e9_evi.json,sem_1991_2002.C3E_vs_C3_kfold[3],23
+e9_evi.json,sem_1991_2002.C3E_vs_C3_safra_fora[0],0.7526
+e9_evi.json,sem_1991_2002.C3E_vs_C3_safra_fora[1],0.8462
+e9_evi.json,sem_1991_2002.C3E_vs_C3_safra_fora[2],10
+e9_evi.json,sem_1991_2002.C3E_vs_C3_safra_fora[3],23
+e9_evi.json,sem_1991_2002.C3_kfold.MAE,4.34
+e9_evi.json,sem_1991_2002.C3_kfold.R2,0.545
+e9_evi.json,sem_1991_2002.C3_kfold.RMSE,5.55
+e9_evi.json,sem_1991_2002.C3_kfold.wilcoxon_vs_persistencia[0],0
+e9_evi.json,sem_1991_2002.C3_kfold.wilcoxon_vs_persistencia[1],0.0749
+e9_evi.json,sem_1991_2002.C3_kfold.wilcoxon_vs_persistencia[2],13
+e9_evi.json,sem_1991_2002.C3_kfold.wilcoxon_vs_persistencia[3],23
+e9_evi.json,sem_1991_2002.C3_safra_fora.MAE,6.33
+e9_evi.json,sem_1991_2002.C3_safra_fora.R2,0.059
+e9_evi.json,sem_1991_2002.C3_safra_fora.RMSE,7.98
+e9_evi.json,sem_1991_2002.C3_safra_fora.wilcoxon_vs_persistencia[0],0.3377
+e9_evi.json,sem_1991_2002.C3_safra_fora.wilcoxon_vs_persistencia[1],0.6869
+e9_evi.json,sem_1991_2002.C3_safra_fora.wilcoxon_vs_persistencia[2],10
+e9_evi.json,sem_1991_2002.C3_safra_fora.wilcoxon_vs_persistencia[3],23
+e9_evi.json,sem_1991_2002.C4E_kfold.MAE,4.1
+e9_evi.json,sem_1991_2002.C4E_kfold.R2,0.583
+e9_evi.json,sem_1991_2002.C4E_kfold.RMSE,5.31
+e9_evi.json,sem_1991_2002.C4E_kfold.wilcoxon_vs_persistencia[0],0
+e9_evi.json,sem_1991_2002.C4E_kfold.wilcoxon_vs_persistencia[1],0.0214
+e9_evi.json,sem_1991_2002.C4E_kfold.wilcoxon_vs_persistencia[2],14
+e9_evi.json,sem_1991_2002.C4E_kfold.wilcoxon_vs_persistencia[3],23
+e9_evi.json,sem_1991_2002.C4E_safra_fora.MAE,6.24
+e9_evi.json,sem_1991_2002.C4E_safra_fora.R2,0.128
+e9_evi.json,sem_1991_2002.C4E_safra_fora.RMSE,7.68
+e9_evi.json,sem_1991_2002.C4E_safra_fora.wilcoxon_vs_persistencia[0],0.6729
+e9_evi.json,sem_1991_2002.C4E_safra_fora.wilcoxon_vs_persistencia[1],0.9406
+e9_evi.json,sem_1991_2002.C4E_safra_fora.wilcoxon_vs_persistencia[2],13
+e9_evi.json,sem_1991_2002.C4E_safra_fora.wilcoxon_vs_persistencia[3],23
+e9_evi.json,sem_1991_2002.C4E_vs_C1_kfold[0],0.6245
+e9_evi.json,sem_1991_2002.C4E_vs_C1_kfold[1],0.601
+e9_evi.json,sem_1991_2002.C4E_vs_C1_kfold[2],13
+e9_evi.json,sem_1991_2002.C4E_vs_C1_kfold[3],23
+e9_evi.json,sem_1991_2002.C4E_vs_C1_safra_fora[0],0.5299
+e9_evi.json,sem_1991_2002.C4E_vs_C1_safra_fora[1],0.9168
+e9_evi.json,sem_1991_2002.C4E_vs_C1_safra_fora[2],13
+e9_evi.json,sem_1991_2002.C4E_vs_C1_safra_fora[3],23
+e9_evi.json,sem_1991_2002.C4E_vs_C4_kfold[0],0.6521
+e9_evi.json,sem_1991_2002.C4E_vs_C4_kfold[1],0.6221
+e9_evi.json,sem_1991_2002.C4E_vs_C4_kfold[2],12
+e9_evi.json,sem_1991_2002.C4E_vs_C4_kfold[3],23
+e9_evi.json,sem_1991_2002.C4E_vs_C4_safra_fora[0],0.0942
+e9_evi.json,sem_1991_2002.C4E_vs_C4_safra_fora[1],0.2861
+e9_evi.json,sem_1991_2002.C4E_vs_C4_safra_fora[2],10
+e9_evi.json,sem_1991_2002.C4E_vs_C4_safra_fora[3],23
+e9_evi.json,sem_1991_2002.C4_kfold.MAE,4.19
+e9_evi.json,sem_1991_2002.C4_kfold.R2,0.569
+e9_evi.json,sem_1991_2002.C4_kfold.RMSE,5.4
+e9_evi.json,sem_1991_2002.C4_kfold.wilcoxon_vs_persistencia[0],0
+e9_evi.json,sem_1991_2002.C4_kfold.wilcoxon_vs_persistencia[1],0.0301
+e9_evi.json,sem_1991_2002.C4_kfold.wilcoxon_vs_persistencia[2],15
+e9_evi.json,sem_1991_2002.C4_kfold.wilcoxon_vs_persistencia[3],23
+e9_evi.json,sem_1991_2002.C4_safra_fora.MAE,6.08
+e9_evi.json,sem_1991_2002.C4_safra_fora.R2,0.175
+e9_evi.json,sem_1991_2002.C4_safra_fora.RMSE,7.47
+e9_evi.json,sem_1991_2002.C4_safra_fora.wilcoxon_vs_persistencia[0],0.9807
+e9_evi.json,sem_1991_2002.C4_safra_fora.wilcoxon_vs_persistencia[1],0.709
+e9_evi.json,sem_1991_2002.C4_safra_fora.wilcoxon_vs_persistencia[2],14
+e9_evi.json,sem_1991_2002.C4_safra_fora.wilcoxon_vs_persistencia[3],23
+e9_evi.json,sem_1991_2002.N,230
+e9_evi.json,sem_1991_2002.holm_vs_C1_kfold[0],1
+e9_evi.json,sem_1991_2002.holm_vs_C1_kfold[1],1
+e9_evi.json,sem_1991_2002.holm_vs_C1_kfold[2],1
+e9_evi.json,sem_1991_2002.holm_vs_C1_kfold[3],1
+e9_evi.json,sem_1991_2002.holm_vs_C1_safra_fora[0],0.6272
+e9_evi.json,sem_1991_2002.holm_vs_C1_safra_fora[1],1
+e9_evi.json,sem_1991_2002.holm_vs_C1_safra_fora[2],1
+e9_evi.json,sem_1991_2002.holm_vs_C1_safra_fora[3],1
+e9_evi.json,sem_1991_2002.persistencia.MAE,6.2
+e9_evi.json,sem_1991_2002.persistencia.R2,0.104
+e9_evi.json,sem_1991_2002.persistencia.RMSE,7.79
+e9_evi.json,serie_completa.C1_kfold.MAE,4.54
+e9_evi.json,serie_completa.C1_kfold.R2,0.438
+e9_evi.json,serie_completa.C1_kfold.RMSE,6.26
+e9_evi.json,serie_completa.C1_kfold.wilcoxon_vs_persistencia[0],0
+e9_evi.json,serie_completa.C1_kfold.wilcoxon_vs_persistencia[1],0.0032
+e9_evi.json,serie_completa.C1_kfold.wilcoxon_vs_persistencia[2],24
+e9_evi.json,serie_completa.C1_kfold.wilcoxon_vs_persistencia[3],35
+e9_evi.json,serie_completa.C1_safra_fora.MAE,6.21
+e9_evi.json,serie_completa.C1_safra_fora.R2,0.078
+e9_evi.json,serie_completa.C1_safra_fora.RMSE,8.01
+e9_evi.json,serie_completa.C1_safra_fora.wilcoxon_vs_persistencia[0],0.7936
+e9_evi.json,serie_completa.C1_safra_fora.wilcoxon_vs_persistencia[1],0.8907
+e9_evi.json,serie_completa.C1_safra_fora.wilcoxon_vs_persistencia[2],16
+e9_evi.json,serie_completa.C1_safra_fora.wilcoxon_vs_persistencia[3],35
+e9_evi.json,serie_completa.C3E_kfold.MAE,4.72
+e9_evi.json,serie_completa.C3E_kfold.R2,0.4
+e9_evi.json,serie_completa.C3E_kfold.RMSE,6.46
+e9_evi.json,serie_completa.C3E_kfold.wilcoxon_vs_persistencia[0],0
+e9_evi.json,serie_completa.C3E_kfold.wilcoxon_vs_persistencia[1],0.0371
+e9_evi.json,serie_completa.C3E_kfold.wilcoxon_vs_persistencia[2],24
+e9_evi.json,serie_completa.C3E_kfold.wilcoxon_vs_persistencia[3],35
+e9_evi.json,serie_completa.C3E_safra_fora.MAE,6.07
+e9_evi.json,serie_completa.C3E_safra_fora.R2,0.098
+e9_evi.json,serie_completa.C3E_safra_fora.RMSE,7.92
+e9_evi.json,serie_completa.C3E_safra_fora.wilcoxon_vs_persistencia[0],0.3411
+e9_evi.json,serie_completa.C3E_safra_fora.wilcoxon_vs_persistencia[1],0.5876
+e9_evi.json,serie_completa.C3E_safra_fora.wilcoxon_vs_persistencia[2],21
+e9_evi.json,serie_completa.C3E_safra_fora.wilcoxon_vs_persistencia[3],35
+e9_evi.json,serie_completa.C3E_vs_C1_kfold[0],0.1157
+e9_evi.json,serie_completa.C3E_vs_C1_kfold[1],0.2449
+e9_evi.json,serie_completa.C3E_vs_C1_kfold[2],14
+e9_evi.json,serie_completa.C3E_vs_C1_kfold[3],35
+e9_evi.json,serie_completa.C3E_vs_C1_safra_fora[0],0.3563
+e9_evi.json,serie_completa.C3E_vs_C1_safra_fora[1],0.7158
+e9_evi.json,serie_completa.C3E_vs_C1_safra_fora[2],19
+e9_evi.json,serie_completa.C3E_vs_C1_safra_fora[3],35
+e9_evi.json,serie_completa.C3E_vs_C3_kfold[0],0.7569
+e9_evi.json,serie_completa.C3E_vs_C3_kfold[1],0.3766
+e9_evi.json,serie_completa.C3E_vs_C3_kfold[2],21
+e9_evi.json,serie_completa.C3E_vs_C3_kfold[3],35
+e9_evi.json,serie_completa.C3E_vs_C3_safra_fora[0],0.0246
+e9_evi.json,serie_completa.C3E_vs_C3_safra_fora[1],0.1736
+e9_evi.json,serie_completa.C3E_vs_C3_safra_fora[2],15
+e9_evi.json,serie_completa.C3E_vs_C3_safra_fora[3],35
+e9_evi.json,serie_completa.C3_kfold.MAE,4.76
+e9_evi.json,serie_completa.C3_kfold.R2,0.415
+e9_evi.json,serie_completa.C3_kfold.RMSE,6.38
+e9_evi.json,serie_completa.C3_kfold.wilcoxon_vs_persistencia[0],0
+e9_evi.json,serie_completa.C3_kfold.wilcoxon_vs_persistencia[1],0.0287
+e9_evi.json,serie_completa.C3_kfold.wilcoxon_vs_persistencia[2],21
+e9_evi.json,serie_completa.C3_kfold.wilcoxon_vs_persistencia[3],35
+e9_evi.json,serie_completa.C3_safra_fora.MAE,5.85
+e9_evi.json,serie_completa.C3_safra_fora.R2,0.166
+e9_evi.json,serie_completa.C3_safra_fora.RMSE,7.62
+e9_evi.json,serie_completa.C3_safra_fora.wilcoxon_vs_persistencia[0],0.155
+e9_evi.json,serie_completa.C3_safra_fora.wilcoxon_vs_persistencia[1],0.4809
+e9_evi.json,serie_completa.C3_safra_fora.wilcoxon_vs_persistencia[2],18
+e9_evi.json,serie_completa.C3_safra_fora.wilcoxon_vs_persistencia[3],35
+e9_evi.json,serie_completa.C4E_kfold.MAE,4.65
+e9_evi.json,serie_completa.C4E_kfold.R2,0.414
+e9_evi.json,serie_completa.C4E_kfold.RMSE,6.39
+e9_evi.json,serie_completa.C4E_kfold.wilcoxon_vs_persistencia[0],0
+e9_evi.json,serie_completa.C4E_kfold.wilcoxon_vs_persistencia[1],0.0137
+e9_evi.json,serie_completa.C4E_kfold.wilcoxon_vs_persistencia[2],24
+e9_evi.json,serie_completa.C4E_kfold.wilcoxon_vs_persistencia[3],35
+e9_evi.json,serie_completa.C4E_safra_fora.MAE,6.2
+e9_evi.json,serie_completa.C4E_safra_fora.R2,0.066
+e9_evi.json,serie_completa.C4E_safra_fora.RMSE,8.06
+e9_evi.json,serie_completa.C4E_safra_fora.wilcoxon_vs_persistencia[0],0.6734
+e9_evi.json,serie_completa.C4E_safra_fora.wilcoxon_vs_persistencia[1],0.9163
+e9_evi.json,serie_completa.C4E_safra_fora.wilcoxon_vs_persistencia[2],17
+e9_evi.json,serie_completa.C4E_safra_fora.wilcoxon_vs_persistencia[3],35
+e9_evi.json,serie_completa.C4E_vs_C1_kfold[0],0.4426
+e9_evi.json,serie_completa.C4E_vs_C1_kfold[1],0.6215
+e9_evi.json,serie_completa.C4E_vs_C1_kfold[2],18
+e9_evi.json,serie_completa.C4E_vs_C1_kfold[3],35
+e9_evi.json,serie_completa.C4E_vs_C1_safra_fora[0],0.8835
+e9_evi.json,serie_completa.C4E_vs_C1_safra_fora[1],0.9163
+e9_evi.json,serie_completa.C4E_vs_C1_safra_fora[2],18
+e9_evi.json,serie_completa.C4E_vs_C1_safra_fora[3],35
+e9_evi.json,serie_completa.C4E_vs_C4_kfold[0],0.7544
+e9_evi.json,serie_completa.C4E_vs_C4_kfold[1],0.1633
+e9_evi.json,serie_completa.C4E_vs_C4_kfold[2],22
+e9_evi.json,serie_completa.C4E_vs_C4_kfold[3],35
+e9_evi.json,serie_completa.C4E_vs_C4_safra_fora[0],0.0121
+e9_evi.json,serie_completa.C4E_vs_C4_safra_fora[1],0.1684
+e9_evi.json,serie_completa.C4E_vs_C4_safra_fora[2],16
+e9_evi.json,serie_completa.C4E_vs_C4_safra_fora[3],35
+e9_evi.json,serie_completa.C4_kfold.MAE,4.69
+e9_evi.json,serie_completa.C4_kfold.R2,0.415
+e9_evi.json,serie_completa.C4_kfold.RMSE,6.38
+e9_evi.json,serie_completa.C4_kfold.wilcoxon_vs_persistencia[0],0
+e9_evi.json,serie_completa.C4_kfold.wilcoxon_vs_persistencia[1],0.0144
+e9_evi.json,serie_completa.C4_kfold.wilcoxon_vs_persistencia[2],23
+e9_evi.json,serie_completa.C4_kfold.wilcoxon_vs_persistencia[3],35
+e9_evi.json,serie_completa.C4_safra_fora.MAE,6.05
+e9_evi.json,serie_completa.C4_safra_fora.R2,0.113
+e9_evi.json,serie_completa.C4_safra_fora.RMSE,7.86
+e9_evi.json,serie_completa.C4_safra_fora.wilcoxon_vs_persistencia[0],0.3059
+e9_evi.json,serie_completa.C4_safra_fora.wilcoxon_vs_persistencia[1],0.728
+e9_evi.json,serie_completa.C4_safra_fora.wilcoxon_vs_persistencia[2],17
+e9_evi.json,serie_completa.C4_safra_fora.wilcoxon_vs_persistencia[3],35
+e9_evi.json,serie_completa.N,350
+e9_evi.json,serie_completa.holm_vs_C1_kfold[0],0.4628
+e9_evi.json,serie_completa.holm_vs_C1_kfold[1],0.7347
+e9_evi.json,serie_completa.holm_vs_C1_kfold[2],0.8852
+e9_evi.json,serie_completa.holm_vs_C1_kfold[3],0.8852
+e9_evi.json,serie_completa.holm_vs_C1_safra_fora[0],1
+e9_evi.json,serie_completa.holm_vs_C1_safra_fora[1],1
+e9_evi.json,serie_completa.holm_vs_C1_safra_fora[2],1
+e9_evi.json,serie_completa.holm_vs_C1_safra_fora[3],1
+e9_evi.json,serie_completa.persistencia.MAE,6.26
+e9_evi.json,serie_completa.persistencia.R2,0.054
+e9_evi.json,serie_completa.persistencia.RMSE,8.11
+e9_evi.json,series.Amplitude.CV_EVI_%,18.4
+e9_evi.json,series.Amplitude.CV_NDVI_%,24.1
+e9_evi.json,series.Amplitude.media_EVI,0.251
+e9_evi.json,series.Amplitude.media_NDVI,0.237
+e9_evi.json,series.Amplitude.r_pearson_EVI_NDVI,0.515
+e9_evi.json,series.Estresse_Maximo.CV_EVI_%,12.6
+e9_evi.json,series.Estresse_Maximo.CV_NDVI_%,10.9
+e9_evi.json,series.Estresse_Maximo.media_EVI,0.367
+e9_evi.json,series.Estresse_Maximo.media_NDVI,0.596
+e9_evi.json,series.Estresse_Maximo.r_pearson_EVI_NDVI,0.889
+e9_evi.json,series.Florada.CV_EVI_%,20
+e9_evi.json,series.Florada.CV_NDVI_%,10.7
+e9_evi.json,series.Florada.media_EVI,0.418
+e9_evi.json,series.Florada.media_NDVI,0.634
+e9_evi.json,series.Florada.r_pearson_EVI_NDVI,0.906
+e9_evi.json,series.Vigor_Maximo.CV_EVI_%,8.8
+e9_evi.json,series.Vigor_Maximo.CV_NDVI_%,2.4
+e9_evi.json,series.Vigor_Maximo.media_EVI,0.619
+e9_evi.json,series.Vigor_Maximo.media_NDVI,0.832
+e9_evi.json,series.Vigor_Maximo.r_pearson_EVI_NDVI,0.895
+e9_evi.json,series.fracao_NDVI_vigor_acima_0.80_%,93.4
+e9_evi.json,sinal_spearman.EVI_Amplitude.Y_menos_M.p,0
+e9_evi.json,sinal_spearman.EVI_Amplitude.Y_menos_M.rho,-0.244
+e9_evi.json,sinal_spearman.EVI_Amplitude.residuo_C1_kfold.p,0.0414
+e9_evi.json,sinal_spearman.EVI_Amplitude.residuo_C1_kfold.rho,-0.109
+e9_evi.json,sinal_spearman.EVI_Estresse_Maximo.Y_menos_M.p,0
+e9_evi.json,sinal_spearman.EVI_Estresse_Maximo.Y_menos_M.rho,0.246
+e9_evi.json,sinal_spearman.EVI_Estresse_Maximo.residuo_C1_kfold.p,0.1419
+e9_evi.json,sinal_spearman.EVI_Estresse_Maximo.residuo_C1_kfold.rho,0.079
+e9_evi.json,sinal_spearman.EVI_Florada.Y_menos_M.p,0
+e9_evi.json,sinal_spearman.EVI_Florada.Y_menos_M.rho,0.289
+e9_evi.json,sinal_spearman.EVI_Florada.residuo_C1_kfold.p,0.0344
+e9_evi.json,sinal_spearman.EVI_Florada.residuo_C1_kfold.rho,0.113
+e9_evi.json,sinal_spearman.EVI_Vigor_Maximo.Y_menos_M.p,0.1651
+e9_evi.json,sinal_spearman.EVI_Vigor_Maximo.Y_menos_M.rho,0.074
+e9_evi.json,sinal_spearman.EVI_Vigor_Maximo.residuo_C1_kfold.p,0.9847
+e9_evi.json,sinal_spearman.EVI_Vigor_Maximo.residuo_C1_kfold.rho,0.001
+e9_evi.json,sinal_spearman.NDVI_Amplitude.Y_menos_M.p,0.0002
+e9_evi.json,sinal_spearman.NDVI_Amplitude.Y_menos_M.rho,-0.195
+e9_evi.json,sinal_spearman.NDVI_Amplitude.residuo_C1_kfold.p,0.1914
+e9_evi.json,sinal_spearman.NDVI_Amplitude.residuo_C1_kfold.rho,-0.07
+e9_evi.json,sinal_spearman.NDVI_Estresse_Maximo.Y_menos_M.p,0.0024
+e9_evi.json,sinal_spearman.NDVI_Estresse_Maximo.Y_menos_M.rho,0.162
+e9_evi.json,sinal_spearman.NDVI_Estresse_Maximo.residuo_C1_kfold.p,0.4447
+e9_evi.json,sinal_spearman.NDVI_Estresse_Maximo.residuo_C1_kfold.rho,0.041
+e9_evi.json,sinal_spearman.NDVI_Florada.Y_menos_M.p,0
+e9_evi.json,sinal_spearman.NDVI_Florada.Y_menos_M.rho,0.339
+e9_evi.json,sinal_spearman.NDVI_Florada.residuo_C1_kfold.p,0.0055
+e9_evi.json,sinal_spearman.NDVI_Florada.residuo_C1_kfold.rho,0.148
+e9_evi.json,sinal_spearman.NDVI_Vigor_Maximo.Y_menos_M.p,0.9813
+e9_evi.json,sinal_spearman.NDVI_Vigor_Maximo.Y_menos_M.rho,0.001
+e9_evi.json,sinal_spearman.NDVI_Vigor_Maximo.residuo_C1_kfold.p,0.8879
+e9_evi.json,sinal_spearman.NDVI_Vigor_Maximo.residuo_C1_kfold.rho,-0.008
+e9_evi_cenarios.csv,sem_1991_2002 | - | Persistência M(t) :: MAE,6.2
+e9_evi_cenarios.csv,sem_1991_2002 | - | Persistência M(t) :: R2,0.104
+e9_evi_cenarios.csv,sem_1991_2002 | - | Persistência M(t) :: RMSE,7.79
+e9_evi_cenarios.csv,sem_1991_2002 | - | Persistência M(t) :: p_obs_vs_M,
+e9_evi_cenarios.csv,sem_1991_2002 | - | Persistência M(t) :: p_safra_vs_C1,
+e9_evi_cenarios.csv,sem_1991_2002 | - | Persistência M(t) :: p_safra_vs_M,
+e9_evi_cenarios.csv,sem_1991_2002 | - | Persistência M(t) :: p_safra_vs_NDVI,
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 1 Base :: MAE,4.18
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 1 Base :: R2,0.57
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 1 Base :: RMSE,5.4
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 1 Base :: p_obs_vs_M,0
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 1 Base :: p_safra_vs_C1,
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 1 Base :: p_safra_vs_M,0.0091
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 1 Base :: p_safra_vs_NDVI,
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 3 Base + NDVI :: MAE,4.34
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 3 Base + NDVI :: R2,0.545
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 3 Base + NDVI :: RMSE,5.55
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 3 Base + NDVI :: p_obs_vs_M,0
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 3 Base + NDVI :: p_safra_vs_C1,
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 3 Base + NDVI :: p_safra_vs_M,0.0749
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 3 Base + NDVI :: p_safra_vs_NDVI,
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 3E Base + EVI :: MAE,4.16
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 3E Base + EVI :: R2,0.57
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 3E Base + EVI :: RMSE,5.4
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 3E Base + EVI :: p_obs_vs_M,0
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 3E Base + EVI :: p_safra_vs_C1,0.9168
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 3E Base + EVI :: p_safra_vs_M,0.0277
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 3E Base + EVI :: p_safra_vs_NDVI,0.1424
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 4 Completo (NDVI) :: MAE,4.19
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 4 Completo (NDVI) :: R2,0.569
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 4 Completo (NDVI) :: RMSE,5.4
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 4 Completo (NDVI) :: p_obs_vs_M,0
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 4 Completo (NDVI) :: p_safra_vs_C1,
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 4 Completo (NDVI) :: p_safra_vs_M,0.0301
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 4 Completo (NDVI) :: p_safra_vs_NDVI,
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 4E Completo (EVI) :: MAE,4.1
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 4E Completo (EVI) :: R2,0.583
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 4E Completo (EVI) :: RMSE,5.31
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 4E Completo (EVI) :: p_obs_vs_M,0
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 4E Completo (EVI) :: p_safra_vs_C1,0.601
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 4E Completo (EVI) :: p_safra_vs_M,0.0214
+e9_evi_cenarios.csv,sem_1991_2002 | kfold | 4E Completo (EVI) :: p_safra_vs_NDVI,0.6221
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 1 Base :: MAE,6.13
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 1 Base :: R2,0.111
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 1 Base :: RMSE,7.76
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 1 Base :: p_obs_vs_M,0.7699
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 1 Base :: p_safra_vs_C1,
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 1 Base :: p_safra_vs_M,0.8462
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 1 Base :: p_safra_vs_NDVI,
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 3 Base + NDVI :: MAE,6.33
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 3 Base + NDVI :: R2,0.059
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 3 Base + NDVI :: RMSE,7.98
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 3 Base + NDVI :: p_obs_vs_M,0.3377
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 3 Base + NDVI :: p_safra_vs_C1,
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 3 Base + NDVI :: p_safra_vs_M,0.6869
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 3 Base + NDVI :: p_safra_vs_NDVI,
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 3E Base + EVI :: MAE,6.36
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 3E Base + EVI :: R2,0.058
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 3E Base + EVI :: RMSE,7.98
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 3E Base + EVI :: p_obs_vs_M,0.3743
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 3E Base + EVI :: p_safra_vs_C1,0.4452
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 3E Base + EVI :: p_safra_vs_M,0.754
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 3E Base + EVI :: p_safra_vs_NDVI,0.8462
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 4 Completo (NDVI) :: MAE,6.08
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 4 Completo (NDVI) :: R2,0.175
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 4 Completo (NDVI) :: RMSE,7.47
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 4 Completo (NDVI) :: p_obs_vs_M,0.9807
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 4 Completo (NDVI) :: p_safra_vs_C1,
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 4 Completo (NDVI) :: p_safra_vs_M,0.709
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 4 Completo (NDVI) :: p_safra_vs_NDVI,
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 4E Completo (EVI) :: MAE,6.24
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 4E Completo (EVI) :: R2,0.128
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 4E Completo (EVI) :: RMSE,7.68
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 4E Completo (EVI) :: p_obs_vs_M,0.6729
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 4E Completo (EVI) :: p_safra_vs_C1,0.9168
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 4E Completo (EVI) :: p_safra_vs_M,0.9406
+e9_evi_cenarios.csv,sem_1991_2002 | safra_fora | 4E Completo (EVI) :: p_safra_vs_NDVI,0.2861
+e9_evi_cenarios.csv,serie_completa | - | Persistência M(t) :: MAE,6.26
+e9_evi_cenarios.csv,serie_completa | - | Persistência M(t) :: R2,0.054
+e9_evi_cenarios.csv,serie_completa | - | Persistência M(t) :: RMSE,8.11
+e9_evi_cenarios.csv,serie_completa | - | Persistência M(t) :: p_obs_vs_M,
+e9_evi_cenarios.csv,serie_completa | - | Persistência M(t) :: p_safra_vs_C1,
+e9_evi_cenarios.csv,serie_completa | - | Persistência M(t) :: p_safra_vs_M,
+e9_evi_cenarios.csv,serie_completa | - | Persistência M(t) :: p_safra_vs_NDVI,
+e9_evi_cenarios.csv,serie_completa | kfold | 1 Base :: MAE,4.54
+e9_evi_cenarios.csv,serie_completa | kfold | 1 Base :: R2,0.438
+e9_evi_cenarios.csv,serie_completa | kfold | 1 Base :: RMSE,6.26
+e9_evi_cenarios.csv,serie_completa | kfold | 1 Base :: p_obs_vs_M,0
+e9_evi_cenarios.csv,serie_completa | kfold | 1 Base :: p_safra_vs_C1,
+e9_evi_cenarios.csv,serie_completa | kfold | 1 Base :: p_safra_vs_M,0.0032
+e9_evi_cenarios.csv,serie_completa | kfold | 1 Base :: p_safra_vs_NDVI,
+e9_evi_cenarios.csv,serie_completa | kfold | 3 Base + NDVI :: MAE,4.76
+e9_evi_cenarios.csv,serie_completa | kfold | 3 Base + NDVI :: R2,0.415
+e9_evi_cenarios.csv,serie_completa | kfold | 3 Base + NDVI :: RMSE,6.38
+e9_evi_cenarios.csv,serie_completa | kfold | 3 Base + NDVI :: p_obs_vs_M,0
+e9_evi_cenarios.csv,serie_completa | kfold | 3 Base + NDVI :: p_safra_vs_C1,
+e9_evi_cenarios.csv,serie_completa | kfold | 3 Base + NDVI :: p_safra_vs_M,0.0287
+e9_evi_cenarios.csv,serie_completa | kfold | 3 Base + NDVI :: p_safra_vs_NDVI,
+e9_evi_cenarios.csv,serie_completa | kfold | 3E Base + EVI :: MAE,4.72
+e9_evi_cenarios.csv,serie_completa | kfold | 3E Base + EVI :: R2,0.4
+e9_evi_cenarios.csv,serie_completa | kfold | 3E Base + EVI :: RMSE,6.46
+e9_evi_cenarios.csv,serie_completa | kfold | 3E Base + EVI :: p_obs_vs_M,0
+e9_evi_cenarios.csv,serie_completa | kfold | 3E Base + EVI :: p_safra_vs_C1,0.2449
+e9_evi_cenarios.csv,serie_completa | kfold | 3E Base + EVI :: p_safra_vs_M,0.0371
+e9_evi_cenarios.csv,serie_completa | kfold | 3E Base + EVI :: p_safra_vs_NDVI,0.3766
+e9_evi_cenarios.csv,serie_completa | kfold | 4 Completo (NDVI) :: MAE,4.69
+e9_evi_cenarios.csv,serie_completa | kfold | 4 Completo (NDVI) :: R2,0.415
+e9_evi_cenarios.csv,serie_completa | kfold | 4 Completo (NDVI) :: RMSE,6.38
+e9_evi_cenarios.csv,serie_completa | kfold | 4 Completo (NDVI) :: p_obs_vs_M,0
+e9_evi_cenarios.csv,serie_completa | kfold | 4 Completo (NDVI) :: p_safra_vs_C1,
+e9_evi_cenarios.csv,serie_completa | kfold | 4 Completo (NDVI) :: p_safra_vs_M,0.0144
+e9_evi_cenarios.csv,serie_completa | kfold | 4 Completo (NDVI) :: p_safra_vs_NDVI,
+e9_evi_cenarios.csv,serie_completa | kfold | 4E Completo (EVI) :: MAE,4.65
+e9_evi_cenarios.csv,serie_completa | kfold | 4E Completo (EVI) :: R2,0.414
+e9_evi_cenarios.csv,serie_completa | kfold | 4E Completo (EVI) :: RMSE,6.39
+e9_evi_cenarios.csv,serie_completa | kfold | 4E Completo (EVI) :: p_obs_vs_M,0
+e9_evi_cenarios.csv,serie_completa | kfold | 4E Completo (EVI) :: p_safra_vs_C1,0.6215
+e9_evi_cenarios.csv,serie_completa | kfold | 4E Completo (EVI) :: p_safra_vs_M,0.0137
+e9_evi_cenarios.csv,serie_completa | kfold | 4E Completo (EVI) :: p_safra_vs_NDVI,0.1633
+e9_evi_cenarios.csv,serie_completa | safra_fora | 1 Base :: MAE,6.21
+e9_evi_cenarios.csv,serie_completa | safra_fora | 1 Base :: R2,0.078
+e9_evi_cenarios.csv,serie_completa | safra_fora | 1 Base :: RMSE,8.01
+e9_evi_cenarios.csv,serie_completa | safra_fora | 1 Base :: p_obs_vs_M,0.7936
+e9_evi_cenarios.csv,serie_completa | safra_fora | 1 Base :: p_safra_vs_C1,
+e9_evi_cenarios.csv,serie_completa | safra_fora | 1 Base :: p_safra_vs_M,0.8907
+e9_evi_cenarios.csv,serie_completa | safra_fora | 1 Base :: p_safra_vs_NDVI,
+e9_evi_cenarios.csv,serie_completa | safra_fora | 3 Base + NDVI :: MAE,5.85
+e9_evi_cenarios.csv,serie_completa | safra_fora | 3 Base + NDVI :: R2,0.166
+e9_evi_cenarios.csv,serie_completa | safra_fora | 3 Base + NDVI :: RMSE,7.62
+e9_evi_cenarios.csv,serie_completa | safra_fora | 3 Base + NDVI :: p_obs_vs_M,0.155
+e9_evi_cenarios.csv,serie_completa | safra_fora | 3 Base + NDVI :: p_safra_vs_C1,
+e9_evi_cenarios.csv,serie_completa | safra_fora | 3 Base + NDVI :: p_safra_vs_M,0.4809
+e9_evi_cenarios.csv,serie_completa | safra_fora | 3 Base + NDVI :: p_safra_vs_NDVI,
+e9_evi_cenarios.csv,serie_completa | safra_fora | 3E Base + EVI :: MAE,6.07
+e9_evi_cenarios.csv,serie_completa | safra_fora | 3E Base + EVI :: R2,0.098
+e9_evi_cenarios.csv,serie_completa | safra_fora | 3E Base + EVI :: RMSE,7.92
+e9_evi_cenarios.csv,serie_completa | safra_fora | 3E Base + EVI :: p_obs_vs_M,0.3411
+e9_evi_cenarios.csv,serie_completa | safra_fora | 3E Base + EVI :: p_safra_vs_C1,0.7158
+e9_evi_cenarios.csv,serie_completa | safra_fora | 3E Base + EVI :: p_safra_vs_M,0.5876
+e9_evi_cenarios.csv,serie_completa | safra_fora | 3E Base + EVI :: p_safra_vs_NDVI,0.1736
+e9_evi_cenarios.csv,serie_completa | safra_fora | 4 Completo (NDVI) :: MAE,6.05
+e9_evi_cenarios.csv,serie_completa | safra_fora | 4 Completo (NDVI) :: R2,0.113
+e9_evi_cenarios.csv,serie_completa | safra_fora | 4 Completo (NDVI) :: RMSE,7.86
+e9_evi_cenarios.csv,serie_completa | safra_fora | 4 Completo (NDVI) :: p_obs_vs_M,0.3059
+e9_evi_cenarios.csv,serie_completa | safra_fora | 4 Completo (NDVI) :: p_safra_vs_C1,
+e9_evi_cenarios.csv,serie_completa | safra_fora | 4 Completo (NDVI) :: p_safra_vs_M,0.728
+e9_evi_cenarios.csv,serie_completa | safra_fora | 4 Completo (NDVI) :: p_safra_vs_NDVI,
+e9_evi_cenarios.csv,serie_completa | safra_fora | 4E Completo (EVI) :: MAE,6.2
+e9_evi_cenarios.csv,serie_completa | safra_fora | 4E Completo (EVI) :: R2,0.066
+e9_evi_cenarios.csv,serie_completa | safra_fora | 4E Completo (EVI) :: RMSE,8.06
+e9_evi_cenarios.csv,serie_completa | safra_fora | 4E Completo (EVI) :: p_obs_vs_M,0.6734
+e9_evi_cenarios.csv,serie_completa | safra_fora | 4E Completo (EVI) :: p_safra_vs_C1,0.9163
+e9_evi_cenarios.csv,serie_completa | safra_fora | 4E Completo (EVI) :: p_safra_vs_M,0.9163
+e9_evi_cenarios.csv,serie_completa | safra_fora | 4E Completo (EVI) :: p_safra_vs_NDVI,0.1684
 erro_por_municipio.csv,Arceburgo :: erro_baseline,5.52
 erro_por_municipio.csv,Arceburgo :: erro_rf,4.65
 erro_por_municipio.csv,Arceburgo :: reducao_pct,15.77
