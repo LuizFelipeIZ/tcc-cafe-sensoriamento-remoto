@@ -141,10 +141,10 @@ fonte,chave,valor
 3_base.json,rendimento_sacas_ha.min,5.2
 3_base.json,safras[0],1989
 3_base.json,safras[1],2023
-4a_desempenho.csv,sem_1991_2002 | Persistência histórica M(t) | nan :: MAE,6.2
-4a_desempenho.csv,sem_1991_2002 | Persistência histórica M(t) | nan :: R2,0.104
-4a_desempenho.csv,sem_1991_2002 | Persistência histórica M(t) | nan :: RMSE,7.79
-4a_desempenho.csv,sem_1991_2002 | Persistência histórica M(t) | nan :: dp_MAE,
+4a_desempenho.csv,sem_1991_2002 | Persistência histórica M(t) :: MAE,6.2
+4a_desempenho.csv,sem_1991_2002 | Persistência histórica M(t) :: R2,0.104
+4a_desempenho.csv,sem_1991_2002 | Persistência histórica M(t) :: RMSE,7.79
+4a_desempenho.csv,sem_1991_2002 | Persistência histórica M(t) :: dp_MAE,
 4a_desempenho.csv,"sem_1991_2002 | Random Forest (clima + NDVI) | p obs=0.0, p safra=0.0301 :: MAE",4.19
 4a_desempenho.csv,"sem_1991_2002 | Random Forest (clima + NDVI) | p obs=0.0, p safra=0.0301 :: R2",0.569
 4a_desempenho.csv,"sem_1991_2002 | Random Forest (clima + NDVI) | p obs=0.0, p safra=0.0301 :: RMSE",5.4
@@ -153,14 +153,14 @@ fonte,chave,valor
 4a_desempenho.csv,"sem_1991_2002 | Random Forest, safra inteira fora | p obs=0.9807, p safra=0.709 :: R2",0.175
 4a_desempenho.csv,"sem_1991_2002 | Random Forest, safra inteira fora | p obs=0.9807, p safra=0.709 :: RMSE",7.47
 4a_desempenho.csv,"sem_1991_2002 | Random Forest, safra inteira fora | p obs=0.9807, p safra=0.709 :: dp_MAE",
-4a_desempenho.csv,sem_1991_2002 | Rendimento de dois anos antes Y(t-2) | nan :: MAE,5.73
-4a_desempenho.csv,sem_1991_2002 | Rendimento de dois anos antes Y(t-2) | nan :: R2,0.189
-4a_desempenho.csv,sem_1991_2002 | Rendimento de dois anos antes Y(t-2) | nan :: RMSE,7.52
-4a_desempenho.csv,sem_1991_2002 | Rendimento de dois anos antes Y(t-2) | nan :: dp_MAE,
-4a_desempenho.csv,serie_completa | Persistência histórica M(t) | nan :: MAE,6.26
-4a_desempenho.csv,serie_completa | Persistência histórica M(t) | nan :: R2,0.054
-4a_desempenho.csv,serie_completa | Persistência histórica M(t) | nan :: RMSE,8.11
-4a_desempenho.csv,serie_completa | Persistência histórica M(t) | nan :: dp_MAE,
+4a_desempenho.csv,sem_1991_2002 | Rendimento de dois anos antes Y(t-2) :: MAE,5.73
+4a_desempenho.csv,sem_1991_2002 | Rendimento de dois anos antes Y(t-2) :: R2,0.189
+4a_desempenho.csv,sem_1991_2002 | Rendimento de dois anos antes Y(t-2) :: RMSE,7.52
+4a_desempenho.csv,sem_1991_2002 | Rendimento de dois anos antes Y(t-2) :: dp_MAE,
+4a_desempenho.csv,serie_completa | Persistência histórica M(t) :: MAE,6.26
+4a_desempenho.csv,serie_completa | Persistência histórica M(t) :: R2,0.054
+4a_desempenho.csv,serie_completa | Persistência histórica M(t) :: RMSE,8.11
+4a_desempenho.csv,serie_completa | Persistência histórica M(t) :: dp_MAE,
 4a_desempenho.csv,"serie_completa | Random Forest (clima + NDVI) | p obs=0.0, p safra=0.0144 :: MAE",4.69
 4a_desempenho.csv,"serie_completa | Random Forest (clima + NDVI) | p obs=0.0, p safra=0.0144 :: R2",0.415
 4a_desempenho.csv,"serie_completa | Random Forest (clima + NDVI) | p obs=0.0, p safra=0.0144 :: RMSE",6.38
@@ -169,10 +169,10 @@ fonte,chave,valor
 4a_desempenho.csv,"serie_completa | Random Forest, safra inteira fora | p obs=0.3059, p safra=0.728 :: R2",0.113
 4a_desempenho.csv,"serie_completa | Random Forest, safra inteira fora | p obs=0.3059, p safra=0.728 :: RMSE",7.86
 4a_desempenho.csv,"serie_completa | Random Forest, safra inteira fora | p obs=0.3059, p safra=0.728 :: dp_MAE",
-4a_desempenho.csv,serie_completa | Rendimento de dois anos antes Y(t-2) | nan :: MAE,6.24
-4a_desempenho.csv,serie_completa | Rendimento de dois anos antes Y(t-2) | nan :: R2,-0.055
-4a_desempenho.csv,serie_completa | Rendimento de dois anos antes Y(t-2) | nan :: RMSE,8.66
-4a_desempenho.csv,serie_completa | Rendimento de dois anos antes Y(t-2) | nan :: dp_MAE,
+4a_desempenho.csv,serie_completa | Rendimento de dois anos antes Y(t-2) :: MAE,6.24
+4a_desempenho.csv,serie_completa | Rendimento de dois anos antes Y(t-2) :: R2,-0.055
+4a_desempenho.csv,serie_completa | Rendimento de dois anos antes Y(t-2) :: RMSE,8.66
+4a_desempenho.csv,serie_completa | Rendimento de dois anos antes Y(t-2) :: dp_MAE,
 4a_kfold_aninhado.json,sem_1991_2002.N,230
 4a_kfold_aninhado.json,sem_1991_2002.baseline_M.MAE,6.2
 4a_kfold_aninhado.json,sem_1991_2002.baseline_M.R2,0.104
@@ -300,11 +300,11 @@ fonte,chave,valor
 4a_kfold_aninhado.json,serie_completa.wilcoxon_sem_ndvi_vs_completo[2],17
 4a_kfold_aninhado.json,serie_completa.wilcoxon_sem_ndvi_vs_completo[3],35
 4a_kfold_aninhado.json,spearman_max_abs_ndvi_clima,0.34
-4a_modelos_reduzidos.csv,sem_1991_2002 | completo | nan | nan :: MAE,4.19
+4a_modelos_reduzidos.csv,sem_1991_2002 | completo :: MAE,4.19
 4a_modelos_reduzidos.csv,sem_1991_2002 | controles | 0.8095 [1.0] | 0.709 [1.0] :: MAE,4.18
 4a_modelos_reduzidos.csv,sem_1991_2002 | sem_clima | 0.594 [1.0] | 0.1601 [0.8005] :: MAE,4.34
 4a_modelos_reduzidos.csv,sem_1991_2002 | sem_ndvi | 0.0867 [0.5202] | 0.2467 [0.9868] :: MAE,4.24
-4a_modelos_reduzidos.csv,serie_completa | completo | nan | nan :: MAE,4.69
+4a_modelos_reduzidos.csv,serie_completa | completo :: MAE,4.69
 4a_modelos_reduzidos.csv,serie_completa | controles | 0.4413 [1.0] | 0.2947 [1.0] :: MAE,4.54
 4a_modelos_reduzidos.csv,serie_completa | sem_clima | 0.706 [1.0] | 0.8146 [1.0] :: MAE,4.76
 4a_modelos_reduzidos.csv,serie_completa | sem_ndvi | 0.3142 [1.0] | 1.0 [1.0] :: MAE,4.71
@@ -1977,10 +1977,10 @@ erro_por_municipio.csv,Muzambinho :: reducao_pct,29.93
 erro_por_municipio.csv,Nova Resende :: erro_baseline,7.27
 erro_por_municipio.csv,Nova Resende :: erro_rf,5.74
 erro_por_municipio.csv,Nova Resende :: reducao_pct,21.01
-tabela1_cenarios.csv,sem_1991_2002 | C1 Base | nan :: MAE,4.18
-tabela1_cenarios.csv,sem_1991_2002 | C1 Base | nan :: R2,0.57
-tabela1_cenarios.csv,sem_1991_2002 | C1 Base | nan :: RMSE,5.4
-tabela1_cenarios.csv,sem_1991_2002 | C1 Base | nan :: p_safra_vs_M,0.0091
+tabela1_cenarios.csv,sem_1991_2002 | C1 Base :: MAE,4.18
+tabela1_cenarios.csv,sem_1991_2002 | C1 Base :: R2,0.57
+tabela1_cenarios.csv,sem_1991_2002 | C1 Base :: RMSE,5.4
+tabela1_cenarios.csv,sem_1991_2002 | C1 Base :: p_safra_vs_M,0.0091
 tabela1_cenarios.csv,sem_1991_2002 | C2 Base + clima | 0.9168 [1.0] :: MAE,4.24
 tabela1_cenarios.csv,sem_1991_2002 | C2 Base + clima | 0.9168 [1.0] :: R2,0.556
 tabela1_cenarios.csv,sem_1991_2002 | C2 Base + clima | 0.9168 [1.0] :: RMSE,5.48
@@ -1993,18 +1993,18 @@ tabela1_cenarios.csv,sem_1991_2002 | C4 Completo | 0.709 [1.0] :: MAE,4.19
 tabela1_cenarios.csv,sem_1991_2002 | C4 Completo | 0.709 [1.0] :: R2,0.569
 tabela1_cenarios.csv,sem_1991_2002 | C4 Completo | 0.709 [1.0] :: RMSE,5.4
 tabela1_cenarios.csv,sem_1991_2002 | C4 Completo | 0.709 [1.0] :: p_safra_vs_M,0.0301
-tabela1_cenarios.csv,"sem_1991_2002 | C4 Completo, safra inteira fora | nan :: MAE",6.08
-tabela1_cenarios.csv,"sem_1991_2002 | C4 Completo, safra inteira fora | nan :: R2",0.175
-tabela1_cenarios.csv,"sem_1991_2002 | C4 Completo, safra inteira fora | nan :: RMSE",7.47
-tabela1_cenarios.csv,"sem_1991_2002 | C4 Completo, safra inteira fora | nan :: p_safra_vs_M",0.709
-tabela1_cenarios.csv,sem_1991_2002 | Persistência histórica M(t) | nan :: MAE,6.2
-tabela1_cenarios.csv,sem_1991_2002 | Persistência histórica M(t) | nan :: R2,0.104
-tabela1_cenarios.csv,sem_1991_2002 | Persistência histórica M(t) | nan :: RMSE,7.79
-tabela1_cenarios.csv,sem_1991_2002 | Persistência histórica M(t) | nan :: p_safra_vs_M,
-tabela1_cenarios.csv,serie_completa | C1 Base | nan :: MAE,4.54
-tabela1_cenarios.csv,serie_completa | C1 Base | nan :: R2,0.438
-tabela1_cenarios.csv,serie_completa | C1 Base | nan :: RMSE,6.26
-tabela1_cenarios.csv,serie_completa | C1 Base | nan :: p_safra_vs_M,0.0032
+tabela1_cenarios.csv,"sem_1991_2002 | C4 Completo, safra inteira fora :: MAE",6.08
+tabela1_cenarios.csv,"sem_1991_2002 | C4 Completo, safra inteira fora :: R2",0.175
+tabela1_cenarios.csv,"sem_1991_2002 | C4 Completo, safra inteira fora :: RMSE",7.47
+tabela1_cenarios.csv,"sem_1991_2002 | C4 Completo, safra inteira fora :: p_safra_vs_M",0.709
+tabela1_cenarios.csv,sem_1991_2002 | Persistência histórica M(t) :: MAE,6.2
+tabela1_cenarios.csv,sem_1991_2002 | Persistência histórica M(t) :: R2,0.104
+tabela1_cenarios.csv,sem_1991_2002 | Persistência histórica M(t) :: RMSE,7.79
+tabela1_cenarios.csv,sem_1991_2002 | Persistência histórica M(t) :: p_safra_vs_M,
+tabela1_cenarios.csv,serie_completa | C1 Base :: MAE,4.54
+tabela1_cenarios.csv,serie_completa | C1 Base :: R2,0.438
+tabela1_cenarios.csv,serie_completa | C1 Base :: RMSE,6.26
+tabela1_cenarios.csv,serie_completa | C1 Base :: p_safra_vs_M,0.0032
 tabela1_cenarios.csv,serie_completa | C2 Base + clima | 0.3507 [1.0] :: MAE,4.71
 tabela1_cenarios.csv,serie_completa | C2 Base + clima | 0.3507 [1.0] :: R2,0.405
 tabela1_cenarios.csv,serie_completa | C2 Base + clima | 0.3507 [1.0] :: RMSE,6.44
@@ -2017,14 +2017,14 @@ tabela1_cenarios.csv,serie_completa | C4 Completo | 0.2947 [1.0] :: MAE,4.69
 tabela1_cenarios.csv,serie_completa | C4 Completo | 0.2947 [1.0] :: R2,0.415
 tabela1_cenarios.csv,serie_completa | C4 Completo | 0.2947 [1.0] :: RMSE,6.38
 tabela1_cenarios.csv,serie_completa | C4 Completo | 0.2947 [1.0] :: p_safra_vs_M,0.0144
-tabela1_cenarios.csv,"serie_completa | C4 Completo, safra inteira fora | nan :: MAE",6.05
-tabela1_cenarios.csv,"serie_completa | C4 Completo, safra inteira fora | nan :: R2",0.113
-tabela1_cenarios.csv,"serie_completa | C4 Completo, safra inteira fora | nan :: RMSE",7.86
-tabela1_cenarios.csv,"serie_completa | C4 Completo, safra inteira fora | nan :: p_safra_vs_M",0.728
-tabela1_cenarios.csv,serie_completa | Persistência histórica M(t) | nan :: MAE,6.26
-tabela1_cenarios.csv,serie_completa | Persistência histórica M(t) | nan :: R2,0.054
-tabela1_cenarios.csv,serie_completa | Persistência histórica M(t) | nan :: RMSE,8.11
-tabela1_cenarios.csv,serie_completa | Persistência histórica M(t) | nan :: p_safra_vs_M,
+tabela1_cenarios.csv,"serie_completa | C4 Completo, safra inteira fora :: MAE",6.05
+tabela1_cenarios.csv,"serie_completa | C4 Completo, safra inteira fora :: R2",0.113
+tabela1_cenarios.csv,"serie_completa | C4 Completo, safra inteira fora :: RMSE",7.86
+tabela1_cenarios.csv,"serie_completa | C4 Completo, safra inteira fora :: p_safra_vs_M",0.728
+tabela1_cenarios.csv,serie_completa | Persistência histórica M(t) :: MAE,6.26
+tabela1_cenarios.csv,serie_completa | Persistência histórica M(t) :: R2,0.054
+tabela1_cenarios.csv,serie_completa | Persistência histórica M(t) :: RMSE,8.11
+tabela1_cenarios.csv,serie_completa | Persistência histórica M(t) :: p_safra_vs_M,
 tabela2_previsores.csv,"geada (sem 2000 e 2001) | 1994, 1995, 2021, 2022, 2023 :: MAE_RF",4.61
 tabela2_previsores.csv,"geada (sem 2000 e 2001) | 1994, 1995, 2021, 2022, 2023 :: MAE_baseline",5.71
 tabela2_previsores.csv,"geada (sem 2000 e 2001) | 1994, 1995, 2021, 2022, 2023 :: MAE_so_controles",5.87

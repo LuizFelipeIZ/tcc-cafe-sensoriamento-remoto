@@ -103,6 +103,7 @@ O dicionário de cada coluna está em [`dados/README.md`](dados/README.md).
 tcc-cafe-sensoriamento-remoto/
 ├── config.py                      caminhos, variáveis, hiperparâmetros e funções comuns
 ├── executar_tudo.py               roda as etapas 2 a 5 em ordem
+├── relatorio_metricas.py          todas as métricas num arquivo e o que mudou
 ├── requirements.txt
 │
 ├── etapa1_coleta/                 ETAPA 1: de onde vêm os dados (precisa de internet)
@@ -156,6 +157,15 @@ python -m venv .venv && source .venv/bin/activate      # no Windows: .venv\Scrip
 pip install -r requirements.txt
 python executar_tudo.py                                 # ou: python executar_tudo.py --com-experimentos
 ```
+
+### Revisar as métricas depois de qualquer alteração
+
+No fim, o `executar_tudo.py` roda o `relatorio_metricas.py`, que:
+
+* junta **todas** as métricas de `resultados/` (cerca de 2.100 números) em [`resultados/metricas_todas.csv`](resultados/metricas_todas.csv), uma por linha; no GitHub, o diff desse arquivo num commit mostra exatamente quais números mudaram;
+* escreve [`resultados/RELATORIO_METRICAS.md`](resultados/RELATORIO_METRICAS.md), com a seção **"O que mudou"** (valor anterior, novo e diferença em relação ao último commit) e as tabelas principais.
+
+Para comparar com outra versão: `python relatorio_metricas.py --contra main` (ou o código de um commit).
 
 Cada script também roda sozinho, por exemplo `python etapa4_modelagem/4a_random_forest_kfold_aninhado.py`. Os resultados vão para `resultados/` e as figuras para `resultados/figuras/`.
 

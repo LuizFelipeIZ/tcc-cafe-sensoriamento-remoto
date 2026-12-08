@@ -1,10 +1,67 @@
 # Relatório de métricas
 
-Gerado em 08/12/2026 12:09 por `relatorio_metricas.py`. 2095 métricas de 27 arquivos de `resultados/` (lista completa em [`metricas_todas.csv`](metricas_todas.csv)).
+Gerado por `relatorio_metricas.py` (roda no fim de `executar_tudo.py`). 2095 métricas de 27 arquivos de `resultados/` (lista completa em [`metricas_todas.csv`](metricas_todas.csv)).
 
 ## O que mudou
 
-Sem referência para comparar (`metricas_todas.csv` ainda não existe em `HEAD`). Este relatório passa a ser a referência a partir do próximo commit.
+Referência: `b755781 Relatório de métricas: todas as métricas num arquivo e o que mudou desde o último commit`.
+
+* **0** métricas mudaram, **42** são novas e **42** deixaram de existir.
+
+### Métricas novas (por arquivo)
+
+| arquivo | nº de métricas novas |
+|---|---|
+| 4a_desempenho.csv | 16 |
+| 4a_modelos_reduzidos.csv | 2 |
+| tabela1_cenarios.csv | 24 |
+
+### Métricas que deixaram de existir
+
+| arquivo | métrica | valor |
+|---|---|---|
+| 4a_desempenho.csv | sem_1991_2002 / Persistência histórica M(t) / nan :: MAE | 6.2 |
+| 4a_desempenho.csv | sem_1991_2002 / Persistência histórica M(t) / nan :: R2 | 0.104 |
+| 4a_desempenho.csv | sem_1991_2002 / Persistência histórica M(t) / nan :: RMSE | 7.79 |
+| 4a_desempenho.csv | sem_1991_2002 / Persistência histórica M(t) / nan :: dp_MAE |  |
+| 4a_desempenho.csv | sem_1991_2002 / Rendimento de dois anos antes Y(t-2) / nan :: MAE | 5.73 |
+| 4a_desempenho.csv | sem_1991_2002 / Rendimento de dois anos antes Y(t-2) / nan :: R2 | 0.189 |
+| 4a_desempenho.csv | sem_1991_2002 / Rendimento de dois anos antes Y(t-2) / nan :: RMSE | 7.52 |
+| 4a_desempenho.csv | sem_1991_2002 / Rendimento de dois anos antes Y(t-2) / nan :: dp_MAE |  |
+| 4a_desempenho.csv | serie_completa / Persistência histórica M(t) / nan :: MAE | 6.26 |
+| 4a_desempenho.csv | serie_completa / Persistência histórica M(t) / nan :: R2 | 0.054 |
+| 4a_desempenho.csv | serie_completa / Persistência histórica M(t) / nan :: RMSE | 8.11 |
+| 4a_desempenho.csv | serie_completa / Persistência histórica M(t) / nan :: dp_MAE |  |
+| 4a_desempenho.csv | serie_completa / Rendimento de dois anos antes Y(t-2) / nan :: MAE | 6.24 |
+| 4a_desempenho.csv | serie_completa / Rendimento de dois anos antes Y(t-2) / nan :: R2 | -0.055 |
+| 4a_desempenho.csv | serie_completa / Rendimento de dois anos antes Y(t-2) / nan :: RMSE | 8.66 |
+| 4a_desempenho.csv | serie_completa / Rendimento de dois anos antes Y(t-2) / nan :: dp_MAE |  |
+| 4a_modelos_reduzidos.csv | sem_1991_2002 / completo / nan / nan :: MAE | 4.19 |
+| 4a_modelos_reduzidos.csv | serie_completa / completo / nan / nan :: MAE | 4.69 |
+| tabela1_cenarios.csv | sem_1991_2002 / C1 Base / nan :: MAE | 4.18 |
+| tabela1_cenarios.csv | sem_1991_2002 / C1 Base / nan :: R2 | 0.57 |
+| tabela1_cenarios.csv | sem_1991_2002 / C1 Base / nan :: RMSE | 5.4 |
+| tabela1_cenarios.csv | sem_1991_2002 / C1 Base / nan :: p_safra_vs_M | 0.0091 |
+| tabela1_cenarios.csv | sem_1991_2002 / C4 Completo, safra inteira fora / nan :: MAE | 6.08 |
+| tabela1_cenarios.csv | sem_1991_2002 / C4 Completo, safra inteira fora / nan :: R2 | 0.175 |
+| tabela1_cenarios.csv | sem_1991_2002 / C4 Completo, safra inteira fora / nan :: RMSE | 7.47 |
+| tabela1_cenarios.csv | sem_1991_2002 / C4 Completo, safra inteira fora / nan :: p_safra_vs_M | 0.709 |
+| tabela1_cenarios.csv | sem_1991_2002 / Persistência histórica M(t) / nan :: MAE | 6.2 |
+| tabela1_cenarios.csv | sem_1991_2002 / Persistência histórica M(t) / nan :: R2 | 0.104 |
+| tabela1_cenarios.csv | sem_1991_2002 / Persistência histórica M(t) / nan :: RMSE | 7.79 |
+| tabela1_cenarios.csv | sem_1991_2002 / Persistência histórica M(t) / nan :: p_safra_vs_M |  |
+| tabela1_cenarios.csv | serie_completa / C1 Base / nan :: MAE | 4.54 |
+| tabela1_cenarios.csv | serie_completa / C1 Base / nan :: R2 | 0.438 |
+| tabela1_cenarios.csv | serie_completa / C1 Base / nan :: RMSE | 6.26 |
+| tabela1_cenarios.csv | serie_completa / C1 Base / nan :: p_safra_vs_M | 0.0032 |
+| tabela1_cenarios.csv | serie_completa / C4 Completo, safra inteira fora / nan :: MAE | 6.05 |
+| tabela1_cenarios.csv | serie_completa / C4 Completo, safra inteira fora / nan :: R2 | 0.113 |
+| tabela1_cenarios.csv | serie_completa / C4 Completo, safra inteira fora / nan :: RMSE | 7.86 |
+| tabela1_cenarios.csv | serie_completa / C4 Completo, safra inteira fora / nan :: p_safra_vs_M | 0.728 |
+| tabela1_cenarios.csv | serie_completa / Persistência histórica M(t) / nan :: MAE | 6.26 |
+| tabela1_cenarios.csv | serie_completa / Persistência histórica M(t) / nan :: R2 | 0.054 |
+| tabela1_cenarios.csv | serie_completa / Persistência histórica M(t) / nan :: RMSE | 8.11 |
+| tabela1_cenarios.csv | serie_completa / Persistência histórica M(t) / nan :: p_safra_vs_M |  |
 
 ## Tabelas principais
 

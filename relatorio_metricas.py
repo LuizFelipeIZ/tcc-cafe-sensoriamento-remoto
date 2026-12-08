@@ -33,7 +33,6 @@ import io
 import json
 import subprocess
 import sys
-from datetime import datetime
 from pathlib import Path
 
 import numpy as np
@@ -83,7 +82,7 @@ def _linhas_csv(caminho):
     texto = [c for c in df.columns if not pd.api.types.is_numeric_dtype(df[c])]
     id_cols = [df.columns[0]] + [c for c in texto if c != df.columns[0]]
     for _, linha in df.iterrows():
-        rotulo = " | ".join(str(linha[c]) for c in id_cols)
+        rotulo = " | ".join(str(linha[c]) for c in id_cols if not pd.isna(linha[c]))
         for c in df.columns:
             if c in id_cols:
                 continue
@@ -168,7 +167,7 @@ def _commit(ref):
 def escrever(atual, ref, comparacao):
     md = ["# Relatório de métricas",
           "",
-          f"Gerado em {datetime.now():%d/%m/%Y %H:%M} por `relatorio_metricas.py`. "
+          "Gerado por `relatorio_metricas.py` (roda no fim de `executar_tudo.py`). "
           f"{len(atual)} métricas de {atual.fonte.nunique()} arquivos de `resultados/` "
           "(lista completa em [`metricas_todas.csv`](metricas_todas.csv)).",
           "",
