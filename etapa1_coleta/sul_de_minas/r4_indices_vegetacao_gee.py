@@ -17,8 +17,8 @@ Landsat 8, com o código "L8".
 
 Como rodar (Colab, com o Earth Engine)
 --------------------------------------
-    python etapa1_coleta/sul_de_minas/r4_indices_vegetacao_gee.py              # todas as safras
-    python etapa1_coleta/sul_de_minas/r4_indices_vegetacao_gee.py 2021 2025    # só algumas
+    %run etapa1_coleta/sul_de_minas/r4_indices_vegetacao_gee.py              # todas as safras
+    %run etapa1_coleta/sul_de_minas/r4_indices_vegetacao_gee.py 2021 2025    # só algumas
 Uma tarefa por sensor e safra (~60), exportadas para a pasta PASTA_DRIVE do
 Google Drive. Baixe os CSVs para dados/sul_de_minas/gee/ e rode o r5.
 

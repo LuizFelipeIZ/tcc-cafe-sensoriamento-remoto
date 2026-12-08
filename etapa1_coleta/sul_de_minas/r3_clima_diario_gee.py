@@ -21,12 +21,12 @@ calculados localmente (r5), sem voltar ao Earth Engine.
 Dois passos
 -----------
 1. Uma vez só: grava a fração de café em 1 km como asset do Earth Engine
-       python r3_clima_diario_gee.py --preparar
+       %run etapa1_coleta/sul_de_minas/r3_clima_diario_gee.py --preparar
    (uma tarefa; espere ela terminar na aba Tasks do Code Editor ou em
    https://code.earthengine.google.com/tasks).
 2. Uma tarefa de exportação por ano, para o Google Drive (pasta PASTA_DRIVE):
-       python r3_clima_diario_gee.py              # todos os anos
-       python r3_clima_diario_gee.py 2021 2023    # só alguns anos
+       %run etapa1_coleta/sul_de_minas/r3_clima_diario_gee.py              # todos os anos
+       %run etapa1_coleta/sul_de_minas/r3_clima_diario_gee.py 2021 2023    # só alguns anos
    Cada ano tem ~146 municípios x 365 dias = 53 mil linhas.
 
 Depois, baixe os CSVs da pasta do Drive para dados/sul_de_minas/gee/ e rode
@@ -112,16 +112,17 @@ def exportar_ano(ano, fracao):
 if __name__ == "__main__":
     if "--preparar" in sys.argv:
         preparar_fracao()
-        sys.exit()
-    try:
-        fracao = ee.Image(ASSET_FRACAO).select("fracao_cafe")
-        fracao.bandNames().getInfo()
-    except Exception:
-        sys.exit(f"Falta o asset {ASSET_FRACAO}. Rode antes: python r3_clima_diario_gee.py --preparar")
-    anos_arg = [int(a) for a in sys.argv[1:] if a.isdigit()]
-    ano_ini, ano_fim = int(CLIMA_INICIO[:4]), int(CLIMA_FIM[:4])
-    anos = range(anos_arg[0], anos_arg[-1] + 1) if anos_arg else range(ano_ini, ano_fim + 1)
-    for ano in anos:
-        exportar_ano(ano, fracao)
-    print(f"\nAcompanhe em https://code.earthengine.google.com/tasks. Os CSVs vão para a pasta "
-          f"'{PASTA_DRIVE}' do Google Drive.")
+    else:
+        try:
+            fracao = ee.Image(ASSET_FRACAO).select("fracao_cafe")
+            fracao.bandNames().getInfo()
+        except Exception:
+            raise SystemExit(f"Falta o asset {ASSET_FRACAO} (ou a tarefa --preparar ainda não terminou). "
+                             "Rode antes: %run etapa1_coleta/sul_de_minas/r3_clima_diario_gee.py --preparar")
+        anos_arg = [int(a) for a in sys.argv[1:] if a.isdigit()]
+        ano_ini, ano_fim = int(CLIMA_INICIO[:4]), int(CLIMA_FIM[:4])
+        anos = range(anos_arg[0], anos_arg[-1] + 1) if anos_arg else range(ano_ini, ano_fim + 1)
+        for ano in anos:
+            exportar_ano(ano, fracao)
+        print(f"\nAcompanhe em https://code.earthengine.google.com/tasks. Os CSVs vão para a pasta "
+              f"'{PASTA_DRIVE}' do Google Drive.")

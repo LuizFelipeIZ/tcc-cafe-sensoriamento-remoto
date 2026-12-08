@@ -82,10 +82,26 @@ def municipios_ee(ee):
 
 
 def iniciar_ee():
+    """Inicializa o Earth Engine. No Colab, rode os scripts com %run (dentro do notebook):
+    com !python o script vira outro processo, que não consegue abrir o login do Colab."""
     import ee
     try:
         ee.Initialize(project=MEU_PROJETO)
+        return ee
     except Exception:
-        ee.Authenticate()
-        ee.Initialize(project=MEU_PROJETO)
+        pass
+    try:
+        from IPython import get_ipython
+        dentro_do_notebook = get_ipython() is not None and getattr(get_ipython(), "kernel", None) is not None
+    except ImportError:
+        dentro_do_notebook = False
+    if not dentro_do_notebook:
+        raise SystemExit(
+            "\n[Earth Engine sem login]\n"
+            "No Colab, rode este script com %run (e não com !python), depois de autenticar no notebook:\n"
+            "    import ee; ee.Authenticate(); ee.Initialize(project='" + MEU_PROJETO + "')\n"
+            "    %run etapa1_coleta/sul_de_minas/<script>.py\n"
+            "No seu computador: rode 'earthengine authenticate' uma vez no terminal.")
+    ee.Authenticate()
+    ee.Initialize(project=MEU_PROJETO)
     return ee

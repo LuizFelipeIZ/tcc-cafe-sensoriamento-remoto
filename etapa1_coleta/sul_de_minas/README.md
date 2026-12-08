@@ -25,11 +25,12 @@ No Colab:
 !pip install -q earthengine-api geopandas
 !python etapa1_coleta/sul_de_minas/r1_municipios_e_malha.py
 !python etapa1_coleta/sul_de_minas/r2_producao_pam.py
+# Earth Engine: autentique no notebook e rode com %run (com !python o login do Colab não funciona)
 import ee; ee.Authenticate(); ee.Initialize(project="spatial-garage-267618")
-!python etapa1_coleta/sul_de_minas/r3_clima_diario_gee.py --preparar
+%run etapa1_coleta/sul_de_minas/r3_clima_diario_gee.py --preparar
 # ... espere a tarefa terminar em https://code.earthengine.google.com/tasks ...
-!python etapa1_coleta/sul_de_minas/r3_clima_diario_gee.py
-!python etapa1_coleta/sul_de_minas/r4_indices_vegetacao_gee.py
+%run etapa1_coleta/sul_de_minas/r3_clima_diario_gee.py
+%run etapa1_coleta/sul_de_minas/r4_indices_vegetacao_gee.py
 # ... quando as tarefas terminarem:
 from google.colab import drive; drive.mount("/content/drive")
 !python etapa1_coleta/sul_de_minas/r5_consolidar.py --pasta /content/drive/MyDrive/gee_sul_de_minas
