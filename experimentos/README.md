@@ -14,8 +14,9 @@ Esta pasta guarda os testes que ajudaram a chegar ao desenho final do TCC. Eles 
 | `e6_dados_limpos_e_sinal_plantado.py` | O problema está no modelo ou no dado do IBGE? | Sem os 61 valores suspeitos (N = 289), com a safra inteira fora: base 6,68, clima 5,97, NDVI 6,01 (p = 0,04 por safra; 0,11 após Holm). Com um efeito climático plantado, só o de 4 sacas/ha (desvio padrão) foi detectado, e só com a safra fora (7,53 → 6,51; p = 0,031). |
 | `e7_modelo_por_municipio.py` | E se cada município tivesse o seu modelo, treinado só com as próprias safras? | Cenário 1: 5,76 (uma safra fora por vez), contra 6,26 da persistência (p = 0,10); com clima, 6,34, pior que a base (p = 0,02 por safra). |
 | `e8_doze_municipios_cenario1.py` | A base se mantém com São Sebastião do Paraíso e Monte Santo de Minas? | Com 12 municípios (N = 420), Cenário 1 com 4,49, contra 6,36 da persistência (p = 0,001); com a safra inteira fora, 6,30 (p = 0,98). Dados desses dois municípios em `dados/brutos/producao_ibge_pam_ssp_montesanto_1988_2023.csv`. |
+| `e9_evi_no_lugar_do_ndvi.py` | Recomendação da banca: com o EVI no lugar do NDVI, os cenários com satélite passam a errar menos que o Cenário 1? | Aguarda a coleta do EVI (`etapa1_coleta/1c2_evi_landsat_gee.py`, no Colab) e a calibração na etapa 2b. Compara C3/C3E e C4/C4E em K-Fold aninhado e safra inteira fora, com e sem 1991-2002. |
 
-Os testes e6 a e8 foram feitos depois do texto final, como reserva para as perguntas da banca, e não estão no TCC.
+Os testes e6 a e8 foram feitos depois do texto final, como reserva para as perguntas da banca, e não estão no TCC. O e9 foi pedido na defesa.
 
 Os resultados ficam em `resultados/e*.json`.
 

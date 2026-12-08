@@ -85,6 +85,7 @@ Todas as bases são públicas e cobrem 1988 a 2023. A safra de 1988 serve só pa
 | Clima diário (mínima e chuva) | ERA5-Land, ~11 km | Google Earth Engine | `clima_era5land_janelas_1988_2023.csv` |
 | Enchimento (dez t−1 a abr t) | ERA5-Land, ~11 km | Google Earth Engine | `clima_enchimento_dez_abr_1988_2023.csv` |
 | Imagens (NDVI) | Landsat 5, 7 e 8, Coleção 2, 30 m | Google Earth Engine | `ndvi_landsat_por_sensor_1989_2023.csv` |
+| Imagens (EVI, pós-defesa) | Landsat 5, 7 e 8, Coleção 2, 30 m | Google Earth Engine | `evi_landsat_por_sensor_1989_2023.csv` (a coletar com o `1c2`) |
 | Área de café (máscara) | MapBiomas, Coleção 9, classe 46 | Google Earth Engine | usada nas extrações |
 | Balanço hídrico | ERA5 e ERA5-Land via Open-Meteo, na sede | API Open-Meteo | `balanco_hidrico_openmeteo_1988_2023.csv` |
 
@@ -109,11 +110,12 @@ tcc-cafe-sensoriamento-remoto/
 │   ├── 1b_clima_era5land_gee.py
 │   ├── 1b2_enchimento_dez_abr_gee.py   janela de enchimento corrigida
 │   ├── 1c_ndvi_landsat_gee.py
+│   ├── 1c2_evi_landsat_gee.py          EVI (recomendação da banca)
 │   └── 1d_balanco_hidrico_openmeteo.py
 │
 ├── etapa2_preprocessamento/       ETAPA 2: auditoria e calibração
 │   ├── 2a_auditoria_e_matriz.py
-│   └── 2b_calibracao_ndvi.py
+│   └── 2b_calibracao_ndvi.py           NDVI (e EVI, se já coletado) na escala do L8
 │
 ├── etapa3_base/                   ETAPA 3: base de modelagem (N = 350)
 │   └── 3_montar_base.py
@@ -164,7 +166,7 @@ No Google Colab, depois de clonar: `%cd tcc-cafe-sensoriamento-remoto` e `!pytho
 Os arquivos da coleta já estão em `dados/brutos/`, então esta etapa só é necessária para refazer o download.
 
 * `1a` e `1d` precisam de internet (APIs do IBGE e do Open-Meteo): rode no seu computador ou no Colab.
-* `1b`, `1b2` e `1c` precisam de uma conta no **Google Earth Engine**: rode no Colab, trocando `MEU_PROJETO` pelo ID do seu projeto. A extração do clima (`1b`) leva algumas horas; a do enchimento (`1b2`), poucos minutos.
+* `1b`, `1b2`, `1c` e `1c2` precisam de uma conta no **Google Earth Engine**: rode no Colab, trocando `MEU_PROJETO` pelo ID do seu projeto. A extração do clima (`1b`) leva algumas horas; a do enchimento (`1b2`), poucos minutos.
 
 ---
 
@@ -178,6 +180,7 @@ Os arquivos da coleta já estão em `dados/brutos/`, então esta etapa só é ne
 | `1b_clima_era5land_gee.py` | Monta a "pegada" de café de cada município (união do café do MapBiomas em 2000, 2010, 2015, 2020 e 2023), extrai dia a dia a mínima e a chuva do ERA5-Land nessa área e resume em janelas: florada (set-nov) e inverno (jun-ago). |
 | `1b2_enchimento_dez_abr_gee.py` | Recalcula só o enchimento, na janela do ano agrícola (dezembro de t−1 a abril de t), com a soma e o mínimo feitos no próprio Earth Engine. A etapa 2a usa este arquivo no lugar das colunas de enchimento do `1b`. |
 | `1c_ndvi_landsat_gee.py` | Calcula o NDVI só nos pixels de café do próprio ano, sem nuvem, sombra e saturação, e resume o ano agrícola (jul t−1 a jun t) em vigor (P90), estresse (P10), florada (média set-nov t−1) e amplitude. Cada sensor é extraído separadamente. |
+| `1c2_evi_landsat_gee.py` | O mesmo do `1c` com o **EVI** = 2,5 (NIR − RED) / (NIR + 6 RED − 7,5 BLUE + 1) no lugar do NDVI, por recomendação da banca (o NDVI satura em dossel denso). Pixels com EVI fora de [−1, 1] são descartados. |
 | `1d_balanco_hidrico_openmeteo.py` | Balanço hídrico mensal de Thornthwaite e Mather (CAD 100 mm) na sede, resumido em déficit da florada, déficit da expansão dos grãos (dez t−1 a mar t) e máxima média da expansão. |
 
 ### Etapa 2: pré-processamento
@@ -185,6 +188,8 @@ Os arquivos da coleta já estão em `dados/brutos/`, então esta etapa só é ne
 **2a. Auditoria da série e matriz.** Antes de modelar, a série é conferida: cobertura das 36 safras nos 10 municípios, duplicidade, grafia dos nomes, coerência entre rendimento, produção e área. O script também procura safras em que o IBGE **repete** o rendimento do ano anterior: são 42 casos em 9 municípios, 83% deles entre 1991 e 2002. Isso indica que o dado oficial não foi levantado de novo nessas safras, e por isso todas as análises são repetidas sem 1991-2002.
 
 **2b. NDVI na mesma escala.** Landsat 5, 7 e 8 medem o NDVI de forma um pouco diferente. Nos anos em que dois sensores se sobrepõem, ajusta-se uma reta pela **regressão do eixo maior reduzido (RMA)**, que leva o Landsat 5 ao 7 (2000-2011) e o 7 ao 8 (2014-2022). A série final usa o Landsat 5 em 1989-1999, o 7 em 2000-2013 e o 8 em 2014-2023, toda na escala do Landsat 8.
+
+Quando o arquivo do EVI (`1c2`) está em `dados/brutos/`, o mesmo script faz a mesma calibração para o EVI e grava `dados/processados/evi_harmonizado_rma.csv`.
 
 Por que RMA: a regressão comum supõe erro só no y e "achata" a série corrigida. Na validação deixando uma safra de fora, o RMA preservou **100% a 107%** da variabilidade, contra **77% a 87%** da regressão comum, com viés < 0,002 e MAE de 0,008 a 0,028.
 
@@ -351,6 +356,10 @@ Testes de reserva, feitos depois do texto final e que não estão no TCC:
 * **e6, dados limpos e sinal plantado.** Sem os 61 valores suspeitos do IBGE (42 iguais à safra anterior e 19 iguais aos de outros municípios na mesma safra, N = 289), com a safra inteira fora, o clima reduziu o erro da base de 6,68 para 5,97 sacas/ha e o NDVI para 6,01 (p = 0,04 por safra; 0,11 após Holm). Com um efeito climático conhecido somado à produtividade, o modelo com clima só o detectou com desvio padrão de 4 sacas/ha (7,53 → 6,51, p = 0,031) e com a safra fora; no K-Fold, nem esse efeito foi detectado (p = 0,18).
 * **e7, um modelo por município**, treinado só com as outras safras dele: Cenário 1 com 5,76 sacas/ha (uma safra fora por vez), contra 6,26 da persistência (p = 0,10); com clima, 6,34, pior que a base.
 * **e8, 12 municípios no Cenário 1.** Com São Sebastião do Paraíso e Monte Santo de Minas (N = 420), o Cenário 1 errou 4,49 sacas/ha, contra 6,36 da persistência (p = 0,001 por safra); com a safra inteira fora, 6,30 (p = 0,98). A conclusão do TCC se mantém.
+
+Análise pedida na defesa (25/11/2026):
+
+* **e9, EVI no lugar do NDVI.** A banca recomendou testar o EVI, que satura menos que o NDVI em dossel denso. O experimento compara o Cenário 3 e o 4 com NDVI e com EVI (K-Fold aninhado e safra inteira fora, com e sem 1991-2002), contra a persistência e o Cenário 1 (Holm), e o EVI contra o NDVI diretamente; mede também a correlação de cada indicador com o que a persistência não explica e as safras de evento. **Aguarda a coleta do EVI** (`etapa1_coleta/1c2_evi_landsat_gee.py`, no Colab). Depois: copiar o CSV para `dados/brutos/` e rodar `python etapa2_preprocessamento/2b_calibracao_ndvi.py` e `python experimentos/e9_evi_no_lugar_do_ndvi.py`.
 
 Em `experimentos/versoes_anteriores/` estão os códigos de fases anteriores (cenários separados, Sentinel-2, CHIRPS, a primeira baseline com vazamento etc.), com uma tabela explicando o que cada um fazia e por que foi substituído.
 
