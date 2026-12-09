@@ -84,12 +84,17 @@ def indice(prefixo):
 # Safras de colheita afetadas por cada evento (as mesmas do TCC) e o índice de
 # intensidade que deveria explicar a quebra entre os municípios
 SAFRAS_EVENTO = {"geada 1994": [1995], "geada 2000": [2001], "seca 2014": [2014, 2015], "geada 2021": [2022]}
+GEADA_MODIS = ["LST_Min_Inverno_t1", "Frac_Cafe_LST_abaixo_0_t1", "Frac_Cafe_LST_abaixo_m3_t1",
+               "Noites_LST_abaixo_0_t1"]          # r7; só a partir do inverno de 2000
 INTENSIDADE = {
     "geada 1994": ["GD_Geada_Inverno_t1", "Dias_Abaixo_1C_Inverno_t1", "Tmin_Abs_Inverno_Risco_Geada_t1"],
-    "geada 2000": ["GD_Geada_Inverno_t1", "Dias_Abaixo_1C_Inverno_t1", "Tmin_Abs_Inverno_Risco_Geada_t1"],
+    "geada 2000": ["GD_Geada_Inverno_t1", "Dias_Abaixo_1C_Inverno_t1", "Tmin_Abs_Inverno_Risco_Geada_t1"]
+    + GEADA_MODIS,
     "seca 2014": ["DEF_Expansao_Graos", "DEF_Florada", "Max_Dias_Secos_Florada_t1", "Dias_Tmax_34_Enchimento"],
-    "geada 2021": ["GD_Geada_Inverno_t1", "Dias_Abaixo_1C_Inverno_t1", "Tmin_Abs_Inverno_Risco_Geada_t1"],
+    "geada 2021": ["GD_Geada_Inverno_t1", "Dias_Abaixo_1C_Inverno_t1", "Tmin_Abs_Inverno_Risco_Geada_t1"]
+    + GEADA_MODIS,
 }
+ALTITUDE = ["Alt_Media", "Alt_DP"]                 # r7
 PARES_SENSORES = {"L7->L8": ("L7", "L8", list(range(2014, 2023))),
                   "L5->L7": ("L5", "L7", [a for a in range(2000, 2012) if a != 2003])}
 
@@ -194,7 +199,21 @@ def montar_base(pasta, min_safras, area_min):
         calib += c
         df = df.merge(serie, on=["Ano", "codigo"], how="left")
 
+    if (pasta / "altitude_cafe.csv").exists():
+        df = df.merge(pd.read_csv(pasta / "altitude_cafe.csv")[["codigo"] + ALTITUDE], on="codigo", how="left")
+        print("  com altitude da área de café (r7)")
+    if (pasta / "lst_inverno.csv").exists():
+        lst = pd.read_csv(pasta / "lst_inverno.csv")
+        cols = [c[:-3] for c in GEADA_MODIS]
+        lst = lst[["codigo", "Ano"] + cols].assign(Ano=lst.Ano + 1).rename(columns={c: c + "_t1" for c in cols})
+        df = df.merge(lst, on=["codigo", "Ano"], how="left")
+        print("  com geada no MODIS (r7), safras", int(lst.Ano.min()), "em diante")
+    if (pasta / "municipios.csv").exists():
+        df = df.merge(pd.read_csv(pasta / "municipios.csv")[["codigo", "microrregiao"]], on="codigo", how="left")
+
     completas = CONTROLES + CLIMA + EVENTOS + indice("NDVI") + indice("EVI") + ["Rendimento_kg_ha"]
+    if "Alt_Media" in df:
+        completas += ALTITUDE
     base = df.dropna(subset=completas).reset_index(drop=True)
     perdidas = df[df.Ano >= 1989].dropna(subset=["Rendimento_kg_ha"])
     print(f"Base: {len(base)} linhas ({base.codigo.nunique()} municípios, safras {base.Ano.min()}-{base.Ano.max()}); "
@@ -216,8 +235,11 @@ def prever(base, variaveis, divisor, grupos, grade):
     return pred
 
 
-def cenarios():
+def cenarios(base):
     c = {"C1": CONTROLES, "C2": CONTROLES + CLIMA, "C2E": CONTROLES + CLIMA + EVENTOS}
+    if "Alt_Media" in base:
+        c["C1A"] = CONTROLES + ALTITUDE
+        c["C2A"] = CONTROLES + CLIMA + ALTITUDE
     for p in ["NDVI", "EVI"]:
         c[f"C3_{p}"] = CONTROLES + indice(p)
         c[f"C4_{p}"] = CONTROLES + CLIMA + indice(p)
@@ -231,6 +253,12 @@ def avaliar(base, grade):
     y = base.Rendimento_kg_ha.values
     validacoes = {"kfold": (KFold(n_splits=5, shuffle=True, random_state=SEMENTE), None),
                   "safra_fora": (GroupKFold(n_splits=min(7, base.Ano.nunique())), base.Ano.values)}
+    if "microrregiao" in base and base.microrregiao.nunique() >= 3:
+        # Microrregião inteira fora: o modelo serve para municípios que nunca viu?
+        validacoes["microrregiao_fora"] = (GroupKFold(n_splits=base.microrregiao.nunique()),
+                                           base.microrregiao.values)
+    escolhidas = opcao("--validacoes", ",".join(validacoes), str).split(",")
+    validacoes = {k: v for k, v in validacoes.items() if k in escolhidas}
     linhas, testes, previsoes = [], [], base[["codigo", "Municipio", "Ano", "Rendimento_kg_ha"]].copy()
     persist = base.media_movel_3anos.values
     for val in validacoes:
@@ -238,7 +266,7 @@ def avaliar(base, grade):
                        "MAE_safras_evento": round(np.mean(np.abs(y - persist)[no_evento]) / KG_POR_SACA, 2)})
     for val, (divisor, grupos) in validacoes.items():
         erros = {}
-        for nome, vars_ in cenarios().items():
+        for nome, vars_ in cenarios(base).items():
             pred = prever(base, vars_, divisor, grupos, grade)
             previsoes[f"{nome}_{val}"] = pred.round(1)
             erros[nome] = np.abs(y - pred)
@@ -250,6 +278,8 @@ def avaliar(base, grade):
                 + [par for p in ["NDVI", "EVI"]
                    for par in [("C1", f"C3_{p}"), ("C2", f"C4_{p}"), (f"C4_{p}", f"C5_{p}"), ("C2E", f"C5_{p}")]]
                 + [(f"{c}_NDVI", f"{c}_EVI") for c in ["C3", "C4", "C5"]])
+        if "C1A" in erros:
+            comp += [("C1", "C1A"), ("C2", "C2A")]
         bloco = []
         for a, b in comp:
             p_obs, p_safra, melhores, n = wilcoxon_obs_e_safra(erros[a], erros[b], base.Ano.values)
@@ -268,6 +298,22 @@ def avaliar(base, grade):
 # ---------------------------------------------------------------------------
 # 5: intensidade x dano
 # ---------------------------------------------------------------------------
+def parcial_altitude(ok, var, medida):
+    """Spearman parcial: tira a altitude dos postos das duas variáveis e correlaciona os resíduos."""
+    if "Alt_Media" not in ok or len(ok) < 8:
+        return {}
+    r = ok.rank()
+    resid = {}
+    for c in (var, medida):
+        b = np.polyfit(r.Alt_Media, r[c], 1)
+        resid[c] = r[c] - np.polyval(b, r.Alt_Media)
+    rho = float(np.corrcoef(resid[var], resid[medida])[0, 1])
+    n = len(ok)
+    t = rho * np.sqrt((n - 3) / max(1e-12, 1 - rho ** 2))
+    from scipy.stats import t as dist_t
+    return {"rho_parcial_altitude": round(rho, 3), "p_parcial": round(float(2 * dist_t.sf(abs(t), n - 3)), 4)}
+
+
 def intensidade_dano(base, previsoes=None):
     """Spearman entre a intensidade do evento e o dano, entre os municípios de cada safra de evento.
 
@@ -291,7 +337,9 @@ def intensidade_dano(base, previsoes=None):
             for safra in safras:
                 sub = base[base.Ano == safra]
                 for var in INTENSIDADE[evento]:
-                    ok = sub[[var, medida]].dropna()
+                    if var not in sub:
+                        continue
+                    ok = sub[[var, medida] + (["Alt_Media"] if "Alt_Media" in sub else [])].dropna()
                     if len(ok) < 5 or ok[var].nunique() < 3:
                         continue
                     rho, pv = spearmanr(ok[var], ok[medida])
@@ -300,7 +348,8 @@ def intensidade_dano(base, previsoes=None):
                                    "p": round(float(pv), 4),
                                    "intensidade_min": round(float(ok[var].min()), 2),
                                    "intensidade_max": round(float(ok[var].max()), 2),
-                                   "dano_medio_pct": round(float(ok[medida].mean()) * 100, 1)})
+                                   "dano_medio_pct": round(float(ok[medida].mean()) * 100, 1),
+                                   **parcial_altitude(ok, var, medida)})
     d = pd.DataFrame(linhas)
     if not d.empty:
         d["p_holm"] = d.groupby("medida_dano").p.transform(lambda s: holm(s.values).round(4))

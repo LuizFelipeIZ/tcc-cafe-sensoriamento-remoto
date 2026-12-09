@@ -204,6 +204,15 @@ def main():
             arq_tcc = f"{idx.lower()}_landsat_por_sensor_1989_2023.csv"
             conf += conferir(f"{idx} por sensor", t, arq_tcc, chaves=("Municipio", "Ano", "Sensor"))
 
+    # Altitude e geada no MODIS (r7), se já exportadas
+    for arq, saida in [(f"{NOME_CURTO}_altitude_cafe.csv", "altitude_cafe.csv"),
+                       (f"{NOME_CURTO}_lst_inverno.csv", "lst_inverno.csv")]:
+        if (pasta / arq).exists():
+            t = pd.read_csv(pasta / arq)
+            t.insert(1, "Municipio", t.codigo.map(nomes))
+            t.to_csv(PASTA / saida, index=False)
+            print(f"  Salvo: dados/{NOME_CURTO}/{saida} ({len(t)} linhas)")
+
     if ARQ_PRODUCAO.exists():
         conf += conferir("produção (PAM)", pd.read_csv(ARQ_PRODUCAO), "producao_ibge_pam_1988_2023.csv")
 
