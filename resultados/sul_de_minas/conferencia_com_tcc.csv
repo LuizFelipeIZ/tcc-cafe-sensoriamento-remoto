@@ -1,0 +1,28 @@
+arquivo,variavel,N,r,media_tcc,media_regional,dif_media,dif_abs_media
+clima (janelas do ano civil),Tmin_Abs,360,1.0,6.599,6.614,0.015,0.025
+clima (janelas do ano civil),Precip_Anual,360,0.999,1694.13,1692.946,-1.184,9.115
+clima (janelas do ano civil),Dias_Abaixo_3C,360,1.0,0.053,0.053,0.0,0.0
+clima (janelas do ano civil),Precip_Florada,360,1.0,440.533,440.651,0.118,2.362
+clima (janelas do ano civil),Tmin_Abs_Florada,360,1.0,11.457,11.469,0.012,0.018
+clima (janelas do ano civil),Precip_Inverno_Risco_Geada,360,1.0,74.721,74.643,-0.079,0.443
+clima (janelas do ano civil),Tmin_Abs_Inverno_Risco_Geada,360,1.0,6.862,6.877,0.014,0.026
+clima (enchimento dez-abr),Precip_Enchimento_Graos,360,0.999,1128.248,1127.061,-1.187,7.335
+clima (enchimento dez-abr),Tmin_Abs_Enchimento_Graos,360,1.0,12.858,12.872,0.015,0.024
+balanço hídrico (área x sede),DEF_Florada,360,0.966,27.46,23.429,-4.031,5.341
+balanço hídrico (área x sede),DEF_Expansao_Graos,360,0.929,1.115,0.699,-0.416,0.502
+balanço hídrico (área x sede),Tmax_Expansao_Graos,360,0.815,26.69,26.405,-0.285,0.486
+NDVI por sensor,NDVI_Vigor_Maximo,570,1.0,0.8,0.8,-0.0,0.001
+NDVI por sensor,NDVI_Estresse_Maximo,570,0.998,0.545,0.545,0.0,0.002
+NDVI por sensor,NDVI_Florada,546,0.997,0.596,0.597,0.0,0.001
+NDVI por sensor,N_obs_medio_pixel,570,0.935,13.663,14.202,0.539,0.555
+NDVI por sensor,N_imagens,570,0.806,65.456,183.368,117.912,117.912
+NDVI por sensor,NDVI_Amplitude,570,0.997,0.255,0.255,-0.0,0.001
+EVI por sensor,EVI_Vigor_Maximo,570,0.999,0.596,0.596,-0.0,0.001
+EVI por sensor,EVI_Estresse_Maximo,570,0.998,0.334,0.334,-0.0,0.001
+EVI por sensor,EVI_Florada,546,0.995,0.391,0.391,0.0,0.001
+EVI por sensor,N_obs_medio_pixel,570,0.935,13.672,14.202,0.53,0.563
+EVI por sensor,N_imagens,570,0.806,65.456,183.368,117.912,117.912
+EVI por sensor,EVI_Amplitude,570,0.999,0.263,0.263,-0.0,0.001
+produção (PAM),Area_Colhida_ha,360,1.0,5472.567,5472.567,0.0,0.0
+produção (PAM),Producao_t,360,1.0,7499.214,7499.214,0.0,0.0
+produção (PAM),Rendimento_kg_ha,360,1.0,1343.381,1343.381,0.0,0.0

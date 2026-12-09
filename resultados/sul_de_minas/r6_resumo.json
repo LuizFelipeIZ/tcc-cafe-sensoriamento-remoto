@@ -1,0 +1,135 @@
+{
+ "regiao": "sul_de_minas",
+ "N": 3330,
+ "municipios": 90,
+ "safras": [
+  1989,
+  2025
+ ],
+ "min_safras": 30,
+ "area_min_ha": 500.0,
+ "grade_rapida": false,
+ "rendimento_medio_sacas_ha": 22.96,
+ "metricas": {
+  "kfold | Persistencia M(t)": {
+   "MAE": 5.76,
+   "RMSE": 7.92,
+   "R2": 0.063,
+   "MAE_safras_evento": 5.4
+  },
+  "safra_fora | Persistencia M(t)": {
+   "MAE": 5.76,
+   "RMSE": 7.92,
+   "R2": 0.063,
+   "MAE_safras_evento": 5.4
+  },
+  "kfold | C1": {
+   "MAE": 5.02,
+   "RMSE": 6.86,
+   "R2": 0.296,
+   "MAE_safras_evento": 4.88
+  },
+  "kfold | C2": {
+   "MAE": 4.78,
+   "RMSE": 6.62,
+   "R2": 0.345,
+   "MAE_safras_evento": 4.61
+  },
+  "kfold | C2E": {
+   "MAE": 4.75,
+   "RMSE": 6.6,
+   "R2": 0.349,
+   "MAE_safras_evento": 4.6
+  },
+  "kfold | C3_NDVI": {
+   "MAE": 4.94,
+   "RMSE": 6.78,
+   "R2": 0.313,
+   "MAE_safras_evento": 4.88
+  },
+  "kfold | C4_NDVI": {
+   "MAE": 4.77,
+   "RMSE": 6.61,
+   "R2": 0.346,
+   "MAE_safras_evento": 4.6
+  },
+  "kfold | C5_NDVI": {
+   "MAE": 4.75,
+   "RMSE": 6.59,
+   "R2": 0.351,
+   "MAE_safras_evento": 4.58
+  },
+  "kfold | C3_EVI": {
+   "MAE": 4.94,
+   "RMSE": 6.77,
+   "R2": 0.314,
+   "MAE_safras_evento": 4.84
+  },
+  "kfold | C4_EVI": {
+   "MAE": 4.76,
+   "RMSE": 6.62,
+   "R2": 0.345,
+   "MAE_safras_evento": 4.58
+  },
+  "kfold | C5_EVI": {
+   "MAE": 4.75,
+   "RMSE": 6.61,
+   "R2": 0.348,
+   "MAE_safras_evento": 4.58
+  },
+  "safra_fora | C1": {
+   "MAE": 6.2,
+   "RMSE": 8.13,
+   "R2": 0.012,
+   "MAE_safras_evento": 5.36
+  },
+  "safra_fora | C2": {
+   "MAE": 5.83,
+   "RMSE": 7.93,
+   "R2": 0.06,
+   "MAE_safras_evento": 6.14
+  },
+  "safra_fora | C2E": {
+   "MAE": 5.9,
+   "RMSE": 8.01,
+   "R2": 0.041,
+   "MAE_safras_evento": 6.32
+  },
+  "safra_fora | C3_NDVI": {
+   "MAE": 6.05,
+   "RMSE": 7.99,
+   "R2": 0.046,
+   "MAE_safras_evento": 5.58
+  },
+  "safra_fora | C4_NDVI": {
+   "MAE": 5.82,
+   "RMSE": 7.89,
+   "R2": 0.07,
+   "MAE_safras_evento": 5.93
+  },
+  "safra_fora | C5_NDVI": {
+   "MAE": 5.83,
+   "RMSE": 7.9,
+   "R2": 0.067,
+   "MAE_safras_evento": 5.9
+  },
+  "safra_fora | C3_EVI": {
+   "MAE": 6.08,
+   "RMSE": 8.0,
+   "R2": 0.044,
+   "MAE_safras_evento": 5.63
+  },
+  "safra_fora | C4_EVI": {
+   "MAE": 5.84,
+   "RMSE": 7.9,
+   "R2": 0.066,
+   "MAE_safras_evento": 6.25
+  },
+  "safra_fora | C5_EVI": {
+   "MAE": 5.88,
+   "RMSE": 7.96,
+   "R2": 0.053,
+   "MAE_safras_evento": 6.31
+  }
+ }
+}

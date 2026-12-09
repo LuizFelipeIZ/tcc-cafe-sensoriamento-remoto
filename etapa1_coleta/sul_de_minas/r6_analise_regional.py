@@ -36,6 +36,7 @@ Como rodar
     python etapa1_coleta/sul_de_minas/r6_analise_regional.py
     python etapa1_coleta/sul_de_minas/r6_analise_regional.py --area-min 1000 --min-safras 33
     python etapa1_coleta/sul_de_minas/r6_analise_regional.py --rapido     # grade menor, para testar
+    python etapa1_coleta/sul_de_minas/r6_analise_regional.py --so-intensidade   # refaz só o item 5
 
 Saídas em resultados/sul_de_minas/:
     r6_resumo.json, r6_metricas.csv, r6_wilcoxon.csv, r6_intensidade_dano.csv,
@@ -267,22 +268,43 @@ def avaliar(base, grade):
 # ---------------------------------------------------------------------------
 # 5: intensidade x dano
 # ---------------------------------------------------------------------------
-def intensidade_dano(base):
+def intensidade_dano(base, previsoes=None):
+    """Spearman entre a intensidade do evento e o dano, entre os municípios de cada safra de evento.
+
+    Duas medidas de dano:
+      quebra_relativa  Y(t)/M(t) - 1: simples, mas mistura o evento com a fase do ciclo bienal;
+      residuo_C1       Y(t)/previsão do C1 com a safra fora - 1: o quanto a safra ficou abaixo do
+                       que o histórico do município (bienalidade e tendência) previa, sem ter visto
+                       aquela safra. Isola melhor o efeito do evento.
+    p ajustado por Holm dentro de cada medida.
+    """
+    base = base.copy()
+    medidas = ["quebra_relativa"]
+    if previsoes is not None and "C1_safra_fora" in previsoes:
+        p = previsoes[["codigo", "Ano", "C1_safra_fora"]]
+        base = base.merge(p, on=["codigo", "Ano"], how="left")
+        base["residuo_C1"] = base.Rendimento_kg_ha / base.C1_safra_fora - 1
+        medidas.append("residuo_C1")
     linhas = []
-    for evento, safras in SAFRAS_EVENTO.items():
-        for safra in safras:
-            sub = base[base.Ano == safra]
-            for var in INTENSIDADE[evento]:
-                ok = sub[[var, "quebra_relativa"]].dropna()
-                if len(ok) < 5 or ok[var].nunique() < 3:
-                    continue
-                rho, p = spearmanr(ok[var], ok.quebra_relativa)
-                linhas.append({"evento": evento, "safra": safra, "variavel": var, "N_municipios": len(ok),
-                               "rho_spearman": round(float(rho), 3), "p": round(float(p), 4),
-                               "intensidade_min": round(float(ok[var].min()), 2),
-                               "intensidade_max": round(float(ok[var].max()), 2),
-                               "quebra_media_pct": round(float(ok.quebra_relativa.mean()) * 100, 1)})
-    return pd.DataFrame(linhas)
+    for medida in medidas:
+        for evento, safras in SAFRAS_EVENTO.items():
+            for safra in safras:
+                sub = base[base.Ano == safra]
+                for var in INTENSIDADE[evento]:
+                    ok = sub[[var, medida]].dropna()
+                    if len(ok) < 5 or ok[var].nunique() < 3:
+                        continue
+                    rho, pv = spearmanr(ok[var], ok[medida])
+                    linhas.append({"medida_dano": medida, "evento": evento, "safra": safra, "variavel": var,
+                                   "N_municipios": len(ok), "rho_spearman": round(float(rho), 3),
+                                   "p": round(float(pv), 4),
+                                   "intensidade_min": round(float(ok[var].min()), 2),
+                                   "intensidade_max": round(float(ok[var].max()), 2),
+                                   "dano_medio_pct": round(float(ok[medida].mean()) * 100, 1)})
+    d = pd.DataFrame(linhas)
+    if not d.empty:
+        d["p_holm"] = d.groupby("medida_dano").p.transform(lambda s: holm(s.values).round(4))
+    return d
 
 
 def relatorio(resumo, met, wil, dano, calib):
@@ -305,9 +327,10 @@ def relatorio(resumo, met, wil, dano, calib):
           "## Comparações (Wilcoxon por safra, ajuste de Holm)\n",
           "`dif_MAE_B_menos_A` negativo = B erra menos. Significativo se `p_safra_holm` < 0,05.\n", tab(wil),
           "## Intensidade do evento x quebra entre municípios\n",
-          "Spearman entre o índice de intensidade e a quebra relativa Y(t)/M(t) - 1 na safra afetada. "
-          "Para geada e seca espera-se rho negativo (mais intensidade, mais quebra); para a temperatura mínima, "
-          "positivo.\n", tab(dano),
+          "Spearman entre o índice de intensidade e o dano na safra afetada. `quebra_relativa` = Y(t)/M(t) - 1; "
+          "`residuo_C1` = Y(t)/previsão do C1 com a safra fora - 1 (tira a fase do ciclo bienal e a tendência). "
+          "Para graus-dia de geada, dias frios e déficit espera-se rho negativo (mais intensidade, mais dano); "
+          "para a temperatura mínima, positivo. `p_holm` ajusta pelos testes de cada medida.\n", tab(dano),
           "## Calibração entre sensores (RMA, todos os municípios)\n", tab(calib)]
     (SAIDA / "RELATORIO_REGIONAL.md").write_text("\n".join(md), encoding="utf-8")
 
@@ -319,12 +342,20 @@ def main():
     grade = {"n_estimators": [100], "max_depth": [5], "min_samples_split": [5]} if "--rapido" in sys.argv else GRADE
     SAIDA.mkdir(parents=True, exist_ok=True)
 
+    if "--so-intensidade" in sys.argv:
+        # Refaz só a análise intensidade x dano, com a base e as previsões de uma rodada anterior
+        base = pd.read_csv(pasta / "base_modelagem_regional.csv")
+        prev = pd.read_csv(SAIDA / "r6_previsoes.csv")
+        dano = intensidade_dano(base, prev)
+        dano.to_csv(SAIDA / "r6_intensidade_dano.csv", index=False)
+        print(dano.to_string(index=False))
+        return
     base, sel, calib = montar_base(pasta, min_safras, area_min)
     base.to_csv(pasta / "base_modelagem_regional.csv", index=False)
     sel.reset_index().to_csv(SAIDA / "r6_municipios_escolhidos.csv", index=False)
     print("\nCenários:")
     met, wil, prev = avaliar(base, grade)
-    dano = intensidade_dano(base)
+    dano = intensidade_dano(base, prev)
 
     resumo = {"regiao": NOME_CURTO, "N": len(base), "municipios": int(base.codigo.nunique()),
               "safras": [int(base.Ano.min()), int(base.Ano.max())], "min_safras": min_safras,
@@ -344,7 +375,8 @@ def main():
     print(f"\nSalvo em resultados/{NOME_CURTO}/ (veja RELATORIO_REGIONAL.md)")
     if not dano.empty:
         print("\nIntensidade x quebra (Spearman entre municípios):")
-        print(dano[["evento", "safra", "variavel", "N_municipios", "rho_spearman", "p"]].to_string(index=False))
+        print(dano[["medida_dano", "evento", "safra", "variavel", "N_municipios", "rho_spearman", "p", "p_holm"]]
+              .to_string(index=False))
 
 
 if __name__ == "__main__":

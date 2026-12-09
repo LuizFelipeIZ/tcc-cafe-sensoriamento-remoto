@@ -1,0 +1,14 @@
+evento,safra,variavel,N_municipios,rho_spearman,p,intensidade_min,intensidade_max,quebra_media_pct
+geada 1994,1995,GD_Geada_Inverno_t1,90,0.04,0.707,0.0,5.4,-19.7
+geada 1994,1995,Dias_Abaixo_1C_Inverno_t1,90,0.033,0.7542,0.0,2.0,-19.7
+geada 1994,1995,Tmin_Abs_Inverno_Risco_Geada_t1,90,-0.044,0.6786,0.38,5.78,-19.7
+geada 2000,2001,GD_Geada_Inverno_t1,90,0.072,0.498,0.0,1.38,-7.7
+geada 2000,2001,Tmin_Abs_Inverno_Risco_Geada_t1,90,-0.226,0.032,1.62,7.6,-7.7
+seca 2014,2014,DEF_Expansao_Graos,90,-0.011,0.9152,0.0,59.55,-10.2
+seca 2014,2014,DEF_Florada,90,0.282,0.007,0.0,26.12,-10.2
+seca 2014,2015,DEF_Expansao_Graos,90,-0.283,0.0068,0.0,8.39,-5.6
+seca 2014,2015,DEF_Florada,90,-0.256,0.0148,2.97,141.44,-5.6
+seca 2014,2015,Max_Dias_Secos_Florada_t1,90,-0.146,0.1684,16.0,21.0,-5.6
+seca 2014,2015,Dias_Tmax_34_Enchimento,90,0.112,0.2944,0.0,3.0,-5.6
+geada 2021,2022,GD_Geada_Inverno_t1,90,0.236,0.0252,0.0,4.08,-21.8
+geada 2021,2022,Tmin_Abs_Inverno_Risco_Geada_t1,90,-0.35,0.0007,0.98,6.55,-21.8
