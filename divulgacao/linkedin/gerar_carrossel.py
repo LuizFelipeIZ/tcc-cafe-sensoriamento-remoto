@@ -146,6 +146,26 @@ def svg_municipios():
     return "".join(out)
 
 
+def svg_2022():
+    itens = [("Produtividade, real", t3.loc[2022, "Real"], CAFE),
+             ("Média das 3, safras anteriores", t3.loc[2022, "Persistência"], CINZA),
+             ("Modelo, safra em curso*", t3.loc[2022, "C4"], FOLHA),
+             ("Modelo, antes da colheita**", t3.loc[2022, "C6"], OURO)]
+    W, H, mt, mb = 880, 540, 50, 90
+    y = lambda v: mt + (1 - v / 30) * (H - mt - mb)
+    out = [f'<svg viewBox="0 0 {W} {H}" width="{W}" height="{H}">']
+    out.append(f'<line x1="0" x2="{W}" y1="{y(0)}" y2="{y(0)}" stroke="{GRADE}" stroke-width="2"/>')
+    bw = 160
+    for k, (rot, v, cor) in enumerate(itens):
+        xx = 25 + k * 215
+        out.append(f'<rect x="{xx}" y="{y(v):.1f}" width="{bw}" height="{y(0)-y(v):.1f}" rx="6" fill="{cor}"/>')
+        out.append(f'<text x="{xx+bw/2}" y="{y(v)-14:.1f}" text-anchor="middle" class="val" fill="{cor}">{fmt(v)}</text>')
+        for j, parte in enumerate(rot.split(", ")):
+            out.append(f'<text x="{xx+bw/2}" y="{y(0)+36+j*26}" text-anchor="middle" class="lab2">{parte}</text>')
+    out.append("</svg>")
+    return "".join(out)
+
+
 ev_svg, ev_leg = svg_eventos()
 reducao = (1 - MAE["C1 Base"] / MAE_M) * 100
 
@@ -168,34 +188,26 @@ laminas.append(f"""
 <h2>Produtividade média da região, em sacas por hectare</h2>
 <div class="card">{svg_serie()}
 <div class="nota">Média dos 10 municípios da microrregião de São Sebastião do Paraíso (IBGE, PAM). Faixas: safras após geada (vermelho) e após a seca de 2014 (dourado).</div></div>
-<p class="txt">A variação de uma safra para outra mistura bienalidade, clima e manejo. O trabalho tentou separar a parte do clima usando dados públicos.</p>
+<p class="txt">As maiores quedas da série vieram de geada e de seca na florada. Com eventos assim mais frequentes, a produtividade fica menos previsível a partir do histórico.</p>
 """)
 
 laminas.append(f"""
-<h2>Fases do ciclo usadas no modelo e o peso de cada uma</h2>
+<h2>Quando o clima define a safra</h2>
 <div class="tl">
   <div class="fase" style="background:#E9EEF3"><em>jun–ago, ano anterior</em><b>Inverno</b><span>risco de geada e indução floral</span><strong>33%</strong></div>
   <div class="fase" style="background:#FBEFD8"><em>set–nov, ano anterior</em><b>Florada</b><span>chuva e temperatura no pegamento</span><strong>44%</strong></div>
   <div class="fase" style="background:#E3EFE4"><em>dez–abr</em><b>Enchimento</b><span>água e calor na granação</span><strong>23%</strong></div>
   <div class="fase" style="background:#EFE6DA"><em>mai–jul</em><b>Colheita</b><span>produtividade registrada pelo IBGE</span><strong>&nbsp;</strong></div>
 </div>
-<p class="txt">Percentual de cada fase na importância (MDI) das variáveis climáticas do Random Forest. Como a florada e o inverno que formam a safra acontecem no ano anterior, a base foi montada por ano agrícola, com essas janelas defasadas.</p>
-<p class="nota2">Clima: ERA5-Land, só sobre a área de café do MapBiomas. NDVI: Landsat 5, 7 e 8, só nos pixels de café, com os sensores harmonizados.</p>
+<p class="txt">O inverno e a florada que formam a safra acontecem no ano anterior à colheita. Isso dá uma janela de meses para estimar a perda antes de ela aparecer no terreiro.</p>
+<p class="nota2">Percentuais: peso de cada fase entre as variáveis de clima no Random Forest (importância MDI). Clima do ERA5-Land sobre as áreas de café do MapBiomas.</p>
 """)
 
 laminas.append(f"""
-<h2>Erro médio absoluto dos modelos (sacas/ha)</h2>
-<div class="card">{svg_mae()}
-<div class="nota">350 observações (10 municípios × 35 safras), validação cruzada aninhada. Persistência = média das três safras anteriores.</div></div>
-<p class="txt">Todos os cenários erraram menos que a persistência (p de 0,003 a 0,029 no teste por safra). Entre eles, a diferença não foi significativa: incluir clima e NDVI não melhorou o modelo feito só com tendência e bienalidade.</p>
-<p class="txt">Com a safra inteira fora do treino, o erro subiu para {fmt(MAE_FORA,2)}, próximo da persistência.</p>
-""")
-
-laminas.append(f"""
-<h2>Safras após as geadas de 1994 e 2021 (sacas/ha)</h2>
-<div class="card">{ev_svg}<div class="leg">{ev_leg}</div>
-<div class="nota">Média dos 10 municípios.</div></div>
-<p class="txt">Nas duas safras, os modelos ficaram mais perto do valor real que a persistência. Em 1995, o modelo com NDVI foi o mais próximo. Em 2022, todos deram praticamente o mesmo valor, o que indica que o acerto veio dos outros municípios da mesma safra no treino, e não do clima.</p>
+<h2>Safra de 2022, depois da geada de julho de 2021 (sacas/ha)</h2>
+<div class="card">{svg_2022()}
+<div class="nota">Média dos 10 municípios. *Random Forest com clima e NDVI, treinado com os outros municípios da mesma safra. **Previsor de geada treinado só com as safras anteriores.</div></div>
+<p class="txt">Quando já conhecia a safra dos municípios vizinhos, o modelo acertou a queda. Prevendo antes da colheita, só com o passado, ficou perto da média histórica. Com poucas geadas na série, o modelo ainda não tem exemplos suficientes para aprender o dano.</p>
 """)
 
 TOTAL = len(laminas)
