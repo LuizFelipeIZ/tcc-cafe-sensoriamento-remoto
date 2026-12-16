@@ -164,111 +164,44 @@ def lamina(n, total, corpo, fundo=PAPEL, escuro=False):
 laminas = []
 
 laminas.append(f"""
-<div class="kicker claro">Café · clima · dados públicos</div>
-<h1 class="capa">A safra de café de 2022 começou a ser decidida no inverno de 2021.</h1>
-<p class="sub claro">35 safras, 10 municípios do Sul de Minas, clima por fase do cafeeiro, imagens de satélite e Random Forest.<br><br>
-O que os dados públicos conseguem (e o que ainda não conseguem) dizer sobre o café num clima que está mudando.</p>
-<div class="selo">Microrregião de São Sebastião do Paraíso · MG · 1989–2023</div>
-""")
-
-laminas.append(f"""
-<div class="kicker">O problema</div>
-<h2>Uma safra pode perder um terço da produtividade de um ano para o outro.</h2>
+<div class="titulo-trab">Clima, NDVI e produtividade do café arábica em 10 municípios do Sul de Minas (1989–2023)</div>
+<h2>Produtividade média da região, em sacas por hectare</h2>
 <div class="card">{svg_serie()}
-<div class="nota">Produtividade média dos 10 municípios, em sacas/ha (IBGE, PAM). Faixas: safras após geada (vermelho) e seca (dourado).</div></div>
-<p class="txt">A queda vem da soma de <b>bienalidade</b> (alternância de carga), <b>clima</b> (geada, seca na florada) e <b>manejo</b>. Separar uma coisa da outra é o primeiro passo para saber onde agir.</p>
+<div class="nota">Média dos 10 municípios da microrregião de São Sebastião do Paraíso (IBGE, PAM). Faixas: safras após geada (vermelho) e após a seca de 2014 (dourado).</div></div>
+<p class="txt">A variação de uma safra para outra mistura bienalidade, clima e manejo. O trabalho tentou separar a parte do clima usando dados públicos.</p>
 """)
 
 laminas.append(f"""
-<div class="kicker">Por que modelar</div>
-<h2>Errar a estimativa da safra é errar para onde o recurso vai.</h2>
-<div class="fluxo">
-  <div class="origem">Eventos climáticos mais frequentes e intensos<br><small>geadas, secas na florada, calor no enchimento</small></div>
-  <div class="seta">↓</div>
-  <div class="origem verde">Estimativa antecipada e regional da safra<br><small>qual município, qual fase, quanto caiu</small></div>
-  <div class="seta">↓</div>
-  <div class="grade4">
-    <div><b>Crédito e custeio</b><span>prazos e renegociação ajustados à perda real</span></div>
-    <div><b>Seguro rural</b><span>preço do risco e indenização baseados em dado, não em média</span></div>
-    <div><b>Cooperativas</b><span>armazenagem, logística e comercialização planejadas</span></div>
-    <div><b>Assistência técnica</b><span>irrigação, cultivares e manejo onde o risco é maior</span></div>
-  </div>
-</div>
-<p class="txt">Adaptação às mudanças climáticas passa por <b>priorizar</b>: com recurso limitado, a pergunta é onde e quando ele faz mais diferença.</p>
-""")
-
-laminas.append(f"""
-<div class="kicker">Agronomia antes do algoritmo</div>
-<h2>O clima que forma a safra acontece no ano anterior à colheita.</h2>
+<h2>Fases do ciclo usadas no modelo e o peso de cada uma</h2>
 <div class="tl">
-  <div class="fase" style="background:#E9EEF3"><em>jun–ago · ano anterior</em><b>Inverno</b><span>risco de geada, repouso e indução floral</span><strong>33%</strong></div>
-  <div class="fase" style="background:#FBEFD8"><em>set–nov · ano anterior</em><b>Florada</b><span>chuva e temperatura definem o pegamento</span><strong>44%</strong></div>
-  <div class="fase" style="background:#E3EFE4"><em>dez–abr</em><b>Enchimento</b><span>água e calor definem peso e qualidade do grão</span><strong>23%</strong></div>
-  <div class="fase" style="background:#EFE6DA"><em>mai–jul</em><b>Colheita</b><span>a produtividade que o IBGE registra</span><strong>&nbsp;</strong></div>
+  <div class="fase" style="background:#E9EEF3"><em>jun–ago, ano anterior</em><b>Inverno</b><span>risco de geada e indução floral</span><strong>33%</strong></div>
+  <div class="fase" style="background:#FBEFD8"><em>set–nov, ano anterior</em><b>Florada</b><span>chuva e temperatura no pegamento</span><strong>44%</strong></div>
+  <div class="fase" style="background:#E3EFE4"><em>dez–abr</em><b>Enchimento</b><span>água e calor na granação</span><strong>23%</strong></div>
+  <div class="fase" style="background:#EFE6DA"><em>mai–jul</em><b>Colheita</b><span>produtividade registrada pelo IBGE</span><strong>&nbsp;</strong></div>
 </div>
-<p class="txt">Percentuais: participação de cada fase na importância (MDI) das variáveis climáticas no Random Forest. A <b>florada do ano anterior</b> foi a fase que o modelo mais usou, estável nos 5 modelos da validação (41% a 51%).</p>
-<p class="txt">Por isso a base foi montada no <b>ano agrícola</b>, com janelas defasadas, e não no ano civil.</p>
+<p class="txt">Percentual de cada fase na importância (MDI) das variáveis climáticas do Random Forest. Como a florada e o inverno que formam a safra acontecem no ano anterior, a base foi montada por ano agrícola, com essas janelas defasadas.</p>
+<p class="nota2">Clima: ERA5-Land, só sobre a área de café do MapBiomas. NDVI: Landsat 5, 7 e 8, só nos pixels de café, com os sensores harmonizados.</p>
 """)
 
 laminas.append(f"""
-<div class="kicker">Como foi feito</div>
-<h2>Só dados públicos, abertos e reprodutíveis.</h2>
-<div class="pipe">
-  <div><b>IBGE · PAM</b><span>produtividade municipal, 1988–2023 · 350 observações</span></div>
-  <div><b>ERA5-Land</b><span>chuva e temperatura mínima por fase, só sobre a área de café</span></div>
-  <div><b>Landsat 5, 7 e 8 + MapBiomas</b><span>NDVI só nos pixels de café; sensores harmonizados (regressão RMA)</span></div>
-</div>
-<div class="seta">↓ Google Earth Engine + Python</div>
-<div class="pipe um"><div class="verde"><b>Random Forest · 6 cenários</b><span>tendência + bienalidade · + clima · + NDVI · completo · previsores de seca e de geada</span></div></div>
-<div class="seta">↓</div>
-<div class="pipe um"><div><b>Validação rigorosa</b><span>validação cruzada aninhada, safra inteira fora do treino, janela expansiva (só o passado prevê o futuro) e teste por safra</span></div></div>
-""")
-
-laminas.append(f"""
-<div class="kicker">Resultado 1</div>
-<h2>O modelo errou {reducao:.0f}% menos que a média histórica.</h2>
+<h2>Erro médio absoluto dos modelos (sacas/ha)</h2>
 <div class="card">{svg_mae()}
-<div class="nota">Erro médio absoluto (MAE) em sacas/ha, 350 observações. Diferença contra a persistência significativa no teste por safra (p de 0,003 a 0,029).</div></div>
-<div class="destaque">Em <b>9 de 10 municípios</b> o modelo completo errou menos que a média histórica: de −14% (Juruaia) a −51% (Guaxupé). Só em Monte Belo a média histórica foi melhor.</div>
-<p class="txt">Mas atenção: os quatro cenários erram praticamente o mesmo. <b>Acrescentar clima e satélite não reduziu o erro</b> além da tendência tecnológica e da bienalidade.</p>
+<div class="nota">350 observações (10 municípios × 35 safras), validação cruzada aninhada. Persistência = média das três safras anteriores.</div></div>
+<p class="txt">Todos os cenários erraram menos que a persistência (p de 0,003 a 0,029 no teste por safra). Entre eles, a diferença não foi significativa: incluir clima e NDVI não melhorou o modelo feito só com tendência e bienalidade.</p>
+<p class="txt">Com a safra inteira fora do treino, o erro subiu para {fmt(MAE_FORA,2)}, próximo da persistência.</p>
 """)
 
 laminas.append(f"""
-<div class="kicker">Resultado 2 · eventos extremos</div>
-<h2>Depois das geadas, os modelos chegaram perto da queda; a média histórica, não.</h2>
+<h2>Safras após as geadas de 1994 e 2021 (sacas/ha)</h2>
 <div class="card">{ev_svg}<div class="leg">{ev_leg}</div>
-<div class="nota">Média dos 10 municípios, sacas/ha. Em 2022 a produtividade caiu 6,8 sc/ha em relação às três safras anteriores.</div></div>
-<p class="txt">Em 1995, o modelo com <b>NDVI</b> foi o que mais se aproximou da queda. Em 2022, todos acertaram quase o mesmo valor: o acerto veio dos municípios vizinhos da mesma safra, não das variáveis climáticas.</p>
-""")
-
-laminas.append(f"""
-<div class="kicker">A lição honesta</div>
-<h2>O gargalo não foi o algoritmo. Foi o dado.</h2>
-<div class="lista">
-  <div><strong>42</strong><span>safras em que o IBGE repete o rendimento do ano anterior, 83% delas entre 1991 e 2002</span></div>
-  <div><strong>4</strong><span>eventos extremos em 35 anos (uma seca e três geadas): pouco para o modelo aprender o dano</span></div>
-  <div><strong>~11 km</strong><span>resolução do ERA5-Land, que suaviza a temperatura mínima de uma geada de baixada</span></div>
-  <div><strong>79–97%</strong><span>da variação do clima ocorre entre safras, não entre municípios vizinhos</span></div>
-</div>
-<p class="txt">Sem a safra no treino, o modelo completo errou {fmt(MAE_FORA,2)} sc/ha, perto da persistência ({fmt(MAE_M,2)}). Num teste exploratório sem os valores suspeitos do IBGE, o clima reduziu o erro de 6,68 para 5,97 sc/ha (ainda sem significância após a correção de Holm). <b>Dado melhor pode mudar a resposta.</b></p>
-""")
-
-laminas.append(f"""
-<div class="kicker claro">Para onde ir</div>
-<h2 class="claro">Num clima que muda, prever a safra é planejar a adaptação.</h2>
-<div class="cta">
-  <div>📍 Levantamento de safra <b>georreferenciado</b>, por talhão ou cooperativa</div>
-  <div>🌡️ <b>Estações meteorológicas</b> locais para capturar geada e calor que a reanálise suaviza</div>
-  <div>🤝 Integração entre pesquisa, cooperativas, seguro e assistência técnica</div>
-  <div>🔁 Protocolo aberto: replicável em outras regiões cafeeiras</div>
-</div>
-<p class="sub claro">Código, dados e resultados no GitHub:<br><b class="url">github.com/LuizFelipeIZ/tcc-cafe-sensoriamento-remoto</b></p>
+<div class="nota">Média dos 10 municípios.</div></div>
+<p class="txt">Nas duas safras, os modelos ficaram mais perto do valor real que a persistência. Em 1995, o modelo com NDVI foi o mais próximo. Em 2022, todos deram praticamente o mesmo valor, o que indica que o acerto veio dos outros municípios da mesma safra no treino, e não do clima.</p>
 """)
 
 TOTAL = len(laminas)
 html_laminas = []
 for i, c in enumerate(laminas, 1):
-    escuro = i in (1, TOTAL)
+    escuro = False
     html_laminas.append(lamina(i, TOTAL, c, fundo=CAFE if escuro else PAPEL, escuro=escuro))
 
 CSS = f"""
@@ -280,7 +213,7 @@ body {{ font-family: Inter, sans-serif; color: {CAFE}; }}
 .kicker {{ font-size: 24px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: {FOLHA}; }}
 .kicker.claro {{ color: {OURO}; }}
 h1.capa {{ font-family: 'Inter Display', Inter; font-size: 86px; line-height: 1.04; font-weight: 800; letter-spacing: -0.02em; margin-top: 60px; }}
-h2 {{ font-family: 'Inter Display', Inter; font-size: 56px; line-height: 1.1; font-weight: 800; letter-spacing: -0.015em; }}
+h2 {{ font-family: 'Inter Display', Inter; font-size: 46px; line-height: 1.1; font-weight: 800; letter-spacing: -0.015em; }}
 h2.claro, .claro {{ color: {CREME}; }}
 .sub {{ font-size: 34px; line-height: 1.4; }}
 .sub.claro {{ color: #E8DCCB; }}
@@ -289,6 +222,8 @@ h2.claro, .claro {{ color: {CREME}; }}
 .txt {{ font-size: 29px; line-height: 1.45; }}
 .card {{ background: #fff; border: 1px solid {GRADE}; border-radius: 20px; padding: 24px 30px 18px; display: flex; flex-direction: column; align-items: center; }}
 .card svg {{ width: 100%; height: auto; }}
+.titulo-trab {{ font-size: 26px; font-weight: 600; color: {FOLHA}; line-height: 1.35; }}
+.nota2 {{ font-size: 22px; color: {CINZA}; line-height: 1.4; }}
 .nota {{ font-size: 20px; color: {CINZA}; padding: 8px 0 0; align-self: stretch; }}
 .ax {{ font-size: 20px; fill: {CINZA}; }}
 .ev {{ font-size: 19px; font-weight: 700; }}
@@ -314,11 +249,11 @@ h2.claro, .claro {{ color: {CREME}; }}
 .pipe.um {{ grid-template-columns: 1fr; }}
 .pipe div.verde {{ border-left-color: {FOLHA}; background: #EEF5EF; }}
 .tl {{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }}
-.fase {{ border-radius: 16px; padding: 22px 18px; display: flex; flex-direction: column; gap: 10px; min-height: 360px; }}
-.fase em {{ font-style: normal; font-size: 19px; color: {CINZA}; font-weight: 600; }}
+.fase {{ border-radius: 16px; padding: 26px 20px; display: flex; flex-direction: column; gap: 14px; min-height: 560px; }}
+.fase em {{ font-style: normal; font-size: 21px; color: {CINZA}; font-weight: 600; }}
 .fase b {{ font-size: 32px; }}
-.fase span {{ font-size: 21px; line-height: 1.35; }}
-.fase strong {{ margin-top: auto; font-size: 64px; font-weight: 800; color: {FOLHA}; }}
+.fase span {{ font-size: 24px; line-height: 1.35; }}
+.fase strong {{ margin-top: auto; font-size: 72px; font-weight: 800; color: {FOLHA}; }}
 .lista {{ display: flex; flex-direction: column; gap: 14px; }}
 .lista div {{ display: flex; gap: 26px; align-items: center; background: #fff; border: 1px solid {GRADE}; border-radius: 16px; padding: 18px 26px; }}
 .lista strong {{ font-size: 48px; font-weight: 800; color: {ALERTA}; min-width: 230px; white-space: nowrap; }}
