@@ -7,7 +7,7 @@ Texto para colar:
 
 ---
 
-Em julho de 2021, a geada atingiu os cafezais do Sul de Minas. A produtividade da safra seguinte caiu cerca de 25% em relação à média das três anteriores nos municípios que estudei no meu TCC. Em 2020, a florada já tinha passado por uma das primaveras mais secas da série.
+Em julho de 2021, a geada atingiu os cafezais do Sul de Minas. A produtividade da safra seguinte caiu cerca de 25% em relação à média das três anteriores nos municípios que estudei no meu TCC. Em 2020, a florada já tinha passado pela primavera mais seca dos 35 anos analisados.
 
 Esses eventos não são novidade para quem vive do café, mas a sensação no campo é de que eles vêm ficando mais frequentes e mais difíceis de prever. E isso muda uma coisa importante: a média das últimas safras, que ainda é a referência para muita decisão, deixa de ser um bom guia. Depois da geada, ela indicava 27 sacas por hectare para 2022. A produtividade foi de 20,5.
 
