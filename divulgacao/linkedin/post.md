@@ -1,6 +1,6 @@
 # Post do LinkedIn
 
-Anexar `carrossel_linkedin.pdf` como documento. Título do documento:
+Anexar `carrossel_linkedin.pdf` como documento, ou as imagens `lamina_01.jpg` a `lamina_03.jpg`. Título do documento:
 "Clima e produtividade do café no Sul de Minas"
 
 Texto para colar:
